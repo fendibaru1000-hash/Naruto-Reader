@@ -1,0 +1,26 @@
+{
+  "name": "Naruto Novel Reader Pro v2.0.1 — Made by Arshaka",
+  "short_name": "Naruto Reader",
+  "description": "Pembaca novel Naruto offline v2.0.1: Tema Konoha & Uchiha, Recap Detail AI Panjang, Bingkai Quest/Status/POV/Era, 8 Cuaca Latar & Balik Buku 3D.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07130f",
+  "theme_color": "#07130f",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
