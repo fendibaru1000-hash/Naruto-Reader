@@ -12,7 +12,7 @@
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
   <link rel="apple-touch-icon" href="icon-192.png" />
-  <title>Naruto Novel Reader Pro v2.0.1 — Made by Arshaka | Tema Konoha/Uchiha &amp; Recap Detail AI</title>
+  <title>Naruto Novel Reader Pro v2.2.1 — Made by Arshaka | Edit Arahan AI &amp; 9 Mood Shinobi</title>
   <style>
     :root {
       --bg: #0a0e17;
@@ -3754,6 +3754,208 @@
       color: var(--text-soft);
     }
 
+
+    /* ===================================================== */
+    /* V2.1.0: BRANKAS OST AUTO-AI + MANUAL GROUPING & RULE  */
+    /* ===================================================== */
+    .ost-upload-hero {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      padding: 13px;
+      border-radius: 15px;
+      background: linear-gradient(150deg, rgba(16, 185, 129, 0.12) 0%, rgba(11, 17, 32, 0.90) 100%);
+      border: 1.5px dashed rgba(16, 185, 129, 0.45);
+      margin-bottom: 12px;
+    }
+    body.app-theme-uchiha .ost-upload-hero {
+      background: linear-gradient(150deg, rgba(220, 38, 38, 0.14) 0%, rgba(18, 7, 12, 0.94) 100%);
+      border-color: rgba(248, 113, 113, 0.48);
+    }
+    .ost-upload-big-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 900;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(16, 185, 129, 0.28);
+      transition: transform 0.12s ease, filter 0.15s ease;
+    }
+    body.app-theme-uchiha .ost-upload-big-btn {
+      background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+      box-shadow: 0 6px 18px rgba(220, 38, 38, 0.34);
+    }
+    .ost-upload-big-btn:active { transform: scale(0.98); }
+    .ost-upload-big-btn input { display: none; }
+
+    .ost-filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 10px;
+    }
+    .ost-filter-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--input-bg);
+      color: var(--text-muted);
+      padding: 5px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .ost-filter-btn:hover { color: #ffffff; border-color: rgba(255,255,255,0.3); }
+    .ost-filter-btn.active {
+      background: var(--gold);
+      color: #080c14;
+      border-color: var(--gold);
+    }
+    body.app-theme-uchiha .ost-filter-btn.active { color: #ffffff; }
+
+    .ost-vault-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 460px;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+    .ost-track-card {
+      background: var(--input-bg);
+      border: 1px solid var(--border);
+      border-left: 3.5px solid var(--emerald);
+      border-radius: 12px;
+      padding: 10px 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .ost-track-card.has-trigger {
+      border-color: rgba(245, 158, 11, 0.45);
+      border-left-color: #f59e0b;
+      background: linear-gradient(145deg, rgba(245, 158, 11, 0.09) 0%, rgba(11, 17, 32, 0.94) 100%);
+    }
+    body.app-theme-uchiha .ost-track-card.has-trigger {
+      border-color: rgba(239, 68, 68, 0.55);
+      border-left-color: #ef4444;
+      background: linear-gradient(145deg, rgba(220, 38, 38, 0.13) 0%, rgba(18, 7, 12, 0.95) 100%);
+    }
+    .ost-track-card.is-playing-now {
+      box-shadow: 0 0 0 1.5px var(--gold);
+    }
+    .ost-track-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .ost-track-title {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.25;
+      word-break: break-word;
+    }
+    .ost-track-meta {
+      font-size: 0.69rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+    .ost-track-controls {
+      display: grid;
+      grid-template-columns: 145px 1fr;
+      gap: 6px;
+      align-items: center;
+    }
+    @media (max-width: 540px) { .ost-track-controls { grid-template-columns: 1fr; } }
+    .ost-track-controls select,
+    .ost-track-controls input {
+      padding: 6px 9px;
+      font-size: 0.75rem;
+      border-radius: 8px;
+    }
+    .ost-trigger-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18);
+      color: #fde68a;
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      margin-left: 6px;
+    }
+    body.app-theme-uchiha .ost-trigger-badge {
+      background: rgba(220, 38, 38, 0.22);
+      color: #fecaca;
+      border-color: rgba(248, 113, 113, 0.50);
+    }
+    
+    .ost-ai-vibe-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(16, 185, 129, 0.09);
+      border: 1px dashed rgba(16, 185, 129, 0.36);
+      border-radius: 8px;
+      padding: 3px 8px;
+    }
+    body.app-theme-uchiha .ost-ai-vibe-wrap {
+      background: rgba(220, 38, 38, 0.10);
+      border-color: rgba(248, 113, 113, 0.38);
+    }
+    .ost-ai-vibe-wrap.is-custom-note {
+      border-style: solid;
+      border-color: rgba(52, 211, 153, 0.65);
+    }
+    body.app-theme-uchiha .ost-ai-vibe-wrap.is-custom-note {
+      border-color: rgba(248, 113, 113, 0.68);
+    }
+    .ost-ai-vibe-lbl {
+      font-size: 0.71rem;
+      font-weight: 800;
+      color: #6ee7b7;
+      white-space: nowrap;
+      user-select: none;
+    }
+    body.app-theme-uchiha .ost-ai-vibe-lbl { color: #fca5a5; }
+    .ost-ai-vibe-input {
+      flex: 1;
+      min-width: 0;
+      background: transparent !important;
+      border: none !important;
+      box-shadow: none !important;
+      padding: 4px 2px !important;
+      font-size: 0.75rem !important;
+      color: #ecfdf5 !important;
+      line-height: 1.35;
+    }
+    .ost-ai-vibe-input::placeholder { color: rgba(167, 243, 208, 0.50); }
+    body.app-theme-uchiha .ost-ai-vibe-input { color: #fff1f2 !important; }
+    body.app-theme-uchiha .ost-ai-vibe-input::placeholder { color: rgba(254, 202, 202, 0.48); }
+
+    .r-ost-select {
+      max-width: 230px;
+      padding: 5px 8px;
+      border-radius: 9px;
+      font-size: 0.73rem;
+      font-weight: 700;
+      background: var(--r-page);
+      color: var(--r-text);
+      border: 1px solid var(--r-border);
+    }
+
     footer { text-align: center; margin-top: 22px; font-size: 0.75rem; color: var(--text-muted); }
   </style>
 </head>
@@ -3774,7 +3976,7 @@
           </svg>
         </div>
         <div class="brand-text">
-          <h1>Naruto Reader Pro <span class="ver-tag">SHINOBI v2.0.1</span></h1>
+          <h1>Naruto Reader Pro <span class="ver-tag">SHINOBI v2.2.1</span></h1>
           <div class="credit-line">
             <span class="credit-badge">Made by Arshaka</span>
             <span class="tagline-text">5 Elemen Chakra + Kanji, Dojutsu, Buku Bingo &amp; Musik Shinobi</span>
@@ -3962,43 +4164,53 @@
     <!-- MENU 3: MUSIK LATAR (3 GENRE) & GEMINI AI             -->
     <!-- ===================================================== -->
     <section class="tab-panel" id="panel-music">
-      <!-- CARD A: 3 GENRE HYBRID BGM (5 SUASANA / GENRE) -->
+      <!-- CARD A: BRANKAS OST AUTO-AI + MANUAL GROUPING + TEMA KHUSUS -->
       <div class="card">
         <div class="card-head">
           <div class="card-title">
-            <span>&#127911; 3. Koleksi Musik Latar — 3 Vibe Shinobi</span>
+            <span>&#127911; 3. Brankas OST Auto-AI</span>
           </div>
           <div class="btn-group">
-            <span style="font-size:0.74rem; color:#cbd5e1;">Volume: <strong id="modalVolLbl">35%</strong></span>
-            <input type="range" id="modalVolSlider" min="5" max="100" value="35" style="width:105px; accent-color:#f59e0b;" oninput="setBgmVolume(this.value)" />
+            <span class="pill ok" id="ostVaultStatsPill">0 lagu · 0 MB</span>
+            <span style="font-size:0.74rem; color:#cbd5e1;">Vol: <strong id="modalVolLbl">35%</strong></span>
+            <input type="range" id="modalVolSlider" min="5" max="100" value="35" style="width:92px; accent-color:#f59e0b;" oninput="setBgmVolume(this.value)" />
           </div>
         </div>
 
-        <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:12px; line-height:1.45;">
-          Pilih <strong>Genre Novel</strong> di bawah lalu pasang file <strong>.mp3 / .m4a / .ogg</strong> untuk masing-masing suasana. Semua MP3 disimpan 100% lokal di HP (IndexedDB) dan bisa diganti-ganti sekali tekan saat membaca!
+        <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:11px; line-height:1.48;">
+          Upload <strong>semua MP3 OST Naruto sekaligus</strong> — AI otomatis mengatur musik per adegan saat kamu klik <strong>&#129302; AI</strong> di bab! Pakai kotak <strong>&#10024; Arahan AI</strong> untuk memberi prioritas adegan secara fleksibel (mis. <em>prioritaskan saat Hinata bercanda / momen romantis dgn Naruto</em>, tetap boleh dipakai di adegan hangat lain), atau pakai <strong>&#127919; Kunci Khusus</strong> untuk mengunci eksklusif satu tema (mis. <code>Kagerou</code>).
         </div>
 
-        <div class="bgm-genre-tabs" id="bgmGenreTabs">
-          <button type="button" class="bgm-genre-tab active" data-genre="fantasy" onclick="selectModalBgmGenre('fantasy')">
-            <span>&#127811; Desa Konoha</span>
-            <small id="genreCnt-fantasy">0/5 MP3</small>
-          </button>
-          <button type="button" class="bgm-genre-tab" data-genre="lover" onclick="selectModalBgmGenre('lover')">
-            <span>&#9876; Perang Shinobi</span>
-            <small id="genreCnt-lover">0/5 MP3</small>
-          </button>
-          <button type="button" class="bgm-genre-tab" data-genre="sinema" onclick="selectModalBgmGenre('sinema')">
-            <span>&#127800; Flashback</span>
-            <small id="genreCnt-sinema">0/5 MP3</small>
-          </button>
+        <div class="ost-upload-hero">
+          <label class="ost-upload-big-btn">
+            <span>&#10133; Upload Banyak MP3 OST Sekaligus</span>
+            <input type="file" accept="audio/*" multiple onchange="if(this.files&&this.files.length){uploadOstFilesToVault(this.files); this.value='';}" />
+          </label>
+          <div class="btn-group" style="justify-content:space-between;">
+            <button type="button" class="btn-mini purple" id="btnAiAutoGroupOst" onclick="aiAutoClassifyOstVault()">&#10024; Auto-Profil OST AI (9 Mood)</button>
+            <button type="button" class="btn-mini danger hidden" id="btnClearOstVault" onclick="clearOstVaultAll()">&#128465; Kosongkan Brankas</button>
+          </div>
         </div>
 
-        <div class="bgm-genre-banner" id="bgmGenreBanner">
-          <span id="bgmGenreBannerText">Slot MP3 untuk Vibe Desa Konoha</span>
-          <button type="button" class="btn-mini gold" id="btnUseThisGenre" style="padding:5px 10px; font-size:0.72rem;" onclick="applyModalGenreAsActive()">Pakai Genre Ini</button>
+        <div style="margin-bottom:8px;">
+          <input type="text" id="ostSearchInput" placeholder="Cari judul OST atau kata kunci tema khusus..." oninput="renderOstVaultUI()" style="padding:8px 11px; font-size:0.8rem;" />
         </div>
 
-        <div class="bgm-slots-list" id="bgmSlotsContainer"></div>
+        <div class="ost-filter-row" id="ostFilterRow">
+          <button type="button" class="ost-filter-btn active" data-ostf="all" onclick="setOstVaultFilter('all')">Semua</button>
+          <button type="button" class="ost-filter-btn" data-ostf="special" onclick="setOstVaultFilter('special')">&#127919; Khusus</button>
+          <button type="button" class="ost-filter-btn" data-ostf="calm" onclick="setOstVaultFilter('calm')">&#9749; Santai</button>
+          <button type="button" class="ost-filter-btn" data-ostf="comedy" onclick="setOstVaultFilter('comedy')">&#128514; Komedi</button>
+          <button type="button" class="ost-filter-btn" data-ostf="mission" onclick="setOstVaultFilter('mission')">&#128220; Misi</button>
+          <button type="button" class="ost-filter-btn" data-ostf="tense" onclick="setOstVaultFilter('tense')">&#127769; Tegang</button>
+          <button type="button" class="ost-filter-btn" data-ostf="anger" onclick="setOstVaultFilter('anger')">&#128293; Amarah</button>
+          <button type="button" class="ost-filter-btn" data-ostf="battle" onclick="setOstVaultFilter('battle')">&#9876; Battle</button>
+          <button type="button" class="ost-filter-btn" data-ostf="heroic" onclick="setOstVaultFilter('heroic')">&#127942; Heroik</button>
+          <button type="button" class="ost-filter-btn" data-ostf="sad" onclick="setOstVaultFilter('sad')">&#127800; Haru</button>
+          <button type="button" class="ost-filter-btn" data-ostf="tragic" onclick="setOstVaultFilter('tragic')">&#129344; Tragis</button>
+        </div>
+
+        <div class="ost-vault-list" id="ostVaultContainer"></div>
       </div>
 
       <!-- CARD A2: CUSTOM MP3 SFX (9 ELEMEN JURUS + 6 SFX KOMIK) -->
@@ -4098,7 +4310,7 @@
         </div>
 
         <div style="font-size:0.76rem; color:var(--text-muted); margin-bottom:12px;">
-          Klik salah satu <strong>Episode / Bab</strong> untuk masuk ke <strong>Mode Baca</strong> (Balik Buku 3D, Musik Otomatis 3 Genre, Warna Dialog per Karakter &amp; Landscape).
+          Klik salah satu <strong>Episode / Bab</strong> untuk masuk ke <strong>Mode Baca</strong> (Balik Buku 3D, Brankas OST Auto-AI, Warna Dialog per Karakter &amp; Landscape).
         </div>
 
         <div id="libraryListContainer"></div>
@@ -4124,7 +4336,7 @@
 
 
     <footer>
-      <strong>Naruto Novel Reader Pro v2.0.1</strong> &bull; Made by Arshaka &bull; Tema Konoha &amp; Uchiha, Bingkai Quest &amp; Recap Detail AI
+      <strong>Naruto Novel Reader Pro v2.2.1</strong> &bull; Made by Arshaka &bull; 9 Mood Shinobi, Edit Arahan AI &amp; Tema Khusus
     </footer>
   </div>
 
@@ -4159,33 +4371,40 @@
       </div>
     </div>
 
-    <!-- BGM MUSIC & MOOD CONTROL DRAWER -->
+    <!-- BGM MUSIC & MOOD CONTROL DRAWER (BRANKAS OST AUTO-AI) -->
     <div class="r-bgm-drawer hidden" id="rBgmDrawer">
       <div class="r-bgm-inner">
         <div class="r-bgm-row">
           <div class="btn-group">
             <button type="button" class="r-btn active" id="btnBgmPower" onclick="toggleBgmPower()">&#127925; Musik: ON</button>
-            <button type="button" class="r-btn genre-cycle-btn" id="btnBgmGenreCycle" onclick="cycleBgmGenre()" title="Tekan untuk berganti genre musik: Fantasy → Lover → Sinema">&#127811; Vibe: Konoha</button>
-            <button type="button" class="r-btn active" id="btnBgmAutoMode" onclick="toggleBgmAutoMode()">&#10024; Auto-Mood</button>
-            <button type="button" class="r-btn" id="btnAmbientSfx" onclick="toggleAmbientSfx()">&#127783; Efek Hujan/Angin</button>
+            <button type="button" class="r-btn active" id="btnBgmAutoMode" onclick="toggleBgmAutoMode()">&#10024; Auto-OST AI</button>
+            <button type="button" class="r-btn genre-cycle-btn" id="btnBgmNextTrack" onclick="cycleNextVaultTrack()" title="Ganti ke lagu lain di Brankas OST">&#9197; Ganti Lagu</button>
+            <button type="button" class="r-btn" id="btnAmbientSfx" onclick="toggleAmbientSfx()">&#127783; Hujan/Angin</button>
             <button type="button" class="r-btn" id="btnReaderAiScan" onclick="scanCurrentChapterWithAI()">&#129302; Scan AI Bab Ini</button>
           </div>
           <div class="btn-group">
             <span style="font-size:0.72rem; font-weight:700; color:var(--r-muted);">Vol: <span id="rBgmVolLbl">35%</span></span>
             <input type="range" class="r-vol-slider" id="rBgmVolSlider" min="5" max="100" value="35" oninput="setBgmVolume(this.value)" />
-            <button type="button" class="r-btn" onclick="openStudioSettingsModal()">&#127911; Pasang MP3</button>
+            <button type="button" class="r-btn" onclick="openStudioSettingsModal()">&#127911; Brankas OST</button>
           </div>
         </div>
         <div class="r-bgm-row">
           <div class="r-pill-row" id="rManualMoodRow">
-            <span style="font-size:0.71rem; font-weight:800; color:var(--r-muted); margin-right:3px;">Pilih Mood:</span>
+            <span style="font-size:0.71rem; font-weight:800; color:var(--r-muted); margin-right:3px;">Mood:</span>
             <button type="button" class="r-btn" data-mood="calm" onclick="pickManualMood('calm')">&#9749; Santai</button>
-            <button type="button" class="r-btn" data-mood="battle" onclick="pickManualMood('battle')">&#9876; Battle</button>
-            <button type="button" class="r-btn" data-mood="tense" onclick="pickManualMood('tense')">&#127769; Tegang</button>
-            <button type="button" class="r-btn" data-mood="sad" onclick="pickManualMood('sad')">&#127800; Sedih/Romantis</button>
             <button type="button" class="r-btn" data-mood="comedy" onclick="pickManualMood('comedy')">&#128514; Komedi</button>
+            <button type="button" class="r-btn" data-mood="mission" onclick="pickManualMood('mission')">&#128220; Misi</button>
+            <button type="button" class="r-btn" data-mood="tense" onclick="pickManualMood('tense')">&#127769; Tegang</button>
+            <button type="button" class="r-btn" data-mood="anger" onclick="pickManualMood('anger')">&#128293; Amarah</button>
+            <button type="button" class="r-btn" data-mood="battle" onclick="pickManualMood('battle')">&#9876; Battle</button>
+            <button type="button" class="r-btn" data-mood="heroic" onclick="pickManualMood('heroic')">&#127942; Heroik</button>
+            <button type="button" class="r-btn" data-mood="sad" onclick="pickManualMood('sad')">&#127800; Haru</button>
+            <button type="button" class="r-btn" data-mood="tragic" onclick="pickManualMood('tragic')">&#129344; Tragis</button>
           </div>
-          <span id="rMoodSourceBadge" style="font-size:0.7rem; font-weight:700; color:var(--r-muted);">Sumber: Radar Offline</span>
+          <div class="btn-group">
+            <select id="rVaultTrackSelect" class="r-ost-select hidden" onchange="pickManualVaultTrack(this.value)"></select>
+            <span id="rMoodSourceBadge" style="font-size:0.7rem; font-weight:700; color:var(--r-muted);">Sumber: Radar Offline</span>
+          </div>
         </div>
       </div>
     </div>
@@ -4617,39 +4836,86 @@
 
 
     // =========================================================
-    // HYBRID DYNAMIC BGM ENGINE (5 MOODS: MP3 CROSSFADE + SYNTH)
-    // + OPTIONAL AMBIENT SFX (RAIN / NIGHT WIND)
+    // V2.1.0: BRANKAS OST AUTO-AI + PENGELOMPOKAN MANUAL + TEMA KHUSUS
+    //         (BULK MP3 UPLOAD, FULL AI DIRECTOR, CROSSFADE + SYNTH FALLBACK)
     // =========================================================
-    const GENRE_DEFS = {
-      fantasy: { id: 'fantasy', icon: '🍃', label: 'Desa Konoha',   desc: 'Vibe santai desa, kedai Ichiraku, latihan tim & petualangan shinobi' },
-      lover:   { id: 'lover',   icon: '⚔️', label: 'Perang Shinobi', desc: 'Vibe battle cepat, bentrok jutsu, ujian Chunin & boss fight Akatsuki' },
-      sinema:  { id: 'sinema',  icon: '🌸', label: 'Flashback',     desc: 'Vibe emosional, sedih, kenangan masa lalu & ikatan tim' }
-    };
-    const GENRE_KEYS = ['fantasy', 'lover', 'sinema'];
-
     const MOOD_DEFS = {
-      calm:   { id: 'calm',   icon: '☕', label: 'Santai',         desc: 'Adegan sehari-hari, obrolan santai, & transisi tenang' },
-      battle: { id: 'battle', icon: '⚔️', label: 'Battle / Aksi',  desc: 'Pertarungan, adu sihir, kejar-kejaran, & klimaks aksi' },
-      tense:  { id: 'tense',  icon: '🌙', label: 'Tegang / Misteri', desc: 'Ancaman, malam gelap, rahasia, jebakan, & intrik' },
-      sad:    { id: 'sad',    icon: '🌸', label: 'Sedih / Romantis', desc: 'Haru, kenangan menyentuh, tangis, & momen romantis' },
-      comedy: { id: 'comedy', icon: '😂', label: 'Komedi / Kocak',  desc: 'Tingkah konyol, salah paham lucu, & banyolan ringan' }
+      calm:    { id: 'calm',    icon: '☕', label: 'Santai / Desa',      desc: 'Desa Konoha, obrolan hangat, pulang & transisi tenang' },
+      comedy:  { id: 'comedy',  icon: '😂', label: 'Komedi / Kocak',     desc: 'Tingkah konyol, kedai Ichiraku, candaan & salah paham lucu' },
+      mission: { id: 'mission', icon: '📜', label: 'Misi / Investigasi', desc: 'Briefing Hokage, tugas rahasia, penyusupan & misteri janggal' },
+      tense:   { id: 'tense',   icon: '🌙', label: 'Tegang / Villain',   desc: 'Aura musuh, organisasi gelap, penyergapan & adu tatap' },
+      anger:   { id: 'anger',   icon: '🔥', label: 'Amarah / Emosi',     desc: 'Kemarahan memuncak, aura Kyuubi/Sharingan & bentrok emosi' },
+      battle:  { id: 'battle',  icon: '⚔️', label: 'Battle Cepat',       desc: 'Adu kecepatan, taijutsu, bentrok kunai & pertarungan intens' },
+      heroic:  { id: 'heroic',  icon: '🏆', label: 'Heroik / Comeback',  desc: 'Membalikkan keadaan, jurus pamungkas & tekad pantang menyerah' },
+      sad:     { id: 'sad',     icon: '🌸', label: 'Haru / Ikatan',      desc: 'Romantis, persahabatan, kenangan hangat & perpisahan lembut' },
+      tragic:  { id: 'tragic',  icon: '🥀', label: 'Tragis / Duka',      desc: 'Pengorbanan berat, kehilangan, keputusasaan & luka mendalam' }
     };
-    const MOOD_KEYS = ['calm', 'battle', 'tense', 'sad', 'comedy'];
+    const MOOD_KEYS = ['calm', 'comedy', 'mission', 'tense', 'anger', 'battle', 'heroic', 'sad', 'tragic'];
+    const MOOD_NEIGHBORS = {
+      calm:    ['sad', 'comedy', 'mission'],
+      comedy:  ['calm'],
+      mission: ['tense', 'calm'],
+      tense:   ['mission', 'anger', 'battle'],
+      anger:   ['battle', 'tense', 'heroic'],
+      battle:  ['heroic', 'anger', 'tense'],
+      heroic:  ['battle', 'anger', 'calm'],
+      sad:     ['tragic', 'calm'],
+      tragic:  ['sad', 'tense']
+    };
 
-    // IndexedDB Store for Custom MP3 Files per Genre (saved once, works offline!)
     const BGM_DB_NAME = 'NarutoReaderPro_BGM_v1';
     const BGM_DB_STORE = 'tracks';
+    const OST_META_KEY = 'naruto_reader_pro_v21_ost_meta';
     let bgmDbPromise = null;
-    let modalBgmGenre = 'fantasy';
-    const customTracks = { fantasy: {}, lover: {}, sinema: {} }; // genre -> { mood -> { name, sizeKB, url } }
+    let ostVault = []; // { id, name, title, sizeKB, mood, triggerKeywords, manualMood, addedAt, url }
+    let ostVaultFilter = 'all';
+    let ostMetaCache = {}; // normalized title -> { mood, triggerKeywords, manualMood }
 
-    function getActiveBgmGenre() {
-      return GENRE_DEFS[prefs.bgmGenre] ? prefs.bgmGenre : 'fantasy';
+    function loadOstMetaCache() {
+      try {
+        const raw = localStorage.getItem(OST_META_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') ostMetaCache = parsed;
+        }
+      } catch (e) {}
     }
 
-    function getTrackFor(genre, mood) {
-      const g = GENRE_DEFS[genre] ? genre : 'fantasy';
-      return (customTracks[g] && customTracks[g][mood]) ? customTracks[g][mood] : null;
+    function saveOstMetaCache() {
+      try { localStorage.setItem(OST_META_KEY, JSON.stringify(ostMetaCache)); } catch (e) {}
+    }
+
+    function cleanOstDisplayTitle(filename) {
+      let s = String(filename || 'OST Naruto').replace(/\.[^.]{2,5}$/, '');
+      s = s.replace(/^\d{1,3}\s*[-._)]\s*/, '').replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
+      return s || 'OST Naruto';
+    }
+
+    function guessOstMoodFromTitle(title) {
+      const low = String(title || '').toLowerCase();
+      if (/(anger|fury|rage|wrath|heavy violence|bad situation|avalanche|crimson|madness|berserk|outrage|hatred|amarah|murka|kyuubi|kurama rage|nine tails)/.test(low)) return 'anger';
+      if (/(reverse situation|heaven-shaking|vigorously|hurricane|raising fighting|spin and burst|my name|main theme|hero|comeback|victory|triumph|determination|will of fire|unbreakable|glory|legend|epic|hymn)/.test(low)) return 'heroic';
+      if (/(lightning speed|experienced many|risking it all|shippuden|strong and strike|kokuten|guren|emergence|shout|battle|fight|combat|war|clash|jutsu|rasengan|chidori|susanoo|attack|duel|speed|strike)/.test(low)) return 'battle';
+      if (/(tragic|grief|despair|funeral|death|sacrifice|doomed|requiem|shattered|darkness falls|broken|tragis|duka|mati)/.test(low)) return 'tragic';
+      if (/(mission|strangeness|infiltration|investigation|mystery|secret|clue|stealth|recon|anbu|planning|strategy|misi|rahasia)/.test(low)) return 'mission';
+      if (/(akatsuki|confronting|confrontation|girei|pain|orochimaru|itachi|obito|madara|danzo|root|kabuto|kagerou|dark|shadow|ambush|danger|suspense|creepy|threat|tension|evil|enemy|curse|senya|ominous|villain)/.test(low)) return 'tense';
+      if (/(man of the world|sadness|sorrow|loneliness|samidare|blue bird|departure|memory|flashback|tears|goodbye|farewell|gentle|love|hinata|sakura|emotional|cry|loss|nostalgia|alone|painful|heart|melancholy|rain|lullaby|companionship|bonds|haru|sedih)/.test(low)) return 'sad';
+      if (/(comedy|funny|goofy|fooling|silly|playful|ramen|ichiraku|mischief|idiot|baka|prank|cheerful|lazy|bounce|kocak|lucu|naruto daily|afternoon)/.test(low)) return 'comedy';
+      return 'calm';
+    }
+
+    function parseTriggerKeywords(rawStr) {
+      return String(rawStr || '')
+        .split(/[,;\n]+/)
+        .map(x => x.trim())
+        .filter(x => x.length >= 2);
+    }
+
+    function getCurrentVaultTriggerSig() {
+      return ostVault
+        .map(t => `${t.id}:${t.mood}:${(t.triggerKeywords || '').trim().toLowerCase()}`)
+        .sort()
+        .join('|');
     }
 
     function openBgmDB() {
@@ -4670,37 +4936,97 @@
     }
 
     async function loadAllCustomTracks() {
+      loadOstMetaCache();
       const db = await openBgmDB();
-      if (!db) return;
+      if (!db) { renderOstVaultUI(); updateBgmUI(); return; }
 
-      const readKey = key => new Promise(resolve => {
+      // Read ALL keys from IndexedDB store so we load vault tracks & auto-migrate legacy v1/v2.0 slots!
+      const allEntries = await new Promise(resolve => {
         try {
+          const out = [];
           const tx = db.transaction(BGM_DB_STORE, 'readonly');
-          const req = tx.objectStore(BGM_DB_STORE).get(key);
-          req.onsuccess = () => resolve(req.result || null);
-          req.onerror = () => resolve(null);
-        } catch (e) { resolve(null); }
+          const req = tx.objectStore(BGM_DB_STORE).openCursor();
+          req.onsuccess = ev => {
+            const cur = ev.target.result;
+            if (cur) {
+              out.push({ key: String(cur.key), val: cur.value });
+              cur.continue();
+            } else {
+              resolve(out);
+            }
+          };
+          req.onerror = () => resolve([]);
+        } catch (e) { resolve([]); }
       });
 
-      for (const g of GENRE_KEYS) {
-        for (const m of MOOD_KEYS) {
-          const compositeKey = `${g}:${m}`;
-          let rec = await readKey(compositeKey);
-          // Seamless backward compatibility: load v5.0/v5.1 MP3s automatically into 'fantasy'!
-          if (!rec && g === 'fantasy') {
-            rec = await readKey(m);
-          }
-          if (rec && rec.blob) {
-            if (customTracks[g][m] && customTracks[g][m].url) URL.revokeObjectURL(customTracks[g][m].url);
-            customTracks[g][m] = {
-              name: rec.name || `${m}.mp3`,
-              sizeKB: rec.sizeKB || Math.round(rec.blob.size / 1024),
-              url: URL.createObjectURL(rec.blob)
-            };
+      ostVault.forEach(t => { if (t.url) URL.revokeObjectURL(t.url); });
+      ostVault = [];
+      const migratedLegacy = [];
+
+      for (const entry of allEntries) {
+        const { key, val } = entry;
+        if (!val || !val.blob) continue;
+        if (key.startsWith('sfx:')) continue; // SFX tracks handled separately
+
+        if (key.startsWith('vault:')) {
+          const id = val.id || key.slice(6);
+          const title = val.title || cleanOstDisplayTitle(val.name);
+          const cached = ostMetaCache[title.toLowerCase()];
+          const mood = MOOD_DEFS[val.mood] ? val.mood : ((cached && MOOD_DEFS[cached.mood]) ? cached.mood : guessOstMoodFromTitle(title));
+          const triggerKeywords = typeof val.triggerKeywords === 'string' ? val.triggerKeywords : ((cached && cached.triggerKeywords) || '');
+          const aiNote = typeof val.aiNote === 'string' ? val.aiNote : ((cached && cached.aiNote) || '');
+          const manualNote = Boolean(val.manualNote || (cached && cached.manualNote));
+          // Auto-upgrade old misclassified offline guesses (e.g. "Anger" stuck as "calm") if user never set manualMood
+          const upgradedMood = (!val.manualMood && !aiNote && mood === 'calm') ? guessOstMoodFromTitle(title) : mood;
+          ostVault.push({
+            id,
+            name: val.name || `${title}.mp3`,
+            title,
+            sizeKB: val.sizeKB || Math.max(1, Math.round(val.blob.size / 1024)),
+            mood: upgradedMood,
+            triggerKeywords,
+            aiNote,
+            manualNote,
+            manualMood: Boolean(val.manualMood),
+            addedAt: val.addedAt || Date.now(),
+            url: URL.createObjectURL(val.blob)
+          });
+        } else {
+          // Legacy v1.x/v2.0 slot (e.g. "fantasy:battle" or "calm") -> auto-migrate to Brankas OST!
+          const parts = key.split(':');
+          const legMood = MOOD_DEFS[parts[parts.length - 1]] ? parts[parts.length - 1] : null;
+          if (legMood) {
+            migratedLegacy.push({ key, val, legMood });
           }
         }
       }
-      renderBgmSlotsUI();
+
+      // Persist migrated legacy MP3s into vault: keys so user loses nothing on upgrade!
+      if (migratedLegacy.length) {
+        for (const leg of migratedLegacy) {
+          const title = cleanOstDisplayTitle(leg.val.name || `${leg.legMood}.mp3`);
+          if (ostVault.some(x => x.title.toLowerCase() === title.toLowerCase())) continue;
+          const id = 'ost_' + Date.now() + '_' + Math.floor(Math.random() * 10000);
+          const sizeKB = leg.val.sizeKB || Math.max(1, Math.round(leg.val.blob.size / 1024));
+          const rec = {
+            id, name: leg.val.name || `${title}.mp3`, title, sizeKB,
+            mood: leg.legMood, triggerKeywords: '', manualMood: true, addedAt: Date.now(), blob: leg.val.blob
+          };
+          await new Promise(resolve => {
+            try {
+              const tx = db.transaction(BGM_DB_STORE, 'readwrite');
+              tx.objectStore(BGM_DB_STORE).put(rec, `vault:${id}`);
+              tx.objectStore(BGM_DB_STORE).delete(leg.key);
+              tx.oncomplete = () => resolve();
+              tx.onerror = () => resolve();
+            } catch (e) { resolve(); }
+          });
+          ostVault.push({ ...rec, blob: undefined, url: URL.createObjectURL(leg.val.blob) });
+        }
+      }
+
+      ostVault.sort((a, b) => a.title.localeCompare(b.title, 'id'));
+      renderOstVaultUI();
       updateBgmUI();
       await loadAllCustomSfxTracks();
     }
@@ -4985,51 +5311,209 @@
     }
 
 
-    async function saveCustomTrack(genre, mood, file) {
-      const g = GENRE_DEFS[genre] ? genre : 'fantasy';
-      const db = await openBgmDB();
-      const sizeKB = Math.max(1, Math.round(file.size / 1024));
-      if (customTracks[g][mood] && customTracks[g][mood].url) URL.revokeObjectURL(customTracks[g][mood].url);
-      const url = URL.createObjectURL(file);
-      customTracks[g][mood] = { name: file.name, sizeKB, url };
+    async function uploadOstFilesToVault(fileList) {
+      const files = Array.from(fileList || []).filter(f => f && (f.type.startsWith('audio/') || /\.(mp3|m4a|ogg|wav|flac|aac|webm)$/i.test(f.name)));
+      if (!files.length) { showToast('Pilih file audio (.mp3 / .m4a / .ogg / .wav)', true); return; }
 
+      const db = await openBgmDB();
+      let addedCount = 0;
+      let updatedCount = 0;
+
+      for (const file of files) {
+        const title = cleanOstDisplayTitle(file.name);
+        const lowT = title.toLowerCase();
+        const sizeKB = Math.max(1, Math.round(file.size / 1024));
+        const existing = ostVault.find(x => x.title.toLowerCase() === lowT);
+        const cached = ostMetaCache[lowT];
+
+        const id = existing ? existing.id : ('ost_' + Date.now() + '_' + Math.floor(Math.random() * 100000));
+        const mood = existing ? existing.mood : ((cached && MOOD_DEFS[cached.mood]) ? cached.mood : guessOstMoodFromTitle(title));
+        const triggerKeywords = existing ? (existing.triggerKeywords || '') : ((cached && cached.triggerKeywords) || '');
+        const aiNote = existing ? (existing.aiNote || '') : ((cached && cached.aiNote) || '');
+        const manualNote = existing ? Boolean(existing.manualNote) : Boolean(cached && cached.manualNote);
+        const manualMood = existing ? existing.manualMood : Boolean(cached && cached.manualMood);
+
+        const rec = { id, name: file.name, title, sizeKB, mood, triggerKeywords, aiNote, manualNote, manualMood, addedAt: Date.now(), blob: file };
+        if (db) {
+          await new Promise(resolve => {
+            try {
+              const tx = db.transaction(BGM_DB_STORE, 'readwrite');
+              tx.objectStore(BGM_DB_STORE).put(rec, `vault:${id}`);
+              tx.oncomplete = () => resolve();
+              tx.onerror = () => resolve();
+            } catch (e) { resolve(); }
+          });
+        }
+
+        const url = URL.createObjectURL(file);
+        if (existing) {
+          if (existing.url) URL.revokeObjectURL(existing.url);
+          Object.assign(existing, { name: file.name, sizeKB, url });
+          updatedCount++;
+        } else {
+          ostVault.push({ id, name: file.name, title, sizeKB, mood, triggerKeywords, aiNote, manualNote, manualMood, addedAt: rec.addedAt, url });
+          addedCount++;
+        }
+      }
+
+      ostVault.sort((a, b) => a.title.localeCompare(b.title, 'id'));
+      renderOstVaultUI();
+      updateBgmUI();
+      const msgParts = [];
+      if (addedCount) msgParts.push(`${addedCount} OST baru masuk Brankas`);
+      if (updatedCount) msgParts.push(`${updatedCount} OST diperbarui`);
+      showToast(`🎵 ${msgParts.join(' · ')}! Siap diatur AI.`);
+    }
+
+    async function updateOstTrackMeta(id, patch, silent = false) {
+      const tr = ostVault.find(x => x.id === id);
+      if (!tr) return;
+      if (patch.mood && MOOD_DEFS[patch.mood]) {
+        tr.mood = patch.mood;
+        tr.manualMood = (typeof patch.manualMood === 'boolean') ? patch.manualMood : true;
+      }
+      if (typeof patch.triggerKeywords === 'string') {
+        tr.triggerKeywords = patch.triggerKeywords;
+      }
+      if (typeof patch.aiNote === 'string') {
+        tr.aiNote = patch.aiNote.trim();
+        tr.manualNote = (typeof patch.manualNote === 'boolean') ? patch.manualNote : Boolean(tr.aiNote);
+      }
+      ostMetaCache[tr.title.toLowerCase()] = {
+        mood: tr.mood,
+        triggerKeywords: tr.triggerKeywords || '',
+        aiNote: tr.aiNote || '',
+        manualNote: Boolean(tr.manualNote),
+        manualMood: tr.manualMood
+      };
+      saveOstMetaCache();
+
+      const db = await openBgmDB();
       if (db) {
         await new Promise(resolve => {
           try {
             const tx = db.transaction(BGM_DB_STORE, 'readwrite');
-            tx.objectStore(BGM_DB_STORE).put({ name: file.name, sizeKB, blob: file }, `${g}:${mood}`);
+            const st = tx.objectStore(BGM_DB_STORE);
+            const gReq = st.get(`vault:${id}`);
+            gReq.onsuccess = () => {
+              const cur = gReq.result;
+              if (cur) {
+                cur.mood = tr.mood;
+                cur.triggerKeywords = tr.triggerKeywords;
+                cur.aiNote = tr.aiNote || '';
+                cur.manualNote = Boolean(tr.manualNote);
+                cur.manualMood = tr.manualMood;
+                st.put(cur, `vault:${id}`);
+              }
+            };
             tx.oncomplete = () => resolve();
             tx.onerror = () => resolve();
           } catch (e) { resolve(); }
         });
       }
-      renderBgmSlotsUI();
-      showToast(`MP3 "${file.name}" dipasang ke ${GENRE_DEFS[g].icon} ${GENRE_DEFS[g].label} · ${MOOD_DEFS[mood].label}!`);
-      if (getActiveBgmGenre() === g && bgmState.activeMood === mood && bgmState.isPlaying) {
-        switchBgmMood(mood, true);
+      if (!silent) {
+        renderOstVaultUI();
+        updateBgmUI();
       }
     }
 
-    async function removeCustomTrack(genre, mood) {
-      const g = GENRE_DEFS[genre] ? genre : 'fantasy';
-      if (customTracks[g][mood] && customTracks[g][mood].url) URL.revokeObjectURL(customTracks[g][mood].url);
-      delete customTracks[g][mood];
+    async function removeOstTrackFromVault(id) {
+      const tr = ostVault.find(x => x.id === id);
+      if (!tr) return;
+      if (bgmState.previewingKey === id || bgmState.activeTrackId === id) {
+        stopAllBgmAudio();
+      }
+      if (tr.url) URL.revokeObjectURL(tr.url);
+      ostVault = ostVault.filter(x => x.id !== id);
       const db = await openBgmDB();
       if (db) {
         await new Promise(resolve => {
           try {
             const tx = db.transaction(BGM_DB_STORE, 'readwrite');
-            tx.objectStore(BGM_DB_STORE).delete(`${g}:${mood}`);
-            if (g === 'fantasy') tx.objectStore(BGM_DB_STORE).delete(mood); // also clean legacy key if present
+            tx.objectStore(BGM_DB_STORE).delete(`vault:${id}`);
             tx.oncomplete = () => resolve();
             tx.onerror = () => resolve();
           } catch (e) { resolve(); }
         });
       }
-      renderBgmSlotsUI();
-      showToast(`Slot ${GENRE_DEFS[g].label} · ${MOOD_DEFS[mood].label} kembali ke Synth Bawaan`);
-      if (getActiveBgmGenre() === g && bgmState.activeMood === mood && bgmState.isPlaying) {
-        switchBgmMood(mood, true);
+      renderOstVaultUI();
+      updateBgmUI();
+      showToast(`"${tr.title}" dihapus dari Brankas OST`);
+    }
+
+    async function clearOstVaultAll() {
+      if (!ostVault.length) return;
+      if (!confirm(`Hapus semua ${ostVault.length} lagu OST dari Brankas?`)) return;
+      stopAllBgmAudio();
+      const db = await openBgmDB();
+      for (const tr of ostVault) {
+        if (tr.url) URL.revokeObjectURL(tr.url);
+        if (db) {
+          await new Promise(resolve => {
+            try {
+              const tx = db.transaction(BGM_DB_STORE, 'readwrite');
+              tx.objectStore(BGM_DB_STORE).delete(`vault:${tr.id}`);
+              tx.oncomplete = () => resolve();
+              tx.onerror = () => resolve();
+            } catch (e) { resolve(); }
+          });
+        }
+      }
+      ostVault = [];
+      renderOstVaultUI();
+      updateBgmUI();
+      showToast('Brankas OST dikosongkan');
+    }
+
+    async function aiAutoClassifyOstVault() {
+      if (!ostVault.length) { showToast('Upload minimal 1 MP3 ke Brankas OST dulu!', true); return; }
+      if (!(aiConfig.apiKey || '').trim()) {
+        showToast('Isi Gemini API Key di bawah dulu untuk Auto-Profil OST AI', true);
+        return;
+      }
+      const btn = document.getElementById('btnAiAutoGroupOst');
+      if (btn) { btn.disabled = true; btn.textContent = '⏳ Menyusun Profil OST...'; }
+      try {
+        const listText = ostVault.map((t, i) => `${i}: ${t.title}`).join('\n');
+        const prompt = [
+          'Kamu pakar OST Anime Naruto & Naruto Shippuden (karya Yasuharu Takanashi & Toshio Masuda).',
+          'Untuk SETIAP judul OST di bawah, tentukan:',
+          '1. "m": 1 kategori mood PALING PAS dari 9 pilihan: calm (santai/desa) | comedy (kocak/ramen) | mission (misi/investigasi/misteri) | tense (tegang/villain/organisasi gelap) | anger (amarah/emosi memuncak) | battle (pertarungan cepat/taijutsu) | heroic (comeback epik/jurus pamungkas) | sad (haru/ikatan/romantis/kenangan) | tragic (duka mendalam/pengorbanan/tragis).',
+          '2. "v": catatan nuansa singkat 4-8 kata bahasa Indonesia agar Sutradara AI tahu persis adegan mana yang cocok untuk lagu ini (misal: "comeback heroik membalikkan keadaan", "amarah memuncak aura panas", "suasana pulang santai di desa").',
+          'Balas HANYA JSON valid:',
+          '{"p": {"0": {"m": "battle", "v": "duel cepat kejar-kejaran shinobi"}, "1": {"m": "tragic", "v": "duka pengorbanan dan kehilangan berat"}}}',
+          '',
+          listText
+        ].join('\n');
+        const res = await callGeminiJSON(prompt, null, { temperature: 0.15, maxOutputTokens: 4096, retries: 1, timeoutMs: 40000 });
+        const map = (res && res.p && typeof res.p === 'object') ? res.p : ((res && res.g && typeof res.g === 'object') ? res.g : {});
+        let updated = 0;
+        for (let i = 0; i < ostVault.length; i++) {
+          const entry = map[String(i)];
+          if (!entry) continue;
+          const m = typeof entry === 'string' ? entry : (entry.m || '');
+          const v = typeof entry === 'object' && entry.v ? String(entry.v).trim().slice(0, 90) : '';
+          const patch = {};
+          if (m && MOOD_DEFS[m] && !ostVault[i].manualMood) {
+            patch.mood = m;
+            patch.manualMood = false;
+          }
+          if (v && !(ostVault[i].manualNote && ostVault[i].aiNote)) {
+            patch.aiNote = v;
+            patch.manualNote = false;
+          }
+          if (patch.mood || patch.aiNote) {
+            updated++;
+            await updateOstTrackMeta(ostVault[i].id, patch, true);
+          }
+        }
+        renderOstVaultUI();
+        updateBgmUI();
+        showToast(`✨ Auto-Profil AI selesai! ${updated} OST punya kategori & catatan nuansa.`);
+      } catch (err) {
+        showToast('Gagal Auto-Profil OST AI: ' + err.message, true);
+      } finally {
+        if (btn) { btn.disabled = false; btn.innerHTML = '&#10024; Auto-Profil OST AI (9 Mood)'; }
       }
     }
 
@@ -5037,6 +5521,9 @@
     const bgmState = {
       isPlaying: false,
       activeMood: 'calm',
+      activeTrackId: null,
+      activeTrackTitle: '',
+      activeTriggerLabel: '',
       activeAmbient: 'none',
       sourceLabel: 'Radar Offline',
       manualOverride: false,
@@ -5047,7 +5534,6 @@
       synthStep: 0,
       synthMasterGain: null,
       ambientNodes: null,
-      activeGenre: 'fantasy',
       previewingKey: null
     };
     bgmState.audioEls.forEach(a => { a.loop = true; a.preload = 'auto'; a.volume = 0; });
@@ -5124,18 +5610,19 @@
       }
     }
 
-    // 5 Distinct Musical Synth Patterns with Genre Vibe Shading (Fantasy / Lover / Sinema)
-    function startSynthLoop(mood, genre = null) {
+    // 9-Mood Built-in Procedural Synth Patterns (Fallback when Brankas OST is empty)
+    function startSynthLoop(mood) {
       stopSynthLoop();
       ensureAudioCtx();
       bgmState.synthStep = 0;
-      const g = GENRE_DEFS[genre] ? genre : getActiveBgmGenre();
-      // Subtle pitch & tempo color per genre so even built-in synth has distinct vibe!
-      const pMult = g === 'lover' ? 1.122 : (g === 'sinema' ? 0.891 : 1.0);
-      const tMult = g === 'lover' ? 1.12 : (g === 'sinema' ? 0.94 : 1.0);
-      const leadWave = g === 'lover' ? 'sine' : (g === 'sinema' ? 'sawtooth' : 'triangle');
+      const g = 'fantasy';
+      const baseMood = (mood === 'heroic' || mood === 'anger') ? 'battle'
+        : (mood === 'mission' ? 'tense' : (mood === 'tragic' ? 'sad' : mood));
+      const pMult = mood === 'heroic' ? 1.122 : (mood === 'anger' ? 0.944 : (mood === 'tragic' ? 0.891 : (mood === 'mission' ? 1.06 : 1.0)));
+      const tMult = mood === 'anger' ? 0.90 : (mood === 'tragic' ? 1.16 : 1.0);
+      const leadWave = (mood === 'anger' || mood === 'heroic') ? 'sawtooth' : 'triangle';
 
-      if (mood === 'calm') {
+      if (baseMood === 'calm') {
         // Warm mellow lo-fi chord pad + gentle chime arpeggio
         const chords = [
           [261.63, 329.63, 392.00, 493.88], // Cmaj7
@@ -5154,7 +5641,7 @@
         };
         tick();
         bgmState.synthTimer = setInterval(tick, Math.round(620 * tMult));
-      } else if (mood === 'battle') {
+      } else if (baseMood === 'battle') {
         // Energetic RPG / Anime Battle Pulse (D minor driving bass + lead + percussion)
         const bass = [146.83, 146.83, 174.61, 164.81, 130.81, 130.81, 146.83, 196.00];
         const lead = [587.33, 0, 659.25, 698.46, 587.33, 523.25, 440.00, 523.25, 587.33, 0, 698.46, 783.99, 659.25, 587.33, 523.25, 440.00];
@@ -5169,7 +5656,7 @@
         };
         tick();
         bgmState.synthTimer = setInterval(tick, Math.round(220 * tMult));
-      } else if (mood === 'tense') {
+      } else if (baseMood === 'tense') {
         // Dark cinematic suspense drone + sparse eerie chimes
         const pings = [311.13, 0, 0, 293.66, 0, 392.00, 0, 277.18];
         const tick = () => {
@@ -5184,7 +5671,7 @@
         };
         tick();
         bgmState.synthTimer = setInterval(tick, 680);
-      } else if (mood === 'sad') {
+      } else if (baseMood === 'sad') {
         // Slow tender emotional piano-style arpeggio (Am - F - C - G)
         const seq = [
           220.00, 329.63, 440.00, 523.25,
@@ -5242,19 +5729,45 @@
       }, stepMs);
     }
 
-    function switchBgmMood(newMood, forceRestart = false, overrideGenre = null) {
-      if (!MOOD_DEFS[newMood]) newMood = 'calm';
-      const targetGenre = GENRE_DEFS[overrideGenre] ? overrideGenre : getActiveBgmGenre();
-      const sameTrack = (bgmState.activeMood === newMood && bgmState.activeGenre === targetGenre && bgmState.isPlaying);
-      bgmState.activeMood = newMood;
-      bgmState.activeGenre = targetGenre;
+    function pickVaultTrackForMood(mood, excludeId = null) {
+      // Only pick general mood tracks (skip tracks locked to a special trigger keyword like Kagerou!)
+      const unlocked = ostVault.filter(t => !parseTriggerKeywords(t.triggerKeywords).length);
+      let pool = unlocked.filter(t => t.mood === mood);
+      if (!pool.length && Array.isArray(MOOD_NEIGHBORS[mood])) {
+        for (const nb of MOOD_NEIGHBORS[mood]) {
+          const nbPool = unlocked.filter(t => t.mood === nb);
+          if (nbPool.length) { pool = nbPool; break; }
+        }
+      }
+      if (!pool.length) pool = unlocked;
+      if (!pool.length) return null;
+      if (excludeId && pool.length > 1) {
+        const idx = pool.findIndex(t => t.id === excludeId);
+        if (idx >= 0) return pool[(idx + 1) % pool.length];
+      }
+      // Keep current track if it's already in this mood pool so page flips stay smooth!
+      if (!excludeId && bgmState.activeTrackId && pool.some(t => t.id === bgmState.activeTrackId)) {
+        return pool.find(t => t.id === bgmState.activeTrackId);
+      }
+      return pool[Math.floor(Math.random() * pool.length)];
+    }
+
+    function playVaultTrackObj(trackObj, moodHint = null, forceRestart = false, triggerLabel = '') {
+      if (!trackObj || !trackObj.url) return false;
+      const nextMood = MOOD_DEFS[moodHint] ? moodHint : (MOOD_DEFS[trackObj.mood] ? trackObj.mood : 'calm');
+      const isSame = (bgmState.activeTrackId === trackObj.id && bgmState.isPlaying);
+
+      bgmState.activeMood = nextMood;
+      bgmState.activeTrackId = trackObj.id;
+      bgmState.activeTrackTitle = trackObj.title;
+      bgmState.activeTriggerLabel = triggerLabel || '';
       updateBgmUI();
 
-      if (!prefs.bgmEnabled && !overrideGenre) {
+      if (!prefs.bgmEnabled && !bgmState.previewingKey) {
         stopAllBgmAudio();
-        return;
+        return true;
       }
-      if (sameTrack && !forceRestart) return;
+      if (isSame && !forceRestart) return true;
 
       bgmState.isPlaying = true;
       const targetVol = Math.max(0.04, Math.min(1, (prefs.bgmVolume || 35) / 100));
@@ -5262,20 +5775,56 @@
       const nextIdx = 1 - bgmState.activeElIdx;
       const nextEl = bgmState.audioEls[nextIdx];
 
-      const custom = getTrackFor(targetGenre, newMood);
-      if (custom && custom.url) {
-        stopSynthLoop();
-        nextEl.src = custom.url;
-        nextEl.currentTime = 0;
-        nextEl.volume = 0;
-        const p = nextEl.play();
-        if (p && typeof p.catch === 'function') p.catch(() => {});
-        fadeAudioElements(curEl.paused ? null : curEl, nextEl, targetVol, 1100);
-        bgmState.activeElIdx = nextIdx;
-      } else {
-        if (!curEl.paused) fadeAudioElements(curEl, null, 0, 650);
-        startSynthLoop(newMood, targetGenre);
+      stopSynthLoop();
+      nextEl.src = trackObj.url;
+      nextEl.currentTime = 0;
+      nextEl.volume = 0;
+      const p = nextEl.play();
+      if (p && typeof p.catch === 'function') p.catch(() => {});
+      fadeAudioElements(curEl.paused ? null : curEl, nextEl, targetVol, 1150);
+      bgmState.activeElIdx = nextIdx;
+      updateBgmUI();
+      startAmbientVisual();
+      return true;
+    }
+
+    function switchBgmMood(newMood, forceRestart = false, specificTrackId = null, triggerLabel = '') {
+      if (!MOOD_DEFS[newMood]) newMood = 'calm';
+
+      // 1. If a specific vault track ID is requested (AI Director / Special Trigger / Manual pick)
+      if (specificTrackId) {
+        const exact = ostVault.find(t => t.id === specificTrackId);
+        if (exact) {
+          playVaultTrackObj(exact, newMood, forceRestart, triggerLabel);
+          return;
+        }
       }
+
+      // 2. Otherwise pick matching unlocked track from Brankas OST for this mood
+      const poolTrack = pickVaultTrackForMood(newMood, forceRestart ? bgmState.activeTrackId : null);
+      if (poolTrack) {
+        playVaultTrackObj(poolTrack, newMood, forceRestart, triggerLabel);
+        return;
+      }
+
+      // 3. Fallback to built-in procedural synth if Brankas OST has no track yet
+      const sameSynth = (bgmState.activeMood === newMood && !bgmState.activeTrackId && bgmState.isPlaying);
+      bgmState.activeMood = newMood;
+      bgmState.activeTrackId = null;
+      bgmState.activeTrackTitle = '';
+      bgmState.activeTriggerLabel = '';
+      updateBgmUI();
+
+      if (!prefs.bgmEnabled && !bgmState.previewingKey) {
+        stopAllBgmAudio();
+        return;
+      }
+      if (sameSynth && !forceRestart) return;
+
+      bgmState.isPlaying = true;
+      const curEl = bgmState.audioEls[bgmState.activeElIdx];
+      if (!curEl.paused) fadeAudioElements(curEl, null, 0, 650);
+      startSynthLoop(newMood);
       updateBgmUI();
       startAmbientVisual();
     }
@@ -5283,11 +5832,13 @@
     function stopAllBgmAudio() {
       bgmState.isPlaying = false;
       bgmState.previewingKey = null;
+      bgmState.activeTriggerLabel = '';
       stopSynthLoop();
       if (bgmState.fadeTimer) { clearInterval(bgmState.fadeTimer); bgmState.fadeTimer = null; }
       bgmState.audioEls.forEach(a => { try { a.pause(); a.volume = 0; } catch (e) {} });
       stopAmbientSfx();
       updateBgmUI();
+      renderOstVaultUI();
     }
 
     // Optional Ambient SFX Layer (Gentle Rain / Night Wind via WebAudio)
@@ -5366,6 +5917,7 @@
       if (!hidden) {
         hideRSettings();
         hideREffects();
+        updateBgmUI();
       }
       if (isPaginatedMode()) scheduleRepaginate();
     }
@@ -5374,7 +5926,8 @@
       prefs.bgmEnabled = !prefs.bgmEnabled;
       savePrefs();
       if (prefs.bgmEnabled) {
-        switchBgmMood(bgmState.activeMood, true);
+        if (prefs.bgmAuto) evaluateVisibleMoodNow();
+        else switchBgmMood(bgmState.activeMood, true, bgmState.activeTrackId);
         showToast('Musik Latar AKTIF');
       } else {
         stopAllBgmAudio();
@@ -5383,24 +5936,32 @@
       updateBgmUI();
     }
 
-    // 1-TAP GENRE CYCLE IN READER: Fantasy -> Lover -> Sinema -> Fantasy
-    function cycleBgmGenre() {
-      const cur = getActiveBgmGenre();
-      const idx = GENRE_KEYS.indexOf(cur);
-      const next = GENRE_KEYS[(idx + 1) % GENRE_KEYS.length];
-      prefs.bgmGenre = next;
-      modalBgmGenre = next;
-      savePrefs();
-
-      const gd = GENRE_DEFS[next];
-      if (prefs.bgmEnabled) {
-        switchBgmMood(bgmState.activeMood, true, next);
-      } else {
-        bgmState.activeGenre = next;
-        updateBgmUI();
+    function cycleNextVaultTrack() {
+      if (!ostVault.length) {
+        showToast('Brankas OST masih kosong — upload MP3 di Menu 3 (Musik)', true);
+        return;
       }
-      const hasCustom = Boolean(getTrackFor(next, bgmState.activeMood));
-      showToast(`Genre Musik: ${gd.icon} ${gd.label} (${hasCustom ? 'MP3 Sendiri' : 'Synth Bawaan'})`);
+      let pool = ostVault.filter(t => t.mood === bgmState.activeMood);
+      if (pool.length <= 1) pool = ostVault;
+      const curIdx = pool.findIndex(t => t.id === bgmState.activeTrackId);
+      const nextTr = pool[(curIdx + 1) % pool.length];
+      prefs.bgmEnabled = true;
+      bgmState.sourceLabel = 'Ganti Lagu';
+      playVaultTrackObj(nextTr, nextTr.mood, true);
+      showToast(`⏭ Memutar: ${nextTr.title}`);
+    }
+
+    function pickManualVaultTrack(trackId) {
+      if (!trackId) return;
+      const tr = ostVault.find(t => t.id === trackId);
+      if (!tr) return;
+      prefs.bgmAuto = false;
+      prefs.bgmEnabled = true;
+      bgmState.manualOverride = true;
+      bgmState.sourceLabel = 'Pilihan Manual';
+      savePrefs();
+      playVaultTrackObj(tr, tr.mood, true);
+      showToast(`🎵 Memutar: ${tr.title}`);
     }
 
     function toggleBgmAutoMode() {
@@ -5410,9 +5971,9 @@
       updateBgmUI();
       if (prefs.bgmAuto) {
         evaluateVisibleMoodNow();
-        showToast('Auto-Mood AKTIF — musik mengikuti adegan cerita!');
+        showToast('✨ Auto-OST AI AKTIF — lagu mengikuti adegan cerita!');
       } else {
-        showToast('Mode Manual — pilih suasana musik sesukamu');
+        showToast('Mode Manual — pilih mood atau lagu OST sesukamu');
       }
     }
 
@@ -5429,41 +5990,65 @@
       prefs.bgmAuto = false;
       prefs.bgmEnabled = true;
       bgmState.manualOverride = true;
-      bgmState.sourceLabel = 'Pilihan Manual';
+      bgmState.sourceLabel = 'Mood Manual';
       savePrefs();
-      switchBgmMood(mood, true);
-      showToast(`Musik diganti ke ${MOOD_DEFS[mood].icon} ${MOOD_DEFS[mood].label}`);
+      switchBgmMood(mood, true, null);
+      const label = bgmState.activeTrackTitle ? `🎵 ${bgmState.activeTrackTitle}` : `${MOOD_DEFS[mood].icon} ${MOOD_DEFS[mood].label}`;
+      showToast(`Musik diganti ke ${label}`);
     }
 
     function updateBgmUI() {
-      const gKey = getActiveBgmGenre();
-      const g = GENRE_DEFS[gKey];
       const m = MOOD_DEFS[bgmState.activeMood] || MOOD_DEFS.calm;
       const pill = document.getElementById('btnRMoodPill');
       const lbl = document.getElementById('rMoodPillLabel');
+      const shortTitle = bgmState.activeTrackTitle
+        ? (bgmState.activeTrackTitle.length > 18 ? bgmState.activeTrackTitle.slice(0, 17) + '…' : bgmState.activeTrackTitle)
+        : '';
+
       if (pill && lbl) {
         pill.classList.toggle('muted-bgm', !prefs.bgmEnabled);
         pill.classList.toggle('playing', prefs.bgmEnabled && bgmState.isPlaying);
-        lbl.textContent = prefs.bgmEnabled ? `${g.icon} ${m.icon} ${m.label}` : '🔇 BGM Mati';
+        if (!prefs.bgmEnabled) {
+          lbl.textContent = '🔇 BGM Mati';
+        } else if (bgmState.activeTriggerLabel) {
+          lbl.textContent = `🎯 ${shortTitle || m.label}`;
+        } else if (shortTitle) {
+          lbl.textContent = `${m.icon} ${shortTitle}`;
+        } else {
+          lbl.textContent = `${m.icon} ${m.label}`;
+        }
       }
       const pBtn = document.getElementById('btnBgmPower');
       if (pBtn) {
         pBtn.classList.toggle('active', prefs.bgmEnabled);
         pBtn.innerHTML = prefs.bgmEnabled ? '&#127925; Musik: ON' : '&#128263; Musik: OFF';
       }
-      const gBtn = document.getElementById('btnBgmGenreCycle');
-      if (gBtn) {
-        gBtn.textContent = `${g.icon} Genre: ${g.label}`;
-      }
       const aBtn = document.getElementById('btnBgmAutoMode');
       if (aBtn) aBtn.classList.toggle('active', prefs.bgmAuto);
       const ambBtn = document.getElementById('btnAmbientSfx');
       if (ambBtn) ambBtn.classList.toggle('active', prefs.ambientEnabled);
 
+      const sel = document.getElementById('rVaultTrackSelect');
+      if (sel) {
+        if (ostVault.length) {
+          sel.classList.remove('hidden');
+          const sig = ostVault.map(t => t.id + ':' + t.title).join('|');
+          if (sel.dataset.sig !== sig) {
+            sel.dataset.sig = sig;
+            sel.innerHTML = '<option value="">-- Pilih Lagu Brankas --</option>' +
+              ostVault.map(t => `<option value="${escapeHtml(t.id)}">${MOOD_DEFS[t.mood] ? MOOD_DEFS[t.mood].icon : '🎵'} ${escapeHtml(t.title)}${t.triggerKeywords ? ' 🎯' : ''}</option>`).join('');
+          }
+          sel.value = bgmState.activeTrackId || '';
+        } else {
+          sel.classList.add('hidden');
+        }
+      }
+
       const srcBadge = document.getElementById('rMoodSourceBadge');
       if (srcBadge) {
-        const trackKind = getTrackFor(gKey, bgmState.activeMood) ? 'MP3 Sendiri' : 'Synth Bawaan';
-        srcBadge.textContent = `${bgmState.sourceLabel} · ${g.icon} ${g.label} · ${trackKind}`;
+        const nowTrack = bgmState.activeTrackTitle ? `🎵 ${bgmState.activeTrackTitle}` : '🎹 Synth Bawaan';
+        const trig = bgmState.activeTriggerLabel ? ` · 🎯 ${bgmState.activeTriggerLabel}` : '';
+        srcBadge.textContent = `${nowTrack}${trig} · ${bgmState.sourceLabel}`;
       }
 
       document.querySelectorAll('#rManualMoodRow [data-mood]').forEach(b => {
@@ -5472,13 +6057,17 @@
     }
 
     // =========================================================
-    // OFFLINE KEYWORD RADAR (ANTI-FALSE-POSITIVE FALLBACK)
+    // OFFLINE KEYWORD RADAR + SPECIAL TRIGGER DETECTOR (E.G. KAGEROU)
     // =========================================================
     const OFFLINE_MOOD_KEYWORDS = {
-      battle: ['serang', 'menyerang', 'bertarung', 'tarung', 'pedang', 'tinju', 'hantam', 'tebas', 'menghindar', 'ledakan', 'meledak', 'jurus', 'tempur', 'pertempuran', 'kuda-kuda', 'tendang', 'darah', 'terpental', 'perisai', 'sihir tempur', 'tumbang', 'menghajar', 'bentrok'],
-      tense:  ['bayangan', 'gelap', 'misteri', 'ancaman', 'jebakan', 'waspada', 'merinding', 'sunyi', 'mengintai', 'musuh', 'mengepung', 'bahaya', 'tengah malam', 'mencekam', 'rahasia', 'pembunuh', 'kutukan', 'mengancam', 'curiga', 'tegang'],
-      sad:    ['air mata', 'menangis', 'tangis', 'sedih', 'pilu', 'rindu', 'peluk', 'memeluk', 'kenangan', 'hati', 'merona', 'berdebar', 'sayang', 'cinta', 'berbisik lembut', 'kehilangan', 'duka', 'menyesal', 'sendirian', 'terharu'],
-      comedy: ['tertawa', 'ngakak', 'kocak', 'konyol', 'lelucon', 'nyengir', 'menyengir', 'roti diskon', 'salah paham', 'menguap', 'malas', 'kesal', 'cengengesan', 'melotot', 'bodoh', 'gila', 'hahaha', 'wkwk', 'ketawa']
+      heroic:  ['membalikkan keadaan', 'jurus pamungkas', 'tidak akan menyerah', 'pantang menyerah', 'tekad api', 'bangkit kembali', 'rasenshuriken', 'susanoo', 'mode bijuu', 'sage mode', 'kemenangan', 'melindungi desa', 'percaya padaku', 'comeback', 'harapan terakhir'],
+      anger:   ['murka', 'amarah', 'geram', 'mengamuk', 'dendam', 'kebencian', 'tidak akan kumaafkan', 'mata memerah', 'chakra merah', 'kyuubi', 'berteriak marah', 'membenci', 'naik pitam', 'meluap', 'berani-beraninya'],
+      battle:  ['serang', 'menyerang', 'bertarung', 'tarung', 'pedang', 'kunai', 'shuriken', 'tinju', 'hantam', 'tebas', 'menghindar', 'ledakan', 'meledak', 'jurus', 'jutsu', 'rasengan', 'chidori', 'tempur', 'pertempuran', 'kuda-kuda', 'tendang', 'terpental', 'bentrok'],
+      mission: ['misi', 'gulungan', 'hokage', 'investigasi', 'penyelidikan', 'menyusup', 'penyamaran', 'petunjuk', 'laporan', 'intelijen', 'strategi', 'rencana', 'jejak', 'janggal', 'aneh', 'tugas rahasia', 'anbu'],
+      tense:   ['bayangan', 'gelap', 'misteri', 'ancaman', 'jebakan', 'waspada', 'merinding', 'sunyi', 'mengintai', 'musuh', 'mengepung', 'bahaya', 'mencekam', 'pembunuh', 'kutukan', 'mengancam', 'curiga', 'tegang', 'disergap', 'jubah hitam'],
+      tragic:  ['gugur', 'mengembuskan napas', 'berkorban', 'pengorbanan', 'bersimbah darah', 'tewas', 'kematian', 'kehancuran', 'putus asa', 'hancur lebur', 'tak bernyawa', 'luka parah', 'sekarat', 'tragis', 'pemakaman'],
+      sad:     ['air mata', 'menangis', 'tangis', 'sedih', 'pilu', 'rindu', 'peluk', 'memeluk', 'kenangan', 'merona', 'berdebar', 'sayang', 'cinta', 'berbisik lembut', 'kehilangan', 'duka', 'menyesal', 'sendirian', 'terharu', 'ikatan'],
+      comedy:  ['tertawa', 'ngakak', 'kocak', 'konyol', 'lelucon', 'nyengir', 'menyengir', 'ramen', 'ichiraku', 'salah paham', 'menguap', 'malas', 'cengengesan', 'melotot', 'bodoh', 'hahaha', 'wkwk', 'ketawa']
     };
 
     function detectOfflineMood(text) {
@@ -5491,7 +6080,6 @@
         for (const w of words) {
           if (low.includes(w)) sc += (w.includes(' ') || w.length >= 7 ? 2 : 1);
         }
-        // Require at least score >= 2 to prevent false triggers!
         if (sc >= 2 && sc > bestScore) {
           bestScore = sc;
           bestMood = m;
@@ -5505,7 +6093,37 @@
       return { mood: bestMood, ambient };
     }
 
-    // Evaluate mood for the CURRENTLY VISIBLE PAGE or SCROLL VIEWPORT
+    function matchSpecialTriggerTrackOnText(visibleText, currentMood) {
+      const txt = String(visibleText || '');
+      if (!txt) return null;
+      const specialTracks = ostVault.filter(t => parseTriggerKeywords(t.triggerKeywords).length > 0);
+      if (!specialTracks.length) return null;
+
+      let bestHit = null;
+      let bestCount = 0;
+      for (const tr of specialTracks) {
+        const kws = parseTriggerKeywords(tr.triggerKeywords);
+        let hits = 0;
+        let matchedKw = '';
+        for (const kw of kws) {
+          const esc = kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+          const m = txt.match(new RegExp(`\\b${esc}\\b`, 'gi'));
+          if (m && m.length) {
+            hits += m.length;
+            if (!matchedKw) matchedKw = kw;
+          }
+        }
+        // Trigger if mentioned >=2 times on visible page, OR >=1 time during tense/battle scene!
+        const qualifies = (hits >= 2) || (hits >= 1 && ['tense', 'battle', 'anger', 'mission', 'heroic'].includes(currentMood));
+        if (qualifies && hits > bestCount) {
+          bestCount = hits;
+          bestHit = { track: tr, keyword: matchedKw };
+        }
+      }
+      return bestHit;
+    }
+
+    // Evaluate mood & exact OST track for CURRENTLY VISIBLE PAGE or SCROLL VIEWPORT
     function evaluateVisibleMoodNow() {
       const item = episodeList.find(x => x.id === readingId);
       if (!item || !prefs.bgmAuto) return;
@@ -5515,13 +6133,13 @@
 
       if (isPaginatedMode()) {
         const container = document.getElementById('bookPaper');
-        const pEls = Array.from(container.querySelectorAll('p[data-pidx]'));
+        const pEls = Array.from(container.querySelectorAll('p[data-pidx], div[data-pidx]'));
         pIndices = pEls.map(el => Number(el.dataset.pidx)).filter(n => !Number.isNaN(n));
         visibleText = pEls.map(el => el.textContent).join(' ');
       } else {
         const scroller = document.getElementById('readerScrollBox');
         const sRect = scroller.getBoundingClientRect();
-        const pEls = Array.from(document.querySelectorAll('#readerArticle p[data-pidx]')).filter(el => {
+        const pEls = Array.from(document.querySelectorAll('#readerArticle p[data-pidx], #readerArticle div[data-pidx]')).filter(el => {
           const r = el.getBoundingClientRect();
           return r.bottom >= sRect.top && r.top <= sRect.bottom;
         });
@@ -5529,10 +6147,12 @@
         visibleText = pEls.map(el => el.textContent).join(' ');
       }
 
-      // Priority 1: Use Saved Gemini AI Director Mood Map (Ultra-Accurate Page/Viewport Scoring!)
+      // Priority 1: Use Saved Gemini AI Director Mood & Exact OST Track Map!
       if (Array.isArray(item.aiMoodMap) && item.aiMoodMap.length && pIndices.length) {
-        const scores = { calm: 0, battle: 0, tense: 0, sad: 0, comedy: 0 };
+        const scores = { calm: 0, comedy: 0, mission: 0, tense: 0, anger: 0, battle: 0, heroic: 0, sad: 0, tragic: 0 };
         const ambCounts = { rain: 0, wind: 0 };
+        const trackScores = {};
+
         pIndices.forEach((idx, pos) => {
           const m = item.aiMoodMap[idx];
           const posWeight = 1 + (pos / Math.max(1, pIndices.length)) * 0.35;
@@ -5542,27 +6162,66 @@
             if (a === 'rain') ambCounts.rain++;
             else if (a === 'wind') ambCounts.wind++;
           }
+          if (Array.isArray(item.aiTrackMap)) {
+            const tid = item.aiTrackMap[idx];
+            if (tid && ostVault.some(v => v.id === tid)) {
+              trackScores[tid] = (trackScores[tid] || 0) + posWeight;
+            }
+          }
         });
-        // Small hysteresis bonus (+0.35) to active mood so boundary pages stay cinematic & smooth
-        if (bgmState.activeMood && scores[bgmState.activeMood] > 0) {
-          scores[bgmState.activeMood] += 0.35;
-        }
-        let chosen = 'calm';
+
+        if (bgmState.activeMood && scores[bgmState.activeMood] > 0) scores[bgmState.activeMood] += 0.35;
+        let chosenMood = 'calm';
         let bestSc = -1;
-        ['battle', 'tense', 'sad', 'comedy', 'calm'].forEach(k => {
-          if (scores[k] > bestSc) { bestSc = scores[k]; chosen = k; }
+        ['heroic', 'anger', 'battle', 'tragic', 'tense', 'mission', 'sad', 'comedy', 'calm'].forEach(k => {
+          if (scores[k] > bestSc) { bestSc = scores[k]; chosenMood = k; }
         });
+
+        // Pick winning AI track (with smooth hysteresis bonus +0.4 for currently playing track)
+        let chosenTrackId = null;
+        if (bgmState.activeTrackId && trackScores[bgmState.activeTrackId] > 0) {
+          trackScores[bgmState.activeTrackId] += 0.4;
+        }
+        let bestTrSc = -1;
+        Object.entries(trackScores).forEach(([tid, sc]) => {
+          if (sc > bestTrSc) { bestTrSc = sc; chosenTrackId = tid; }
+        });
+
+        // Retroactive Special Trigger Check: if user set a new custom trigger (e.g. Kagerou) AFTER scanning, honour it immediately!
+        const hasFreshAiVault = Boolean(chosenTrackId && item.aiVaultSig === getCurrentVaultTriggerSig());
+        let trigLbl = '';
+        if (!hasFreshAiVault) {
+          const trigHit = matchSpecialTriggerTrackOnText(visibleText, chosenMood);
+          if (trigHit) {
+            chosenTrackId = trigHit.track.id;
+            trigLbl = trigHit.keyword;
+          }
+        } else if (chosenTrackId) {
+          const trObj = ostVault.find(v => v.id === chosenTrackId);
+          if (trObj && parseTriggerKeywords(trObj.triggerKeywords).length) {
+            trigLbl = parseTriggerKeywords(trObj.triggerKeywords)[0];
+          }
+        }
+
         const detectedAmb = ambCounts.rain > 0 ? 'rain' : (ambCounts.wind > 0 ? 'wind' : 'none');
-        bgmState.sourceLabel = (item.aiPrecisionVersion === '6.2') ? '⚡ AI Hemat 1-Call' : ((item.aiPrecisionVersion === '5.5' || item.aiPrecisionVersion === '6.1') ? '✨ Sutradara AI Ultra' : '✨ Sutradara AI Gemini');
-        switchBgmMood(chosen, false);
+        bgmState.sourceLabel = trigLbl ? `🎯 Tema Khusus (${trigLbl})` : (chosenTrackId ? '✨ Sutradara OST AI' : '⚡ Mood AI + Brankas');
+        switchBgmMood(chosenMood, false, chosenTrackId, trigLbl);
         startAmbientSfx(detectedAmb);
         return;
       }
 
-      // Priority 2: Offline Keyword Radar Fallback
+      // Priority 2: Offline Radar + Special Trigger + Brankas OST Mood Pool
       const off = detectOfflineMood(visibleText);
-      bgmState.sourceLabel = '⚡ Radar Offline';
-      switchBgmMood(off.mood, false);
+      const trigHit = matchSpecialTriggerTrackOnText(visibleText, off.mood);
+      if (trigHit) {
+        bgmState.sourceLabel = `🎯 Tema Khusus (${trigHit.keyword})`;
+        switchBgmMood(trigHit.track.mood || off.mood, false, trigHit.track.id, trigHit.keyword);
+        startAmbientSfx(off.ambient);
+        return;
+      }
+
+      bgmState.sourceLabel = ostVault.length ? '⚡ Radar Offline + Brankas' : '⚡ Radar Offline';
+      switchBgmMood(off.mood, false, null);
       startAmbientSfx(off.ambient);
     }
 
@@ -5943,14 +6602,29 @@
           true
         );
 
+        const vaultPromptLines = ostVault.length
+          ? ostVault.map((t, idx) => {
+              const kws = parseTriggerKeywords(t.triggerKeywords);
+              const vibePart = t.aiNote ? (t.manualNote ? ` — [ARAHAN PENULIS: ${t.aiNote}]` : ` — ${t.aiNote}`) : '';
+              const ruleNote = kws.length
+                ? ` <<ATURAN KHUSUS: WAJIB & KHUSUS untuk kemunculan/adegan "${kws.join(' / ')}" (menggantikan tema lama lagu ini), JANGAN pakai di adegan biasa!>>`
+                : '';
+              return `${idx}: ${t.title} [${t.mood}]${vibePart}${ruleNote}`;
+            })
+          : [];
+
+        const hasVaultOst = vaultPromptLines.length > 0;
         const prompt = [
-          'Kamu Sutradara Dialog, Musik & Pencatat Recap Detail Novel. Balas HANYA JSON valid.',
+          'Kamu Sutradara Dialog, Sutradara OST Naruto & Pencatat Recap Detail Novel. Balas HANYA JSON valid.',
           `Bab ini punya ${paras.length} paragraf [0..${paras.length - 1}]. Tanda D=Dialog, N=Narasi.`,
           knownSavedChars.length ? `Nama kanonik bab sebelumnya (pakai persis jika sama): ${knownSavedChars.join(', ')}` : '',
+          hasVaultOst ? `DAFTAR BRANKAS OST TERSEDIA (indeks 0..${ostVault.length - 1}):\n${vaultPromptLines.join('\n')}` : '',
           'FORMAT JSON WAJIB:',
           '{',
           '  "c": ["NamaTokoh0", "NamaTokoh1"],',
-          '  "m": [[0, 45, "calm", "none"], [46, 110, "comedy", "none"]],',
+          hasVaultOst
+            ? '  "m": [[0, 45, "calm", "none", 0], [46, 110, "battle", "none", 2]],'
+            : '  "m": [[0, 45, "calm", "none"], [46, 110, "comedy", "none"]],',
           '  "d": {"1": 0, "3": 1},',
           '  "r": ["poin detail 1 (20-35 kata)", "poin detail 2", "... (6 sampai 8 poin kronologis)"],',
           '  "t": [{"n": "NamaTokoh", "l": "Lokasi terakhir", "s": "Status, kondisi & perkembangan terbaru di bab ini"}],',
@@ -5958,7 +6632,9 @@
           '}',
           'ATURAN:',
           '1. "c": daftar nama pendek kanonik tokoh (gabungkan panggilan spt "Kak Sinta" -> "Sinta").',
-          '2. "m": rentang adegan musik mencakup 0 sampai ' + (paras.length - 1) + '. Mood: calm|battle|tense|sad|comedy. Ambient: none|rain|wind.',
+          hasVaultOst
+            ? `2. "m": rentang adegan musik mencakup 0 sampai ${paras.length - 1}. Format tiap segmen: [awal, akhir, mood(calm|comedy|mission|tense|anger|battle|heroic|sad|tragic), ambient(none|rain|wind), indeks_OST(0..${ostVault.length - 1})]. MANFAATKAN seluruh variasi daftar OST secara kreatif & akurat sesuai judul/catatan nuansa asli OST Naruto (jangan cuma mengulang 2-3 lagu yang sama jika ada OST lain yang lebih tepat nuansanya!). Buat pergantian lagu sinematik (~20-35 paragraf per lagu kecuali ada perubahan adegan drastis). PATUHI <<ATURAN KHUSUS>> bila ada (lagu bertanda khusus dipakai saat kata kunci itu muncul/beraksi, sedangkan semua adegan lain pilih bebas full AI dari sisa daftar OST!).`
+            : '2. "m": rentang adegan musik mencakup 0 sampai ' + (paras.length - 1) + '. Mood: calm|comedy|mission|tense|anger|battle|heroic|sad|tragic. Ambient: none|rain|wind.',
           '3. "d": isi HANYA indeks paragraf bertanda D (Dialog) -> angka indeks ke array "c" (0,1,2...). Hati-hati vokatif: di “Kau telambat, Rama!” yang dipanggil adalah Rama, jadi pembicaranya lawan bicaranya!',
           '4. "r": WAJIB 6 sampai 8 poin recap DETAIL & PANJANG (20-35 kata per poin), runtut kronologis dari awal bab, pertarungan/jurus, interaksi penting, sampai akhir bab.',
           '5. "t": status & lokasi terakhir 3-6 tokoh utama yang muncul di bab ini beserta perkembangannya.',
@@ -5986,9 +6662,10 @@
           if (!aliasLookup.has(low)) aliasLookup.set(low, nm);
         });
 
-        // 2. Decode music scene ranges `m` -> full paragraph mood & ambient arrays
+        // 2. Decode music scene ranges `m` -> full paragraph mood, ambient & exact OST track ID arrays
         const finalMoods = new Array(paras.length).fill('calm');
         const finalAmbients = new Array(paras.length).fill('none');
+        const finalTracks = new Array(paras.length).fill('');
         if (Array.isArray(res.m)) {
           res.m.forEach(seg => {
             if (!Array.isArray(seg) || seg.length < 3) return;
@@ -5996,9 +6673,17 @@
             const eIdx = Math.min(paras.length - 1, Math.round(Number(seg[1]) || sIdx));
             const mood = MOOD_DEFS[seg[2]] ? seg[2] : 'calm';
             const amb = (seg[3] === 'rain' || seg[3] === 'wind') ? seg[3] : 'none';
+            let trId = '';
+            if (seg.length >= 5 && ostVault.length) {
+              const tIdx = Math.round(Number(seg[4]));
+              if (!Number.isNaN(tIdx) && tIdx >= 0 && tIdx < ostVault.length) {
+                trId = ostVault[tIdx].id;
+              }
+            }
             for (let k = sIdx; k <= eIdx; k++) {
               finalMoods[k] = mood;
               finalAmbients[k] = amb;
+              if (trId) finalTracks[k] = trId;
             }
           });
         }
@@ -6045,6 +6730,8 @@
 
         item.aiMoodMap = smoothedMoods;
         item.aiAmbientMap = finalAmbients;
+        item.aiTrackMap = finalTracks.some(Boolean) ? finalTracks : null;
+        item.aiVaultSig = getCurrentVaultTriggerSig();
         item.aiSpeakerMap = finalSpeakers;
         item.aiCanonChars = uniqueChapterChars;
         item.aiParaCount = paras.length;
@@ -6165,9 +6852,8 @@ ${err.message}`, 'err');
       const sSl = document.getElementById('sfxVolSlider'); if (sSl) sSl.value = sv;
       const sLbl = document.getElementById('sfxVolLbl'); if (sLbl) sLbl.textContent = `${sv}%`;
       renderSfxSlotsUI();
-      modalBgmGenre = getActiveBgmGenre();
       updateApiStatusBadges();
-      renderBgmSlotsUI();
+      renderOstVaultUI();
     }
 
     function saveGeminiSettings(silent = false) {
@@ -6259,86 +6945,158 @@ ${err.message}`, 'err');
       savePrefs();
     }
 
-    function selectModalBgmGenre(genre) {
-      if (!GENRE_DEFS[genre]) return;
-      modalBgmGenre = genre;
-      renderBgmSlotsUI();
+    function setOstVaultFilter(f) {
+      ostVaultFilter = f || 'all';
+      renderOstVaultUI();
     }
 
-    function applyModalGenreAsActive() {
-      prefs.bgmGenre = modalBgmGenre;
-      savePrefs();
-      const gd = GENRE_DEFS[modalBgmGenre];
-      if (bgmState.isPlaying || !document.getElementById('readerOverlay').classList.contains('hidden')) {
-        if (prefs.bgmEnabled) switchBgmMood(bgmState.activeMood, true, modalBgmGenre);
-      } else {
-        updateBgmUI();
-      }
-      renderBgmSlotsUI();
-      showToast(`Genre aktif diubah ke ${gd.icon} ${gd.label}!`);
-    }
-
-    function previewMoodTrack(genre, mood) {
-      const pKey = `${genre}:${mood}`;
-      if (bgmState.previewingKey === pKey && bgmState.isPlaying) {
+    function previewVaultTrack(id) {
+      const tr = ostVault.find(x => x.id === id);
+      if (!tr) return;
+      if (bgmState.previewingKey === id && bgmState.isPlaying) {
         stopAllBgmAudio();
-        renderBgmSlotsUI();
+        renderOstVaultUI();
         return;
       }
-      bgmState.previewingKey = pKey;
-      switchBgmMood(mood, true, genre);
-      renderBgmSlotsUI();
+      bgmState.previewingKey = id;
+      bgmState.sourceLabel = 'Pratinjau Brankas';
+      playVaultTrackObj(tr, tr.mood, true);
+      renderOstVaultUI();
     }
 
-    function renderBgmSlotsUI() {
-      const wrap = document.getElementById('bgmSlotsContainer');
+    function renderOstVaultUI() {
+      const wrap = document.getElementById('ostVaultContainer');
+      const statsPill = document.getElementById('ostVaultStatsPill');
+      const clearBtn = document.getElementById('btnClearOstVault');
+
+      const totalKB = ostVault.reduce((acc, t) => acc + (t.sizeKB || 0), 0);
+      const totalMB = (totalKB / 1024).toFixed(1).replace('.', ',');
+      if (statsPill) statsPill.textContent = `${ostVault.length} lagu · ${totalMB} MB`;
+      if (clearBtn) clearBtn.classList.toggle('hidden', ostVault.length === 0);
+
+      // Update filter button counts & active highlight (9 Shinobi Moods)
+      const counts = { all: ostVault.length, special: 0, calm: 0, comedy: 0, mission: 0, tense: 0, anger: 0, battle: 0, heroic: 0, sad: 0, tragic: 0 };
+      ostVault.forEach(t => {
+        if (parseTriggerKeywords(t.triggerKeywords).length) counts.special++;
+        if (counts[t.mood] !== undefined) counts[t.mood]++;
+      });
+      const fltLabels = {
+        all: `Semua (${counts.all})`,
+        special: `🎯 Khusus (${counts.special})`,
+        calm: `☕ Santai (${counts.calm})`,
+        comedy: `😂 Komedi (${counts.comedy})`,
+        mission: `📜 Misi (${counts.mission})`,
+        tense: `🌙 Tegang (${counts.tense})`,
+        anger: `🔥 Amarah (${counts.anger})`,
+        battle: `⚔️ Battle (${counts.battle})`,
+        heroic: `🏆 Heroik (${counts.heroic})`,
+        sad: `🌸 Haru (${counts.sad})`,
+        tragic: `🥀 Tragis (${counts.tragic})`
+      };
+      document.querySelectorAll('#ostFilterRow .ost-filter-btn').forEach(b => {
+        const k = b.dataset.ostf;
+        b.classList.toggle('active', k === ostVaultFilter);
+        if (fltLabels[k]) b.textContent = fltLabels[k];
+      });
+
       if (!wrap) return;
+      const q = ((document.getElementById('ostSearchInput') && document.getElementById('ostSearchInput').value) || '').trim().toLowerCase();
 
-      // Update per-genre tab counters & active styling
-      GENRE_KEYS.forEach(gk => {
-        const cnt = MOOD_KEYS.filter(mk => Boolean(getTrackFor(gk, mk))).length;
-        const cntEl = document.getElementById(`genreCnt-${gk}`);
-        if (cntEl) cntEl.textContent = `${cnt}/5 MP3`;
-      });
-      document.querySelectorAll('#bgmGenreTabs .bgm-genre-tab').forEach(b => {
-        b.classList.toggle('active', b.dataset.genre === modalBgmGenre);
+      const filtered = ostVault.filter(t => {
+        if (ostVaultFilter === 'special' && !parseTriggerKeywords(t.triggerKeywords).length) return false;
+        if (MOOD_DEFS[ostVaultFilter] && t.mood !== ostVaultFilter) return false;
+        if (q) {
+          const hay = `${t.title} ${t.triggerKeywords || ''} ${t.aiNote || ''} ${t.mood}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
       });
 
-      const gd = GENRE_DEFS[modalBgmGenre] || GENRE_DEFS.fantasy;
-      const isCurrentlyActiveGenre = (getActiveBgmGenre() === modalBgmGenre);
-      const bannerTxt = document.getElementById('bgmGenreBannerText');
-      if (bannerTxt) bannerTxt.textContent = `${gd.icon} ${gd.label} — ${gd.desc}`;
-      const useBtn = document.getElementById('btnUseThisGenre');
-      if (useBtn) {
-        useBtn.textContent = isCurrentlyActiveGenre ? '✓ Genre Aktif' : 'Pakai Genre Ini';
-        useBtn.className = 'btn-mini ' + (isCurrentlyActiveGenre ? 'emerald-solid' : 'gold');
-        useBtn.style.padding = '4px 9px';
-        useBtn.style.fontSize = '0.71rem';
+      if (!ostVault.length) {
+        wrap.innerHTML = '<div style="font-size:0.79rem; color:var(--text-muted); text-align:center; padding:18px 10px; border:1px dashed var(--border); border-radius:12px;">Brankas OST masih kosong.<br>Ketuk <strong>+ Upload Banyak MP3 OST Sekaligus</strong> di atas untuk memasukkan semua OST Naruto-mu sekaligus (sementara ini otomatis pakai Synth Bawaan).</div>';
+        return;
+      }
+      if (!filtered.length) {
+        wrap.innerHTML = '<div style="font-size:0.78rem; color:var(--text-muted); text-align:center; padding:14px;">Tidak ada OST pada filter/pencarian ini.</div>';
+        return;
       }
 
       wrap.innerHTML = '';
-      MOOD_KEYS.forEach(m => {
-        const def = MOOD_DEFS[m];
-        const tr = getTrackFor(modalBgmGenre, m);
-        const pKey = `${modalBgmGenre}:${m}`;
-        const isPrev = bgmState.previewingKey === pKey && bgmState.isPlaying;
-        const row = document.createElement('div');
-        row.className = 'bgm-slot-row' + (tr ? ' has-mp3' : '');
-        row.innerHTML = `
-          <div class="bgm-slot-info">
-            <strong>${def.icon} ${def.label}</strong>
-            <span>${tr ? `🎵 MP3: ${escapeHtml(tr.name)} (${tr.sizeKB} KB)` : `🎹 Synth ${gd.label} Bawaan · ${def.desc}`}</span>
-          </div>
-          <div class="btn-group">
-            <button type="button" class="btn-mini ${isPrev ? 'gold-solid' : 'info'}" style="padding:6px 9px; font-size:0.74rem;" onclick="previewMoodTrack('${modalBgmGenre}','${m}')">${isPrev ? '⏹ Stop' : '▶ Tes'}</button>
-            <label class="bgm-file-label">
-              <span>${tr ? 'Ganti MP3' : '+ Pasang MP3'}</span>
-              <input type="file" accept="audio/*" onchange="if(this.files&&this.files[0])saveCustomTrack('${modalBgmGenre}','${m}', this.files[0])" />
-            </label>
-            ${tr ? `<button type="button" class="btn-mini danger" style="padding:6px 8px; font-size:0.74rem;" onclick="removeCustomTrack('${modalBgmGenre}','${m}')" title="Kembali ke Synth bawaan">&times;</button>` : ''}
-          </div>
+      filtered.forEach(tr => {
+        const isPrev = bgmState.previewingKey === tr.id && bgmState.isPlaying;
+        const kws = parseTriggerKeywords(tr.triggerKeywords);
+        const isAkatsukiHint = /akatsuki|girei|pain/i.test(tr.title) && !kws.length;
+
+        const card = document.createElement('div');
+        card.className = 'ost-track-card' + (kws.length ? ' has-trigger' : '') + (isPrev ? ' is-playing-now' : '');
+
+        const top = document.createElement('div');
+        top.className = 'ost-track-top';
+        const info = document.createElement('div');
+        info.style.flex = '1';
+        info.style.minWidth = '150px';
+        info.innerHTML = `
+          <div class="ost-track-title">🎵 ${escapeHtml(tr.title)}${kws.length ? `<span class="ost-trigger-badge">🎯 Khusus: ${escapeHtml(kws.join(', '))}</span>` : ''}</div>
+          <div class="ost-track-meta">${(tr.sizeKB / 1024).toFixed(2)} MB &bull; ${kws.length ? 'Terkunci khusus untuk kata kunci di bawah (lagu lain tetap Full AI)' : (tr.manualMood ? 'Kelompok Manual' : (tr.aiNote ? 'Profil AI Aktif' : 'Auto-Deteksi'))}</div>
         `;
-        wrap.appendChild(row);
+        const btns = document.createElement('div');
+        btns.className = 'btn-group';
+        btns.innerHTML = `
+          <button type="button" class="btn-mini ${isPrev ? 'gold-solid' : 'info'}" style="padding:5px 9px; font-size:0.73rem;" onclick="previewVaultTrack('${tr.id}')">${isPrev ? '⏹ Stop' : '▶ Tes'}</button>
+          <button type="button" class="btn-mini danger" style="padding:5px 8px; font-size:0.73rem;" onclick="removeOstTrackFromVault('${tr.id}')" title="Hapus lagu ini">&times;</button>
+        `;
+        top.appendChild(info);
+        top.appendChild(btns);
+
+        const ctrls = document.createElement('div');
+        ctrls.className = 'ost-track-controls';
+
+        const sel = document.createElement('select');
+        sel.title = 'Kelompokkan mood lagu secara manual';
+        MOOD_KEYS.forEach(mk => {
+          const opt = document.createElement('option');
+          opt.value = mk;
+          opt.textContent = `${MOOD_DEFS[mk].icon} ${MOOD_DEFS[mk].label}`;
+          if (tr.mood === mk) opt.selected = true;
+          sel.appendChild(opt);
+        });
+        sel.onchange = () => updateOstTrackMeta(tr.id, { mood: sel.value });
+
+        const trigInp = document.createElement('input');
+        trigInp.type = 'text';
+        trigInp.value = tr.triggerKeywords || '';
+        trigInp.placeholder = isAkatsukiHint
+          ? '🎯 Kunci eksklusif (ketik: Kagerou)'
+          : '🎯 Kunci eksklusif (opsional, mis. Kagerou)';
+        trigInp.onchange = () => {
+          updateOstTrackMeta(tr.id, { triggerKeywords: trigInp.value });
+          showToast(trigInp.value.trim() ? `🎯 "${tr.title}" dikunci khusus` : `🎯 Kunci khusus "${tr.title}" dilepas`);
+        };
+
+        ctrls.appendChild(sel);
+        ctrls.appendChild(trigInp);
+
+        const vibeWrap = document.createElement('div');
+        vibeWrap.className = 'ost-ai-vibe-wrap' + (tr.manualNote && tr.aiNote ? ' is-custom-note' : '');
+        const vibeLbl = document.createElement('span');
+        vibeLbl.className = 'ost-ai-vibe-lbl';
+        vibeLbl.textContent = tr.manualNote && tr.aiNote ? '✏️ Arahan:' : '✨ Nuansa AI:';
+        const vibeInp = document.createElement('input');
+        vibeInp.type = 'text';
+        vibeInp.className = 'ost-ai-vibe-input';
+        vibeInp.value = tr.aiNote || '';
+        vibeInp.placeholder = 'Edit arahan fleksibel AI (mis. prioritaskan saat Hinata bercanda / romantis dgn Naruto)';
+        vibeInp.onchange = () => {
+          updateOstTrackMeta(tr.id, { aiNote: vibeInp.value, manualNote: Boolean(vibeInp.value.trim()) });
+          showToast(`✨ Arahan AI untuk "${tr.title}" tersimpan!`);
+        };
+        vibeWrap.appendChild(vibeLbl);
+        vibeWrap.appendChild(vibeInp);
+
+        card.appendChild(top);
+        card.appendChild(vibeWrap);
+        card.appendChild(ctrls);
+        wrap.appendChild(card);
       });
     }
 
@@ -6941,9 +7699,9 @@ ${err.message}`, 'err');
       if (domW) return domW;
       if (bgmState.activeAmbient === 'rain') return 'rain';
       if (bgmState.activeAmbient === 'wind') return 'leaves';
-      if (bgmState.activeMood === 'sad') return 'petals';
-      if (bgmState.activeMood === 'battle') return 'sparks';
-      if (bgmState.activeMood === 'tense') return 'mist';
+      if (bgmState.activeMood === 'sad' || bgmState.activeMood === 'tragic') return 'petals';
+      if (bgmState.activeMood === 'battle' || bgmState.activeMood === 'anger' || bgmState.activeMood === 'heroic') return 'sparks';
+      if (bgmState.activeMood === 'tense' || bgmState.activeMood === 'mission') return 'mist';
       return 'mana';
     }
 
@@ -7292,6 +8050,7 @@ ${err.message}`, 'err');
         characterColors,
         charNotes,
         favoriteQuotes,
+        ostMetaCache,
         prefs
       };
       const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
@@ -7330,6 +8089,10 @@ ${err.message}`, 'err');
           if (data.characterColors && typeof data.characterColors === 'object') {
             characterColors = { ...characterColors, ...data.characterColors };
             saveCharacterColors();
+          }
+          if (data.ostMetaCache && typeof data.ostMetaCache === 'object') {
+            ostMetaCache = { ...ostMetaCache, ...data.ostMetaCache };
+            saveOstMetaCache();
           }
           if (data.charNotes && typeof data.charNotes === 'object') {
             charNotes = { ...charNotes, ...data.charNotes };
@@ -8470,7 +9233,7 @@ ${err.message}`, 'err');
           } else if (!isDialogueParagraph(p) && p.length >= 60) {
             let haruScore = 0;
             for (const kw of HARU_KEYWORDS) { if (low.includes(kw)) haruScore++; }
-            if (Array.isArray(aiMoodMap) && aiMoodMap[i] === 'sad' && haruScore >= 1) haruScore += 1;
+            if (Array.isArray(aiMoodMap) && (aiMoodMap[i] === 'sad' || aiMoodMap[i] === 'tragic') && haruScore >= 1) haruScore += 1;
 
             let loreScore = 0;
             if (p.length >= 85) {
@@ -10938,7 +11701,17 @@ ${err.message}`, 'err');
 
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js').catch(() => {});
+        const hadController = Boolean(navigator.serviceWorker.controller);
+        let swReloaded = false;
+        navigator.serviceWorker.addEventListener('controllerchange', () => {
+          if (hadController && !swReloaded) {
+            swReloaded = true;
+            window.location.reload();
+          }
+        });
+        navigator.serviceWorker.register('./sw.js').then(reg => {
+          if (reg && typeof reg.update === 'function') reg.update().catch(() => {});
+        }).catch(() => {});
       });
     }
   </script>
