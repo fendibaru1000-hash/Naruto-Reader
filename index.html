@@ -2,9 +2,9 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <meta name="theme-color" content="#0a0e17" />
-  <meta name="description" content="Naruto Novel Reader Pro — Made by Arshaka. Pembaca novel shinobi dengan Jutsu 5 Elemen + Kanji, Sharingan, Bunshin, Buku Bingo &amp; Musik Shinobi." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6efe0" />
+  <meta name="description" content="Naruto Novel Reader Pro Kyubi 5.5.1 — Made by Arshaka. 6 Ilustrasi Sinematik per Bab, Tema Konoha Terang &amp; Uchiha, Jutsu 5 Elemen + Kanji, Buku Bingo &amp; Musik Shinobi." />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -12,7 +12,7 @@
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
   <link rel="apple-touch-icon" href="icon-192.png" />
-  <title>Naruto Novel Reader Pro v2.2.1 — Made by Arshaka | Edit Arahan AI &amp; 9 Mood Shinobi</title>
+  <title>Naruto Novel Reader Pro Kyubi 5.5.1 — Made by Arshaka | 6 Ilustrasi Sinematik &amp; Tema Konoha</title>
   <style>
     :root {
       --bg: #0a0e17;
@@ -3956,6 +3956,788 @@
       border: 1px solid var(--r-border);
     }
 
+
+    /* ===================================================== */
+    /* KYUBI 5.0: REMAKE TEMA KONOHA TERANG (PERKAMEN & HOKAGE) */
+    /* ===================================================== */
+    body.app-theme-konoha {
+      --bg: #f6efe0;
+      --bg-radial-1: rgba(234, 88, 12, 0.14);
+      --bg-radial-2: rgba(16, 185, 129, 0.13);
+      --surface: rgba(255, 251, 242, 0.95);
+      --surface-solid: #fffbf2;
+      --surface-elevated: #f3e6cc;
+      --input-bg: #fffdf8;
+      --border: rgba(146, 64, 14, 0.20);
+      --border-strong: rgba(146, 64, 14, 0.36);
+      --text: #271a0e;
+      --text-soft: #4a3520;
+      --text-muted: #785d40;
+      --gold: #ea580c;
+      --gold-2: #c2410c;
+      --gold-glow: rgba(234, 88, 12, 0.28);
+      --gold-soft: rgba(234, 88, 12, 0.13);
+      --emerald: #059669;
+      --emerald-glow: rgba(5, 150, 105, 0.25);
+      --emerald-soft: rgba(5, 150, 105, 0.13);
+      --cyan: #0284c7;
+      --cyan-soft: rgba(2, 132, 199, 0.12);
+      --purple: #7c3aed;
+      --purple-soft: rgba(124, 58, 237, 0.12);
+      --danger: #dc2626;
+      --danger-soft: rgba(220, 38, 38, 0.12);
+      --shadow-card: 0 10px 28px rgba(120, 53, 15, 0.11), 0 2px 6px rgba(120, 53, 15, 0.06);
+      background-color: #f6efe0;
+      background-image:
+        radial-gradient(circle at 12% 0%, rgba(249, 115, 22, 0.17) 0%, transparent 45%),
+        radial-gradient(circle at 88% 8%, rgba(16, 185, 129, 0.15) 0%, transparent 42%),
+        repeating-linear-gradient(0deg, rgba(146, 64, 14, 0.018) 0px, rgba(146, 64, 14, 0.018) 2px, transparent 2px, transparent 26px);
+      color: #271a0e;
+    }
+    body.app-theme-konoha .brand-logo-reader {
+      background: linear-gradient(140deg, #f97316 0%, #ea580c 52%, #059669 100%);
+      box-shadow: 0 8px 20px rgba(234, 88, 12, 0.30), inset 0 1px 1px rgba(255, 255, 255, 0.55);
+      border-color: rgba(254, 215, 170, 0.85);
+    }
+    body.app-theme-konoha .brand-text h1 { color: #271a0e; }
+    body.app-theme-konoha .tagline-text { color: #6b4e31; }
+    body.app-theme-konoha .ver-tag {
+      background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+      color: #ffffff;
+      border-color: rgba(194, 65, 12, 0.45);
+      box-shadow: 0 2px 8px rgba(234, 88, 12, 0.28);
+    }
+    body.app-theme-konoha .credit-badge {
+      background: rgba(5, 150, 105, 0.13);
+      border-color: rgba(5, 150, 105, 0.38);
+      color: #047857;
+    }
+    body.app-theme-konoha .status-pill {
+      color: #047857;
+      background: rgba(16, 185, 129, 0.13);
+      border-color: rgba(16, 185, 129, 0.36);
+    }
+    body.app-theme-konoha .app-theme-switcher {
+      background: rgba(146, 64, 14, 0.08);
+      border-color: rgba(146, 64, 14, 0.25);
+    }
+    body.app-theme-konoha .app-theme-btn { color: #6b4e31; }
+    body.app-theme-konoha .app-theme-btn:hover { color: #271a0e; }
+    body.app-theme-konoha .app-theme-btn.active[data-apptheme="konoha"] {
+      background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+      color: #ffffff;
+      border-color: rgba(194, 65, 12, 0.5);
+      box-shadow: 0 3px 10px rgba(234, 88, 12, 0.30);
+    }
+    body.app-theme-konoha .nav-4tabs {
+      background: rgba(255, 250, 239, 0.94);
+      border-color: rgba(180, 83, 9, 0.28);
+      box-shadow: 0 8px 24px rgba(120, 53, 15, 0.12);
+    }
+    body.app-theme-konoha .nav-btn { color: #785d40; }
+    body.app-theme-konoha .nav-btn:not(.active):hover { color: #271a0e; background: rgba(234, 88, 12, 0.08); }
+    body.app-theme-konoha #nav-paste.active { background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; }
+    body.app-theme-konoha #nav-dialog.active { background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%); color: #ffffff; }
+    body.app-theme-konoha #nav-music.active { background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%); color: #ffffff; }
+    body.app-theme-konoha #nav-library.active { background: linear-gradient(135deg, #f97316 0%, #ea580c 100%); color: #ffffff; }
+
+    body.app-theme-konoha .card {
+      background: rgba(255, 251, 242, 0.95);
+      border-color: rgba(180, 83, 9, 0.22);
+      border-top-color: rgba(249, 115, 22, 0.42);
+    }
+    body.app-theme-konoha .card-title { color: #271a0e; }
+    body.app-theme-konoha .pill { background: #f3e6cc; color: #5c4024; border-color: rgba(146, 64, 14, 0.24); }
+    body.app-theme-konoha .pill.ok { background: rgba(5, 150, 105, 0.13); color: #047857; border-color: rgba(5, 150, 105, 0.35); }
+    body.app-theme-konoha .pill.warn { background: rgba(234, 88, 12, 0.14); color: #c2410c; border-color: rgba(234, 88, 12, 0.36); }
+    body.app-theme-konoha .pill.info { background: rgba(2, 132, 199, 0.13); color: #0369a1; border-color: rgba(2, 132, 199, 0.34); }
+    body.app-theme-konoha .pill.purple { background: rgba(124, 58, 237, 0.13); color: #6d28d9; border-color: rgba(124, 58, 237, 0.34); }
+
+    body.app-theme-konoha .btn-mini { background: #f4e8cf; color: #3c2814; border-color: rgba(146, 64, 14, 0.28); }
+    body.app-theme-konoha .btn-mini:hover:not(:disabled) { background: #ebdab8; color: #1f1207; border-color: rgba(146, 64, 14, 0.46); }
+    body.app-theme-konoha .btn-mini.gold-solid { background: linear-gradient(135deg, #f97316 0%, #ea580c 100%); color: #ffffff; }
+    body.app-theme-konoha .btn-mini.emerald { background: rgba(5, 150, 105, 0.12); color: #047857; border-color: rgba(5, 150, 105, 0.38); }
+    body.app-theme-konoha .btn-mini.gold { background: rgba(234, 88, 12, 0.13); color: #c2410c; border-color: rgba(234, 88, 12, 0.40); }
+    body.app-theme-konoha .btn-mini.info { background: rgba(2, 132, 199, 0.12); color: #0369a1; border-color: rgba(2, 132, 199, 0.36); }
+    body.app-theme-konoha .btn-mini.purple { background: rgba(124, 58, 237, 0.12); color: #6d28d9; border-color: rgba(124, 58, 237, 0.36); }
+    body.app-theme-konoha .btn-mini.danger { background: rgba(220, 38, 38, 0.10); color: #b91c1c; border-color: rgba(220, 38, 38, 0.34); }
+
+    body.app-theme-konoha .paste-editor {
+      background: #fffdf7;
+      color: #271a0e;
+      border-color: rgba(146, 64, 14, 0.30);
+    }
+    body.app-theme-konoha .native-file-btn { color: #4a3520; background: #fffdf8; }
+    body.app-theme-konoha .save-episode-box {
+      background: linear-gradient(160deg, rgba(249, 115, 22, 0.10) 0%, rgba(255, 249, 236, 0.96) 100%);
+      border-color: rgba(234, 88, 12, 0.38);
+    }
+    body.app-theme-konoha #saveBoxHeading { color: #047857 !important; }
+    body.app-theme-konoha .ep-group-header {
+      background: linear-gradient(90deg, rgba(249, 115, 22, 0.18) 0%, rgba(243, 230, 204, 0.72) 100%);
+      border-left: 4px solid #ea580c;
+      color: #7c2d12;
+    }
+    body.app-theme-konoha .chap-item-card {
+      background: #fffdf7;
+      border-color: rgba(180, 83, 9, 0.22);
+      box-shadow: 0 3px 10px rgba(120, 53, 15, 0.06);
+    }
+    body.app-theme-konoha .chap-item-card:hover {
+      border-color: #ea580c;
+      background: #fff8ea;
+    }
+    body.app-theme-konoha .chap-item-title { color: #271a0e; }
+    body.app-theme-konoha .chap-recap-box {
+      background: linear-gradient(155deg, rgba(249, 115, 22, 0.08) 0%, rgba(250, 242, 224, 0.96) 100%);
+      border-color: rgba(234, 88, 12, 0.34);
+      color: #3a2614;
+    }
+    body.app-theme-konoha .chap-recap-head strong { color: #7c2d12 !important; }
+    body.app-theme-konoha .chap-recap-subsec-title { color: #b45309; }
+    body.app-theme-konoha .chap-recap-char-item { background: rgba(255, 255, 255, 0.72); color: #2d1d0e; }
+    body.app-theme-konoha .chap-recap-world-note { background: rgba(220, 38, 38, 0.07); color: #4a2018; }
+
+    body.app-theme-konoha .modal-section,
+    body.app-theme-konoha .char-roster-box,
+    body.app-theme-konoha .bgm-slot-row,
+    body.app-theme-konoha .ost-track-card,
+    body.app-theme-konoha .codex-card {
+      background: #fffdf7;
+      border-color: rgba(146, 64, 14, 0.22);
+    }
+    body.app-theme-konoha .bgm-slot-info strong,
+    body.app-theme-konoha .ost-track-title,
+    body.app-theme-konoha .codex-name { color: #271a0e; }
+    body.app-theme-konoha .char-roster-box strong { color: #b45309 !important; }
+    body.app-theme-konoha .char-chip-btn { background: #fff8ea; color: #271a0e; }
+    body.app-theme-konoha .codex-note-input { background: #faf2e1; color: #271a0e; }
+    body.app-theme-konoha .quote-card {
+      background: linear-gradient(145deg, rgba(249, 115, 22, 0.09) 0%, #fffdf7 100%);
+      border-color: rgba(234, 88, 12, 0.34);
+    }
+    body.app-theme-konoha .quote-card-text { color: #2c1d0f; }
+    body.app-theme-konoha .ost-upload-hero {
+      background: linear-gradient(150deg, rgba(16, 185, 129, 0.10) 0%, rgba(255, 249, 236, 0.96) 100%);
+      border-color: rgba(5, 150, 105, 0.42);
+    }
+    body.app-theme-konoha .ost-track-card.has-trigger {
+      background: linear-gradient(145deg, rgba(249, 115, 22, 0.11) 0%, #fffdf7 100%);
+    }
+    body.app-theme-konoha .ost-trigger-badge { background: rgba(234, 88, 12, 0.14); color: #c2410c; border-color: rgba(234, 88, 12, 0.38); }
+    body.app-theme-konoha .ost-ai-vibe-wrap { background: rgba(5, 150, 105, 0.08); border-color: rgba(5, 150, 105, 0.34); }
+    body.app-theme-konoha .ost-ai-vibe-lbl { color: #047857; }
+    body.app-theme-konoha .ost-ai-vibe-input { color: #1f2937 !important; }
+    body.app-theme-konoha .ost-ai-vibe-input::placeholder { color: rgba(74, 53, 32, 0.48); }
+    body.app-theme-konoha .ost-filter-btn { background: #fffdf7; color: #6b4e31; border-color: rgba(146, 64, 14, 0.26); }
+    body.app-theme-konoha .ost-filter-btn:hover { color: #271a0e; }
+    body.app-theme-konoha .ost-filter-btn.active { background: #ea580c; color: #ffffff; border-color: #ea580c; }
+    body.app-theme-konoha .sfx-cat-tab { background: #fffdf7; color: #5c4024; border-color: rgba(146, 64, 14, 0.25); }
+    body.app-theme-konoha .sfx-cat-tab.active { background: linear-gradient(145deg, rgba(249, 115, 22, 0.18) 0%, #fff9eb 100%); color: #9a3412; border-color: #ea580c; }
+    body.app-theme-konoha .dlg-opt-btn { background: #fffdf7; color: #4a3520; border-color: rgba(146, 64, 14, 0.28); }
+    body.app-theme-konoha .dlg-opt-btn:hover { color: #271a0e; border-color: #7c3aed; }
+    body.app-theme-konoha .api-log-box { background: #faf2e1; color: #3a2614; border-color: rgba(146, 64, 14, 0.30); }
+    body.app-theme-konoha .api-log-box.ok { background: rgba(5, 150, 105, 0.10); color: #065f46; }
+    body.app-theme-konoha .api-log-box.err { background: rgba(220, 38, 38, 0.10); color: #991b1b; }
+    body.app-theme-konoha #modalVolLbl,
+    body.app-theme-konoha #sfxVolLbl { color: #271a0e; }
+    body.app-theme-konoha .card-head span[style*="color:#cbd5e1"] { color: #5c4024 !important; }
+    body.app-theme-konoha .studio-modal-box {
+      background: #fffbf2;
+      color: #271a0e;
+      border-color: rgba(234, 88, 12, 0.45);
+      box-shadow: 0 20px 54px rgba(120, 53, 15, 0.28);
+    }
+
+    /* ===================================================== */
+    /* KYUBI 5.0: BINGKAI UNIK JUDUL BAB DI HALAMAN BACA     */
+    /* ===================================================== */
+    .ps-chap-header-card {
+      position: relative;
+      text-align: center !important;
+      text-indent: 0 !important;
+      margin: 0 0 18px !important;
+      padding: 14px 18px 13px !important;
+      border-radius: 12px;
+      background:
+        radial-gradient(ellipse at top, rgba(249, 115, 22, 0.17) 0%, transparent 72%),
+        linear-gradient(180deg, rgba(254, 243, 199, 0.72) 0%, rgba(246, 232, 200, 0.45) 100%);
+      border: 1.5px solid rgba(180, 83, 9, 0.65);
+      outline: 1px solid rgba(234, 88, 12, 0.28);
+      outline-offset: 3px;
+      box-shadow: 0 6px 18px rgba(120, 53, 15, 0.13), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+      break-inside: avoid;
+      column-span: all;
+      overflow: hidden;
+    }
+    .ps-chap-header-card::before,
+    .ps-chap-header-card::after {
+      content: "✦";
+      position: absolute;
+      top: 6px;
+      font-size: 0.72em;
+      color: rgba(180, 83, 9, 0.70);
+      pointer-events: none;
+    }
+    .ps-chap-header-card::before { left: 10px; }
+    .ps-chap-header-card::after  { right: 10px; }
+
+    .ps-chap-kicker {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 2px 12px;
+      border-radius: 999px;
+      background: rgba(234, 88, 12, 0.13);
+      border: 1px solid rgba(180, 83, 9, 0.42);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.64rem;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #9a3412;
+      margin-bottom: 7px;
+    }
+    .ps-chap-title {
+      margin: 0 0 6px !important;
+      font-family: Georgia, "Palatino Linotype", "Times New Roman", serif;
+      font-size: 1.24em !important;
+      font-weight: 900;
+      line-height: 1.28;
+      color: #5c2206 !important;
+      text-align: center !important;
+      letter-spacing: 0.01em;
+    }
+    .ps-chap-meta {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.70rem;
+      font-weight: 700;
+      color: var(--r-muted);
+      letter-spacing: 0.02em;
+    }
+
+    .theme-dark .ps-chap-header-card,
+    .theme-amoled .ps-chap-header-card,
+    .theme-slate .ps-chap-header-card {
+      background:
+        radial-gradient(ellipse at top, rgba(251, 146, 60, 0.18) 0%, transparent 72%),
+        linear-gradient(180deg, rgba(30, 41, 59, 0.86) 0%, rgba(15, 23, 42, 0.76) 100%);
+      border-color: rgba(251, 191, 36, 0.56);
+      outline-color: rgba(251, 191, 36, 0.22);
+      box-shadow: 0 7px 22px rgba(0, 0, 0, 0.40);
+    }
+    .theme-dark .ps-chap-header-card::before, .theme-dark .ps-chap-header-card::after,
+    .theme-amoled .ps-chap-header-card::before, .theme-amoled .ps-chap-header-card::after,
+    .theme-slate .ps-chap-header-card::before, .theme-slate .ps-chap-header-card::after { color: #fbbf24; }
+    .theme-dark .ps-chap-kicker, .theme-amoled .ps-chap-kicker, .theme-slate .ps-chap-kicker {
+      background: rgba(251, 191, 36, 0.16);
+      border-color: rgba(251, 191, 36, 0.45);
+      color: #fcd34d;
+    }
+    .theme-dark .ps-chap-title, .theme-amoled .ps-chap-title, .theme-slate .ps-chap-title {
+      color: #fef3c7 !important;
+    }
+
+    /* ===================================================== */
+    /* KYUBI 5.0: 6 SKETSA ILUSTRASI SINEMATIK (BETA 2.0-2.3)*/
+    /* ===================================================== */
+    .book-splash-page.splash-illus {
+      padding: 10px 10px 14px;
+      justify-content: center;
+      gap: 8px;
+    }
+    .book-splash-page.splash-illus::before {
+      display: none;
+    }
+
+    /* Shared Illustration Frame Base */
+    .illus-frame {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center !important;
+      text-indent: 0 !important;
+      padding: 12px 12px 13px;
+      border-radius: 12px;
+      overflow: hidden;
+      break-inside: avoid;
+      margin: 0.9em 0;
+    }
+    .book-splash-page .illus-frame {
+      margin: 0;
+      height: 100%;
+      max-height: 100%;
+      justify-content: center;
+    }
+
+    /* Opening Frame: Warm Gold / Amber Scroll with 4 Corner Brackets */
+    .illus-frame-opening {
+      background:
+        radial-gradient(ellipse at top, rgba(245, 158, 11, 0.16) 0%, transparent 72%),
+        linear-gradient(180deg, rgba(254, 243, 199, 0.45) 0%, rgba(250, 240, 215, 0.22) 100%);
+      border: 1.5px solid rgba(180, 83, 9, 0.62);
+      box-shadow: 0 8px 24px rgba(146, 64, 14, 0.14), inset 0 0 24px rgba(245, 158, 11, 0.08);
+    }
+    .theme-dark .illus-frame-opening, .theme-amoled .illus-frame-opening, .theme-slate .illus-frame-opening {
+      background:
+        radial-gradient(ellipse at top, rgba(245, 158, 11, 0.18) 0%, transparent 72%),
+        linear-gradient(180deg, rgba(30, 24, 16, 0.85) 0%, rgba(15, 18, 28, 0.72) 100%);
+      border-color: rgba(251, 191, 36, 0.58);
+    }
+
+    /* Mid Illustration I-IV Frame: Clean Light Novel Sketch */
+    .illus-frame-mid {
+      background: transparent;
+      border: 1px solid var(--r-border);
+      padding: 10px 10px 12px;
+    }
+
+    /* Ending Frame: Deep Twilight Crimson-Maroon with Dramatic Bottom Vignette */
+    .illus-frame-ending {
+      background:
+        radial-gradient(ellipse at bottom, rgba(159, 18, 57, 0.20) 0%, transparent 70%),
+        linear-gradient(180deg, rgba(88, 28, 45, 0.09) 0%, rgba(127, 29, 29, 0.16) 100%);
+      border: 1.5px solid rgba(159, 18, 57, 0.62);
+      box-shadow: 0 10px 26px rgba(127, 29, 29, 0.16), inset 0 -22px 32px rgba(136, 19, 55, 0.10);
+    }
+    .theme-dark .illus-frame-ending, .theme-amoled .illus-frame-ending, .theme-slate .illus-frame-ending {
+      background:
+        radial-gradient(ellipse at bottom, rgba(225, 29, 72, 0.22) 0%, transparent 72%),
+        linear-gradient(180deg, rgba(24, 12, 20, 0.86) 0%, rgba(45, 12, 24, 0.82) 100%);
+      border-color: rgba(244, 63, 94, 0.56);
+    }
+
+    /* 4 Corner Scroll Brackets for Opening & Ending */
+    .illus-corner {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      pointer-events: none;
+      z-index: 3;
+    }
+    .illus-frame-opening .illus-corner { border-color: #b45309; }
+    .theme-dark .illus-frame-opening .illus-corner,
+    .theme-amoled .illus-frame-opening .illus-corner,
+    .theme-slate .illus-frame-opening .illus-corner { border-color: #fbbf24; }
+    .illus-frame-ending .illus-corner { border-color: #9f1239; }
+    .theme-dark .illus-frame-ending .illus-corner,
+    .theme-amoled .illus-frame-ending .illus-corner,
+    .theme-slate .illus-frame-ending .illus-corner { border-color: #fb7185; }
+    .illus-corner.tl { top: 6px; left: 6px; border-top: 2.5px solid; border-left: 2.5px solid; }
+    .illus-corner.tr { top: 6px; right: 6px; border-top: 2.5px solid; border-right: 2.5px solid; }
+    .illus-corner.bl { bottom: 6px; left: 6px; border-bottom: 2.5px solid; border-left: 2.5px solid; }
+    .illus-corner.br { bottom: 6px; right: 6px; border-bottom: 2.5px solid; border-right: 2.5px solid; }
+
+    .illus-ribbon {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.64rem;
+      font-weight: 900;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+      user-select: none;
+    }
+    .illus-frame-opening .illus-ribbon { color: #b45309; }
+    .theme-dark .illus-frame-opening .illus-ribbon, .theme-amoled .illus-frame-opening .illus-ribbon, .theme-slate .illus-frame-opening .illus-ribbon { color: #fbbf24; }
+    .illus-frame-mid .illus-ribbon { color: var(--r-accent); opacity: 0.85; }
+    .illus-frame-ending .illus-ribbon { color: #9f1239; }
+    .theme-dark .illus-frame-ending .illus-ribbon, .theme-amoled .illus-frame-ending .illus-ribbon, .theme-slate .illus-frame-ending .illus-ribbon { color: #fb7185; }
+
+    .illus-opening-head {
+      font-family: Georgia, "Palatino Linotype", serif;
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: var(--r-text);
+      margin-bottom: 8px;
+      line-height: 1.3;
+      max-width: 94%;
+    }
+    .illus-opening-head small {
+      display: block;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.66rem;
+      font-weight: 800;
+      color: var(--r-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+
+    /* Image Matte & Paper Blend (Light Novel Sketch Feel!) */
+    .illus-img-matte {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-width: 100%;
+      border-radius: 8px;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .illus-frame-opening .illus-img-matte,
+    .illus-frame-ending .illus-img-matte {
+      max-height: 55vh;
+    }
+    .book-splash-page .illus-frame-opening .illus-img-matte,
+    .book-splash-page .illus-frame-ending .illus-img-matte {
+      max-height: 50%;
+      flex-shrink: 1;
+      min-height: 110px;
+    }
+    .book-splash-page .illus-frame-mid .illus-img-matte {
+      max-height: 74%;
+    }
+
+    /* Dark theme archival paper matte so black ink sketches stay sharp & eye-friendly */
+    .theme-dark .illus-img-matte.sketch-on,
+    .theme-amoled .illus-img-matte.sketch-on,
+    .theme-slate .illus-img-matte.sketch-on {
+      background: #ddd5c5;
+      padding: 6px;
+      border: 1.5px solid rgba(251, 191, 36, 0.32);
+      box-shadow: 0 8px 26px rgba(0, 0, 0, 0.52);
+    }
+
+    .illus-img-clickable {
+      display: block;
+      max-width: 100%;
+      max-height: 62vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 6px;
+      transition: transform 0.2s ease;
+    }
+    .book-splash-page .illus-img-clickable {
+      max-height: 100%;
+    }
+    .illus-img-matte.sketch-on .illus-img-clickable {
+      filter: grayscale(1) contrast(1.13) brightness(1.03);
+      mix-blend-mode: multiply;
+    }
+
+    /* Calm Cinematic Ink-Dissolve + Slow Ken Burns (~2.3s, once) */
+    .illus-img-matte.illus-reveal .illus-img-clickable {
+      animation: illusInkDissolve 2.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes illusInkDissolve {
+      0%   { opacity: 0; filter: grayscale(1) contrast(1.15) blur(4px); transform: scale(1.055); }
+      45%  { opacity: 0.92; filter: grayscale(1) contrast(1.13) blur(0.4px); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    .illus-img-matte:not(.sketch-on).illus-reveal .illus-img-clickable {
+      animation: illusColorDissolve 2.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes illusColorDissolve {
+      0%   { opacity: 0; filter: blur(4px); transform: scale(1.055); }
+      100% { opacity: 1; filter: blur(0px); transform: scale(1); }
+    }
+
+    .illus-img-matte.illus-reveal::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(115deg, transparent 22%, rgba(255, 250, 235, 0.34) 48%, transparent 74%);
+      pointer-events: none;
+      animation: illusPaperSheen 2.1s ease-out forwards;
+    }
+    @keyframes illusPaperSheen {
+      0%   { opacity: 0.9; transform: translateX(-115%); }
+      100% { opacity: 0; transform: translateX(125%); }
+    }
+
+    /* Opening & Ending Editorial Caption Plaques (ONLY shown when text has caption!) */
+    .illus-plaque {
+      margin-top: 8px;
+      padding: 7px 11px;
+      border-radius: 9px;
+      max-width: 96%;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 0.74rem;
+      line-height: 1.42;
+      font-style: italic;
+      flex-shrink: 0;
+    }
+    .illus-plaque-kicker {
+      display: block;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-style: normal;
+      font-size: 0.60rem;
+      font-weight: 900;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-bottom: 3px;
+    }
+    .illus-frame-opening .illus-plaque {
+      background: rgba(245, 158, 11, 0.10);
+      border: 2px double rgba(180, 83, 9, 0.55);
+      color: var(--r-text);
+    }
+    .illus-frame-opening .illus-plaque-kicker { color: #b45309; }
+    .theme-dark .illus-frame-opening .illus-plaque-kicker,
+    .theme-amoled .illus-frame-opening .illus-plaque-kicker,
+    .theme-slate .illus-frame-opening .illus-plaque-kicker { color: #fbbf24; }
+
+    .illus-frame-ending .illus-plaque {
+      background: rgba(159, 18, 57, 0.10);
+      border: 1.5px solid rgba(159, 18, 57, 0.50);
+      color: var(--r-text);
+    }
+    .illus-frame-ending .illus-plaque-kicker { color: #9f1239; }
+    .theme-dark .illus-frame-ending .illus-plaque-kicker,
+    .theme-amoled .illus-frame-ending .illus-plaque-kicker,
+    .theme-slate .illus-frame-ending .illus-plaque-kicker { color: #fb7185; }
+
+    .illus-mid-caption {
+      margin-top: 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 0.80rem;
+      font-style: italic;
+      color: var(--r-muted);
+      line-height: 1.42;
+      max-width: 92%;
+    }
+    .illus-ending-flourish {
+      margin-top: 9px;
+      font-family: Georgia, serif;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: #9f1239;
+      opacity: 0.86;
+      user-select: none;
+    }
+    .theme-dark .illus-ending-flourish,
+    .theme-amoled .illus-ending-flourish,
+    .theme-slate .illus-ending-flourish { color: #fb7185; }
+
+    .illus-missing-box {
+      width: 100%;
+      padding: 16px 14px;
+      border-radius: 11px;
+      border: 1.5px dashed var(--r-border);
+      background: rgba(128, 128, 128, 0.06);
+      color: var(--r-muted);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-align: center;
+      cursor: pointer;
+      margin: 0.8em 0;
+    }
+    .illus-missing-box:hover { border-color: var(--r-accent); color: var(--r-accent); }
+
+    /* Lightbox Zoom Overlay */
+    .illus-lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 9850;
+      background: rgba(8, 10, 16, 0.92);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      gap: 12px;
+    }
+    .illus-lightbox-img {
+      max-width: 96vw;
+      max-height: 82vh;
+      object-fit: contain;
+      border-radius: 10px;
+      background: #f5efe2;
+      padding: 6px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
+    }
+    .illus-lightbox-cap {
+      color: #f8fafc;
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-size: 0.88rem;
+      text-align: center;
+      max-width: 680px;
+    }
+    .illus-lightbox-close {
+      position: fixed;
+      top: 14px;
+      right: 16px;
+      border: 1px solid rgba(255,255,255,0.35);
+      background: rgba(15, 23, 42, 0.82);
+      color: #ffffff;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    /* 6-Slot Illustration Manager Modal */
+    .illus-slots-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    @media (max-width: 580px) { .illus-slots-grid { grid-template-columns: 1fr; } }
+    .illus-slot-card {
+      background: var(--input-bg);
+      border: 1.5px solid var(--border);
+      border-radius: 13px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .illus-slot-card.has-img { border-color: var(--emerald); }
+    .illus-slot-card.is-special { border-color: rgba(234, 88, 12, 0.45); }
+    .illus-slot-thumb {
+      width: 100%;
+      height: 118px;
+      border-radius: 9px;
+      background: rgba(128, 128, 128, 0.09);
+      border: 1px dashed var(--border-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: pointer;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+    .illus-slot-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #f5efe2;
+    }
+    .illus-slot-thumb.sketch-prev img { filter: grayscale(1) contrast(1.12); }
+
+
+    /* ===================================================== */
+    /* KYUBI 5.5: BUKU BINGO RAPI (NAMA URUT A-Z + PROFIL AI)*/
+    /* ===================================================== */
+    .bingo-name-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
+      gap: 8px;
+    }
+    .bingo-name-btn {
+      appearance: none;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--input-bg);
+      border: 1.5px solid var(--border);
+      border-left: 4px solid var(--codex-col, #38bdf8);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 800;
+      text-align: left;
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+    .bingo-name-btn:hover {
+      border-color: var(--codex-col, var(--gold));
+      background: var(--surface-elevated);
+      transform: translateY(-1px);
+    }
+    .bingo-name-btn:active { transform: scale(0.97); }
+    .bingo-name-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .bingo-name-text {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .bingo-name-arrow {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+    body.app-theme-konoha .bingo-name-btn {
+      background: #fffdf7;
+      border-color: rgba(146, 64, 14, 0.22);
+      border-left-color: var(--codex-col, #ea580c);
+      color: #271a0e;
+    }
+    body.app-theme-konoha .bingo-name-btn:hover {
+      background: #fff6e3;
+    }
+
+    .bingo-prof-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 520px) { .bingo-prof-grid { grid-template-columns: 1fr; } }
+    .bingo-prof-cell {
+      background: var(--input-bg);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 9px 11px;
+    }
+    .bingo-prof-cell strong {
+      display: block;
+      font-size: 0.67rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+    .bingo-prof-cell span {
+      font-size: 0.82rem;
+      color: var(--text);
+      line-height: 1.4;
+      display: block;
+    }
+    .bingo-scene-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      max-height: 260px;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+    .bingo-scene-item {
+      background: var(--input-bg);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.79rem;
+      color: var(--text-soft);
+      line-height: 1.45;
+    }
+    .bingo-scene-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 3px;
+    }
+    .bingo-scene-chap {
+      font-size: 0.72rem;
+      font-weight: 900;
+      color: var(--gold);
+    }
+
     footer { text-align: center; margin-top: 22px; font-size: 0.75rem; color: var(--text-muted); }
   </style>
 </head>
@@ -3976,10 +4758,10 @@
           </svg>
         </div>
         <div class="brand-text">
-          <h1>Naruto Reader Pro <span class="ver-tag">SHINOBI v2.2.1</span></h1>
+          <h1>Naruto Reader Pro <span class="ver-tag">KYUBI 5.5.1</span></h1>
           <div class="credit-line">
             <span class="credit-badge">Made by Arshaka</span>
-            <span class="tagline-text">5 Elemen Chakra + Kanji, Dojutsu, Buku Bingo &amp; Musik Shinobi</span>
+            <span class="tagline-text">6 Sketsa Sinematik, 5 Elemen + Kanji, Buku Bingo &amp; Musik Shinobi</span>
           </div>
         </div>
       </div>
@@ -4001,20 +4783,16 @@
     <!-- 4-MENU NAVIGATION (1. TEMPEL | 2. DIALOG | 3. MUSIK | 4. BACA) -->
     <nav class="nav-4tabs" role="tablist">
       <button type="button" class="nav-btn active" id="nav-paste" onclick="switchMenu('paste')">
-        <span class="step-num">1</span>
-        <span>Tempel</span>
+        <span>&#128221; Tempel</span>
       </button>
       <button type="button" class="nav-btn" id="nav-dialog" onclick="switchMenu('dialog')">
-        <span class="step-num">2</span>
-        <span>Dialog</span>
+        <span>&#128172; Dialog</span>
       </button>
       <button type="button" class="nav-btn" id="nav-music" onclick="switchMenu('music')">
-        <span class="step-num">3</span>
-        <span>Musik</span>
+        <span>&#127911; Musik</span>
       </button>
       <button type="button" class="nav-btn" id="nav-library" onclick="switchMenu('library')">
-        <span class="step-num">4</span>
-        <span>Baca (<span id="navEpCount">0</span>)</span>
+        <span>&#128218; Baca (<span id="navEpCount">0</span>)</span>
       </button>
     </nav>
 
@@ -4025,7 +4803,7 @@
       <div class="card">
         <div class="card-head">
           <div class="card-title">
-            <span>&#128221; 1. Tempel Naskah Cerita</span>
+            <span>&#128221; Tempel Naskah Cerita</span>
           </div>
           <div class="btn-group">
             <span class="pill ok" id="draftWordPill">0 kata</span>
@@ -4033,6 +4811,7 @@
             <button type="button" class="btn-mini info" onclick="pasteToDraft(true)">+ Sambung</button>
             <button type="button" class="btn-mini purple" onclick="tidyDraft()">Rapikan</button>
             <button type="button" class="btn-mini purple" onclick="splitEditorDialogues()" title="Pisah percakapan ke paragraf sendiri">&#9986; Pisah Dialog</button>
+            <button type="button" class="btn-mini gold" onclick="insertIllusTagInDraft()" title="Sisipkan penanda Ilustrasi di posisi kursor">&#128444; + Ilustrasi</button>
             <button type="button" class="btn-mini hidden" id="btnUndoDraftFmt" onclick="undoDraftFormat()">&#8617; Undo</button>
             <button type="button" class="btn-mini gold" onclick="loadSampleStory()">Contoh</button>
             <button type="button" class="btn-mini danger" onclick="clearDraft()">Kosongkan</button>
@@ -4094,7 +4873,7 @@
       <div class="card">
         <div class="card-head">
           <div class="card-title">
-            <span>&#128172; 2. Efek Warna Dialog &amp; Nama Karakter</span>
+            <span>&#128172; Efek Warna Dialog &amp; Nama Karakter</span>
           </div>
           <span class="pill purple" id="dlgActiveStylePill">Garis Aksen</span>
         </div>
@@ -4145,18 +4924,21 @@
         </div>
       </div>
 
-      <!-- ENSIKLOPEDIA TOKOH (CHARACTER CODEX) -->
+      <!-- BUKU BINGO PRO (TERINTEGRASI AI — DAFTAR NAMA RAPI A-Z) -->
       <div class="card">
         <div class="card-head">
           <div class="card-title">
-            <span>&#128214; Buku Bingo (Bingo Book Shinobi)</span>
+            <span>&#128214; Buku Bingo Shinobi</span>
           </div>
-          <span class="pill info" id="codexCountPill">0 tokoh</span>
+          <div class="btn-group">
+            <span class="pill info" id="codexCountPill">0 nama</span>
+            <button type="button" class="btn-mini purple" id="btnAiSyncBingo" onclick="aiSyncBingoBook()">&#10024; Rapikan &amp; Isi AI</button>
+          </div>
         </div>
         <div style="font-size:0.74rem; color:var(--text-muted); margin-bottom:10px;">
-          Semua shinobi yang muncul di bab-babmu otomatis tercatat di Buku Bingo lengkap dengan warna dialognya. Catat Desa, Peringkat (Genin/Jonin/Kage/Akatsuki) &amp; Jutsu Andalan mereka!
+          Daftar nama tokoh tersusun rapi (A&ndash;Z). <strong>Ketuk nama</strong> untuk membuka jendela profil, status, dan jejak adegan sampai bab terakhir.
         </div>
-        <div class="codex-list" id="characterCodexList"></div>
+        <div class="bingo-name-grid" id="characterCodexList"></div>
       </div>
     </section>
 
@@ -4168,7 +4950,7 @@
       <div class="card">
         <div class="card-head">
           <div class="card-title">
-            <span>&#127911; 3. Brankas OST Auto-AI</span>
+            <span>&#127911; Brankas OST Auto-AI</span>
           </div>
           <div class="btn-group">
             <span class="pill ok" id="ostVaultStatsPill">0 lagu · 0 MB</span>
@@ -4292,7 +5074,7 @@
       <div class="card">
         <div class="card-head">
           <div class="card-title">
-            <span>&#128218; 4. Menu Baca — Daftar Episode &amp; Bab</span>
+            <span>&#128218; Menu Baca — Daftar Episode &amp; Bab</span>
           </div>
           <div class="btn-group">
             <span class="pill warn" id="libraryStatsPill">0 bab</span>
@@ -4336,7 +5118,7 @@
 
 
     <footer>
-      <strong>Naruto Novel Reader Pro v2.2.1</strong> &bull; Made by Arshaka &bull; 9 Mood Shinobi, Edit Arahan AI &amp; Tema Khusus
+      <strong>Naruto Novel Reader Pro Kyubi 5.5.1</strong> &bull; Made by Arshaka &bull; 6 Ilustrasi Sinematik, 9 Mood Shinobi &amp; Tema Konoha Terang
     </footer>
   </div>
 
@@ -4751,6 +5533,81 @@
     </div>
   </div>
 
+
+  <!-- 6-SLOT ILLUSTRATION MANAGER MODAL (KYUBI 5.0) -->
+  <div class="studio-modal-backdrop hidden" id="illusModalBackdrop" onclick="if(event.target===this)closeIllusModal()">
+    <div class="studio-modal-box" style="max-width:740px;">
+      <div class="card-head" style="margin-bottom:10px;">
+        <div>
+          <div class="card-title" style="font-size:1rem;">&#128444; Pengaturan 6 Ilustrasi Bab</div>
+          <div id="illusModalSub" style="font-size:0.75rem; color:var(--text-muted); margin-top:2px;">Episode · Bab — Judul</div>
+        </div>
+        <button type="button" class="btn-mini danger" onclick="closeIllusModal()">&#10005; Tutup</button>
+      </div>
+
+      <div class="modal-section" style="padding:11px 12px;">
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+          <label class="bgm-file-label" style="padding:8px 13px; font-size:0.79rem;">
+            <span>&#10133; Upload Sekaligus (Opening, 1–4, Ending)</span>
+            <input type="file" accept="image/*" multiple onchange="if(this.files&&this.files.length){bulkUploadChapterIllus(this.files); this.value='';}" />
+          </label>
+          <button type="button" class="btn-mini purple" id="btnToggleSketchFilterModal" onclick="toggleIllusSketchFilter()">&#127912; Filter Sketsa H&amp;P: ON</button>
+        </div>
+        <div style="font-size:0.72rem; color:var(--text-muted); margin-top:7px; line-height:1.45;">
+          Nama file mengandung <code>opening</code>/<code>cover</code> otomatis ke <strong>Opening</strong>, angka <code>1–4</code> ke <strong>Ilustrasi 1–4</strong>, dan <code>ending</code>/<code>outro</code> ke <strong>Ending</strong>. Caption Opening &amp; Ending dibaca 100% dari teks bab (<code>[Ilustrasi Opening: ...]</code> / <code>[Ilustrasi Ending: ...]</code>).
+        </div>
+      </div>
+
+      <div class="illus-slots-grid" id="illusSlotsGrid"></div>
+    </div>
+  </div>
+
+  <!-- BUKU BINGO PROFILE MODAL (KYUBI 5.5) -->
+  <div class="studio-modal-backdrop hidden" id="bingoModalBackdrop" onclick="if(event.target===this)closeBingoProfileModal()">
+    <div class="studio-modal-box" style="max-width:620px;">
+      <div class="card-head" style="margin-bottom:12px;">
+        <div style="display:flex; align-items:center; gap:9px; min-width:0;">
+          <span id="bingoModalSwatch" class="char-chip-swatch" style="width:14px; height:14px;"></span>
+          <div style="min-width:0;">
+            <div class="card-title" id="bingoModalName" style="font-size:1.05rem;">Nama Tokoh</div>
+            <div id="bingoModalSub" style="font-size:0.73rem; color:var(--text-muted); margin-top:1px;">Profil Buku Bingo</div>
+          </div>
+        </div>
+        <div class="btn-group">
+          <button type="button" class="btn-mini purple" id="btnBingoAiOne" onclick="aiUpdateSingleBingoProfile()">&#10024; Update AI</button>
+          <button type="button" class="btn-mini danger" onclick="closeBingoProfileModal()">&#10005; Tutup</button>
+        </div>
+      </div>
+
+      <div class="bingo-prof-grid" id="bingoModalGrid"></div>
+
+      <div class="modal-section" style="padding:11px 12px; margin-bottom:11px;">
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px;">
+          <strong style="font-size:0.82rem; color:var(--gold);">&#128220; Jejak Adegan Sampai Bab Terakhir</strong>
+          <span class="pill" id="bingoSceneCountPill">0 adegan</span>
+        </div>
+        <div class="bingo-scene-list" id="bingoModalScenes"></div>
+      </div>
+
+      <div class="modal-section" style="padding:11px 12px; margin-bottom:10px;">
+        <label class="field-label" for="bingoModalNoteInput">&#128221; Catatan Pribadi (Opsional)</label>
+        <input type="text" id="bingoModalNoteInput" placeholder="Tambahkan catatan pribadi tentang tokoh ini..." oninput="onBingoModalNoteInput(this.value)" />
+      </div>
+
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+        <button type="button" class="btn-mini info" id="btnBingoCycleColor" onclick="cycleBingoModalColor()">&#127912; Ganti Warna Dialog</button>
+        <button type="button" class="btn-mini danger" onclick="deleteBingoModalChar()">&#128465; Hapus dari Buku Bingo</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULLSCREEN ILLUSTRATION ZOOM LIGHTBOX -->
+  <div class="illus-lightbox-backdrop hidden" id="illusLightbox" onclick="closeIllusLightbox()">
+    <button type="button" class="illus-lightbox-close" onclick="closeIllusLightbox()">&#10005; Tutup</button>
+    <img class="illus-lightbox-img" id="illusLightboxImg" src="" alt="Ilustrasi Bab" onclick="event.stopPropagation()" />
+    <div class="illus-lightbox-cap hidden" id="illusLightboxCap"></div>
+  </div>
+
   <div class="toast" id="toast"></div>
 
   <script>
@@ -4763,6 +5620,7 @@
     const CHAR_COLORS_KEY = 'naruto_reader_pro_v1_char_colors';
     const QUOTES_KEY = 'naruto_reader_pro_v1_quotes';
     const CHAR_NOTES_KEY = 'naruto_reader_pro_v1_char_notes';
+    const BINGO_PROFILES_KEY = 'naruto_reader_pro_v55_bingo_profiles';
 
     let episodeList = []; // { id, episode, bab, title, content, scrollRatio, createdAt }
     let editingId = null;
@@ -4806,6 +5664,7 @@
       fxJurusAudio: true,
       fxHaptic: true,
       appTheme: 'konoha',
+      illusSketchFilter: true,
       autoScrollSpeed: 1,
       ttsRate: 1.1
     };
@@ -4967,6 +5826,7 @@
         const { key, val } = entry;
         if (!val || !val.blob) continue;
         if (key.startsWith('sfx:')) continue; // SFX tracks handled separately
+        if (key.startsWith('illus:')) { indexLoadedIllusEntry(key, val); continue; }
 
         if (key.startsWith('vault:')) {
           const id = val.id || key.slice(6);
@@ -5029,6 +5889,7 @@
       renderOstVaultUI();
       updateBgmUI();
       await loadAllCustomSfxTracks();
+      renderLibraryList();
     }
 
     // =========================================================
@@ -7284,6 +8145,447 @@ ${err.message}`, 'err');
 
 
 
+
+    // =========================================================
+    // KYUBI 5.0: 6-SLOT CINEMATIC ILLUSTRATION ENGINE (INDEXEDDB)
+    // =========================================================
+    const ILLUS_SLOTS = [
+      { id: 'opening', roman: 'OPENING', icon: '🌅', label: 'Opening (Halaman 1)', isSpecial: true },
+      { id: '1',       roman: 'I',       icon: '🖼️', label: 'Ilustrasi 1',         isSpecial: false },
+      { id: '2',       roman: 'II',      icon: '🖼️', label: 'Ilustrasi 2',         isSpecial: false },
+      { id: '3',       roman: 'III',     icon: '🖼️', label: 'Ilustrasi 3',         isSpecial: false },
+      { id: '4',       roman: 'IV',      icon: '🖼️', label: 'Ilustrasi 4',         isSpecial: false },
+      { id: 'ending',  roman: 'ENDING',  icon: '🌙', label: 'Ending (Penutup Bab)', isSpecial: true }
+    ];
+
+    const chapterIllusMap = {}; // epId -> { opening?: { name, sizeKB, caption, url }, '1'?: ..., ending?: ... }
+    let activeIllusModalEpId = null;
+
+    function getIllusDbKey(epId, slot) {
+      return `illus:${epId}:${slot}`;
+    }
+
+    function indexLoadedIllusEntry(key, val) {
+      // key format: illus:<epId>:<slot>
+      const rest = key.slice(6);
+      const lastColon = rest.lastIndexOf(':');
+      if (lastColon <= 0) return;
+      const epId = rest.slice(0, lastColon);
+      const slot = rest.slice(lastColon + 1);
+      if (!val || !val.blob) return;
+      if (!chapterIllusMap[epId]) chapterIllusMap[epId] = {};
+      if (chapterIllusMap[epId][slot] && chapterIllusMap[epId][slot].url) {
+        URL.revokeObjectURL(chapterIllusMap[epId][slot].url);
+      }
+      chapterIllusMap[epId][slot] = {
+        name: val.name || `${slot}.webp`,
+        sizeKB: val.sizeKB || Math.max(1, Math.round(val.blob.size / 1024)),
+        caption: typeof val.caption === 'string' ? val.caption : '',
+        url: URL.createObjectURL(val.blob)
+      };
+    }
+
+    function getChapterIllusObj(epId, slot) {
+      return (chapterIllusMap[epId] && chapterIllusMap[epId][slot]) ? chapterIllusMap[epId][slot] : null;
+    }
+
+    function getChapterIllusCount(epId) {
+      const m = chapterIllusMap[epId];
+      if (!m) return 0;
+      return ILLUS_SLOTS.filter(s => Boolean(m[s.id] && m[s.id].url)).length;
+    }
+
+    function resizeImageToWebP(file, maxW = 1200, quality = 0.88) {
+      return new Promise(resolve => {
+        const img = new Image();
+        const tmpUrl = URL.createObjectURL(file);
+        img.onload = () => {
+          try {
+            let w = img.naturalWidth || img.width;
+            let h = img.naturalHeight || img.height;
+            if (w > maxW) {
+              h = Math.round((h * maxW) / w);
+              w = maxW;
+            }
+            const cv = document.createElement('canvas');
+            cv.width = Math.max(1, w);
+            cv.height = Math.max(1, h);
+            const ctx = cv.getContext('2d');
+            ctx.imageSmoothingEnabled = true;
+            ctx.imageSmoothingQuality = 'high';
+            ctx.drawImage(img, 0, 0, cv.width, cv.height);
+            cv.toBlob(blob => {
+              URL.revokeObjectURL(tmpUrl);
+              resolve(blob || file);
+            }, 'image/webp', quality);
+          } catch (e) {
+            URL.revokeObjectURL(tmpUrl);
+            resolve(file);
+          }
+        };
+        img.onerror = () => {
+          URL.revokeObjectURL(tmpUrl);
+          resolve(file);
+        };
+        img.src = tmpUrl;
+      });
+    }
+
+    async function saveChapterIllus(epId, slot, file, silent = false) {
+      if (!epId || !slot || !file) return;
+      const webpBlob = await resizeImageToWebP(file, 1200, 0.88);
+      const sizeKB = Math.max(1, Math.round(webpBlob.size / 1024));
+      const existing = getChapterIllusObj(epId, slot);
+      const keepCap = (slot === 'opening' || slot === 'ending') ? '' : ((existing && existing.caption) || '');
+
+      if (!chapterIllusMap[epId]) chapterIllusMap[epId] = {};
+      if (existing && existing.url) URL.revokeObjectURL(existing.url);
+      const url = URL.createObjectURL(webpBlob);
+      chapterIllusMap[epId][slot] = { name: file.name, sizeKB, caption: keepCap, url };
+
+      const db = await openBgmDB();
+      if (db) {
+        await new Promise(resolve => {
+          try {
+            const tx = db.transaction(BGM_DB_STORE, 'readwrite');
+            tx.objectStore(BGM_DB_STORE).put({
+              epId, slot, name: file.name, sizeKB, caption: keepCap, updatedAt: Date.now(), blob: webpBlob
+            }, getIllusDbKey(epId, slot));
+            tx.oncomplete = () => resolve();
+            tx.onerror = () => resolve();
+          } catch (e) { resolve(); }
+        });
+      }
+      if (!silent) {
+        renderIllusModalSlots();
+        renderLibraryList();
+        if (readingId === epId && !document.getElementById('readerOverlay').classList.contains('hidden')) {
+          renderActiveReadingStage(true);
+        }
+        const meta = ILLUS_SLOTS.find(s => s.id === slot);
+        showToast(`🖼️ ${meta ? meta.label : slot} tersimpan (${sizeKB} KB WebP)!`);
+      }
+    }
+
+    async function updateChapterIllusCaption(epId, slot, caption) {
+      if (slot === 'opening' || slot === 'ending') return;
+      const cur = getChapterIllusObj(epId, slot);
+      if (!cur) return;
+      cur.caption = String(caption || '').trim();
+      const db = await openBgmDB();
+      if (db) {
+        await new Promise(resolve => {
+          try {
+            const tx = db.transaction(BGM_DB_STORE, 'readwrite');
+            const st = tx.objectStore(BGM_DB_STORE);
+            const req = st.get(getIllusDbKey(epId, slot));
+            req.onsuccess = () => {
+              const rec = req.result;
+              if (rec) {
+                rec.caption = cur.caption;
+                st.put(rec, getIllusDbKey(epId, slot));
+              }
+            };
+            tx.oncomplete = () => resolve();
+            tx.onerror = () => resolve();
+          } catch (e) { resolve(); }
+        });
+      }
+    }
+
+    async function removeChapterIllus(epId, slot) {
+      const cur = getChapterIllusObj(epId, slot);
+      if (cur && cur.url) URL.revokeObjectURL(cur.url);
+      if (chapterIllusMap[epId]) delete chapterIllusMap[epId][slot];
+      const db = await openBgmDB();
+      if (db) {
+        await new Promise(resolve => {
+          try {
+            const tx = db.transaction(BGM_DB_STORE, 'readwrite');
+            tx.objectStore(BGM_DB_STORE).delete(getIllusDbKey(epId, slot));
+            tx.oncomplete = () => resolve();
+            tx.onerror = () => resolve();
+          } catch (e) { resolve(); }
+        });
+      }
+      renderIllusModalSlots();
+      renderLibraryList();
+      if (readingId === epId && !document.getElementById('readerOverlay').classList.contains('hidden')) {
+        renderActiveReadingStage(true);
+      }
+      showToast('Ilustrasi dihapus');
+    }
+
+    async function bulkUploadChapterIllus(fileList) {
+      const epId = activeIllusModalEpId;
+      if (!epId) return;
+      const files = Array.from(fileList || []).filter(f => f && f.type.startsWith('image/'));
+      if (!files.length) { showToast('Pilih file gambar (JPG / PNG / WebP)', true); return; }
+
+      const assigned = {};
+      const unassigned = [];
+      for (const f of files) {
+        const low = f.name.toLowerCase();
+        if (/(opening|cover|sampul|awal)/.test(low) && !assigned.opening) {
+          assigned.opening = f;
+        } else if (/(ending|outro|akhir|penutup)/.test(low) && !assigned.ending) {
+          assigned.ending = f;
+        } else {
+          const mNum = low.match(/(?:^|[^0-9])([1-4])(?:[^0-9]|$)/);
+          if (mNum && !assigned[mNum[1]]) assigned[mNum[1]] = f;
+          else unassigned.push(f);
+        }
+      }
+      const order = ['opening', '1', '2', '3', '4', 'ending'];
+      for (const f of unassigned) {
+        const freeSlot = order.find(s => !assigned[s] && !getChapterIllusObj(epId, s)) || order.find(s => !assigned[s]);
+        if (freeSlot) assigned[freeSlot] = f;
+      }
+
+      const entries = Object.entries(assigned);
+      for (const [slot, f] of entries) {
+        await saveChapterIllus(epId, slot, f, true);
+      }
+      renderIllusModalSlots();
+      renderLibraryList();
+      if (readingId === epId && !document.getElementById('readerOverlay').classList.contains('hidden')) {
+        renderActiveReadingStage(true);
+      }
+      showToast(`🖼️ ${entries.length} ilustrasi berhasil dipasang!`);
+    }
+
+    function toggleIllusSketchFilter() {
+      prefs.illusSketchFilter = !(prefs.illusSketchFilter !== false);
+      savePrefs();
+      renderIllusModalSlots();
+      if (!document.getElementById('readerOverlay').classList.contains('hidden')) {
+        renderActiveReadingStage(true);
+      }
+      showToast(prefs.illusSketchFilter ? '🎨 Filter Sketsa Hitam-Putih: ON' : '🌈 Mode Warna Asli Ilustrasi: ON');
+    }
+
+    function openIllusModal(epId) {
+      const item = episodeList.find(x => x.id === epId);
+      if (!item) return;
+      activeIllusModalEpId = epId;
+      document.getElementById('illusModalSub').textContent = `${item.episode} · ${item.bab} — ${item.title}`;
+      document.getElementById('illusModalBackdrop').classList.remove('hidden');
+      renderIllusModalSlots();
+    }
+
+    function closeIllusModal() {
+      document.getElementById('illusModalBackdrop').classList.add('hidden');
+      activeIllusModalEpId = null;
+    }
+
+    function scanTextIllusTriggers(content) {
+      const found = {};
+      const lines = String(content || '').split(/\n+/);
+      for (const raw of lines) {
+        const parsed = parseIllusParagraph(raw);
+        if (parsed && !found[parsed.slot]) {
+          found[parsed.slot] = parsed.caption || true;
+        }
+      }
+      return found;
+    }
+
+    function renderIllusModalSlots() {
+      const grid = document.getElementById('illusSlotsGrid');
+      const epId = activeIllusModalEpId;
+      if (!grid || !epId) return;
+      const item = episodeList.find(x => x.id === epId);
+      const inText = item ? scanTextIllusTriggers(item.content) : {};
+      const sketchOn = (prefs.illusSketchFilter !== false);
+
+      const fBtn = document.getElementById('btnToggleSketchFilterModal');
+      if (fBtn) {
+        fBtn.textContent = sketchOn ? '🎨 Filter Sketsa H&P: ON' : '🌈 Filter Sketsa H&P: OFF (Warna)';
+        fBtn.className = 'btn-mini ' + (sketchOn ? 'purple' : 'gold');
+      }
+
+      grid.innerHTML = '';
+      ILLUS_SLOTS.forEach(sl => {
+        const obj = getChapterIllusObj(epId, sl.id);
+        const hasTrig = Boolean(inText[sl.id]);
+        const card = document.createElement('div');
+        card.className = 'illus-slot-card' + (obj ? ' has-img' : '') + (sl.isSpecial ? ' is-special' : '');
+
+        let statusBadge = '';
+        if (sl.id === 'opening') {
+          statusBadge = hasTrig
+            ? '<span class="pill ok">&#9989; Di teks</span>'
+            : (obj ? '<span class="pill warn">&#127749; Auto Hal. 1</span>' : '<span class="pill">Auto Hal. 1</span>');
+        } else if (sl.id === 'ending') {
+          statusBadge = hasTrig
+            ? '<span class="pill ok">&#9989; Di teks</span>'
+            : (obj ? '<span class="pill warn">&#127769; Auto Akhir</span>' : '<span class="pill">Auto Akhir</span>');
+        } else {
+          statusBadge = hasTrig
+            ? '<span class="pill ok">&#9989; Ada di teks</span>'
+            : '<span class="pill">Belum di teks</span>';
+        }
+
+        const capHtml = sl.isSpecial
+          ? `<div style="font-size:0.69rem; color:var(--text-muted); line-height:1.35;">${typeof inText[sl.id] === 'string' ? `📝 Caption dari teks: <em>"${escapeHtml(inText[sl.id])}"</em>` : `Caption menunggu dari teks bab (<code>[Ilustrasi ${sl.id === 'opening' ? 'Opening' : 'Ending'}: ...]</code>)`}</div>`
+          : (obj ? `<input type="text" value="${escapeHtml(obj.caption || '')}" placeholder="Keterangan opsional (atau tulis di teks bab)..." style="padding:6px 8px; font-size:0.74rem;" onchange="updateChapterIllusCaption('${epId}','${sl.id}',this.value)" />` : '');
+
+        card.innerHTML = `
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:6px;">
+            <strong style="font-size:0.82rem;">${sl.icon} ${escapeHtml(sl.label)}</strong>
+            ${statusBadge}
+          </div>
+          <div class="illus-slot-thumb${sketchOn ? ' sketch-prev' : ''}" onclick="${obj ? `openIllusLightbox('${escapeHtml(obj.url)}', '${escapeHtml(obj.caption || sl.label)}')` : `this.nextElementSibling.querySelector('input').click()`}">
+            ${obj ? `<img src="${obj.url}" alt="${escapeHtml(sl.label)}" />` : `<span>Ketuk untuk unggah ${escapeHtml(sl.label)}</span>`}
+          </div>
+          <div class="btn-group" style="justify-content:space-between;">
+            <label class="bgm-file-label" style="padding:5px 10px; font-size:0.73rem;">
+              <span>${obj ? 'Ganti Gambar' : '+ Unggah'}</span>
+              <input type="file" accept="image/*" onchange="if(this.files&&this.files[0]){saveChapterIllus('${epId}','${sl.id}',this.files[0]); this.value='';}" />
+            </label>
+            ${obj ? `<span style="font-size:0.69rem; color:var(--text-muted);">${obj.sizeKB} KB</span><button type="button" class="btn-mini danger" style="padding:4px 8px; font-size:0.72rem;" onclick="removeChapterIllus('${epId}','${sl.id}')">Hapus</button>` : ''}
+          </div>
+          ${capHtml}
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function openIllusLightbox(url, caption = '') {
+      if (!url) return;
+      const lb = document.getElementById('illusLightbox');
+      const img = document.getElementById('illusLightboxImg');
+      const cap = document.getElementById('illusLightboxCap');
+      img.src = url;
+      img.style.filter = (prefs.illusSketchFilter !== false) ? 'grayscale(1) contrast(1.12)' : 'none';
+      if (caption) {
+        cap.textContent = caption;
+        cap.classList.remove('hidden');
+      } else {
+        cap.classList.add('hidden');
+      }
+      lb.classList.remove('hidden');
+    }
+
+    function closeIllusLightbox() {
+      document.getElementById('illusLightbox').classList.add('hidden');
+    }
+
+    function insertIllusTagInDraft() {
+      const ta = document.getElementById('draftTextarea');
+      if (!ta) return;
+      const txt = ta.value || '';
+      const existing = scanTextIllusTriggers(txt);
+      let nextSlot = '1';
+      for (const s of ['1', '2', '3', '4']) {
+        if (!existing[s]) { nextSlot = s; break; }
+      }
+      const tag = `\n[Ilustrasi ${nextSlot}: keterangan singkat adegan]\n`;
+      const start = ta.selectionStart || txt.length;
+      const end = ta.selectionEnd || start;
+      ta.value = txt.slice(0, start) + tag + txt.slice(end);
+      ta.focus();
+      const pos = start + tag.length;
+      ta.setSelectionRange(pos, pos);
+      updateDraftWords();
+      showToast(`🖼️ Penanda [Ilustrasi ${nextSlot}] disisipkan!`);
+    }
+
+    // Trigger Parser for Opening, Ilustrasi 1-4, Ending (supports long cinematic captions up to 600 chars!)
+    const ILLUS_OPENING_RX = /^(?:[\[\【]\s*)?(?:ilustrasi\s+opening|opening)(?:\s*[:\-—–]\s*([^\]\】]{1,600}))?(?:\s*[\]\】])?$/i;
+    const ILLUS_ENDING_RX  = /^(?:[\[\【]\s*)?(?:ilustrasi\s+ending|ending)(?:\s*[:\-—–]\s*([^\]\】]{1,600}))?(?:\s*[\]\】])?$/i;
+    const ILLUS_NUM_RX     = /^(?:[\[\【]\s*)?ilustrasi\s*([1-4])(?:\s*[:\-—–]\s*([^\]\】]{1,600}))?(?:\s*[\]\】])?$/i;
+
+    function parseIllusParagraph(rawPara) {
+      const s = cleanParaText(rawPara);
+      if (!s || s.length > 640 || /^[“"‘«「『]/.test(s)) return null;
+      let m = s.match(ILLUS_NUM_RX);
+      if (m) return { slot: m[1], caption: String(m[2] || '').trim() };
+      m = s.match(ILLUS_OPENING_RX);
+      if (m) return { slot: 'opening', caption: String(m[1] || '').trim() };
+      m = s.match(ILLUS_ENDING_RX);
+      if (m) return { slot: 'ending', caption: String(m[1] || '').trim() };
+      return null;
+    }
+
+    // Unique Shinobi Chapter Title Frame (Kyubi 5.0)
+    function buildChapterTitleFrameHtml(item, wc, readMin) {
+      return `<div class="ps-chap-header-card">` +
+        `<div class="ps-chap-kicker">${escapeHtml(item.episode)} &bull; ${escapeHtml(item.bab)}</div>` +
+        `<h2 class="ps-chap-title">${escapeHtml(item.title)}</h2>` +
+        `<div class="ps-chap-meta">${wc.toLocaleString('id-ID')} kata &bull; Estimasi ~${readMin} menit baca</div>` +
+      `</div>`;
+    }
+
+    // Build Cinematic Illustration HTML (Opening, I-IV, Ending)
+    function buildIllusCardHtml(illusTrigger, epId, item, pIdx = -1, isSplash = false) {
+      const slot = illusTrigger.slot;
+      const obj = getChapterIllusObj(epId, slot);
+      const slMeta = ILLUS_SLOTS.find(s => s.id === slot) || { roman: slot.toUpperCase(), label: `Ilustrasi ${slot}` };
+      const sketchCls = (prefs.illusSketchFilter !== false) ? ' sketch-on' : '';
+      const pidxAttr = pIdx >= 0 ? ` data-pidx="${pIdx}"` : '';
+
+      if (!obj || !obj.url) {
+        if (slot === 'opening' || slot === 'ending') {
+          return `<div class="illus-missing-box"${pidxAttr} onclick="event.stopPropagation();openIllusModal('${epId}')">&#128444; ${escapeHtml(slMeta.label)} belum diunggah — Ketuk untuk unggah</div>`;
+        }
+        return `<div class="illus-missing-box"${pidxAttr} onclick="event.stopPropagation();openIllusModal('${epId}')">&#128444; Ilustrasi ${escapeHtml(slot)} belum diunggah — Ketuk untuk unggah</div>`;
+      }
+
+      // Caption rule (Beta 2.3): Opening & Ending 100% from chapter text only (no AI / no fake default text!)
+      const captionText = (slot === 'opening' || slot === 'ending')
+        ? String(illusTrigger.caption || '').trim()
+        : (String(illusTrigger.caption || '').trim() || String(obj.caption || '').trim());
+
+      const safeCapAttr = escapeHtml(captionText || slMeta.label).replace(/'/g, '&#39;');
+      const imgBlock = `<div class="illus-img-matte${sketchCls} illus-reveal" onclick="event.stopPropagation();openIllusLightbox('${obj.url}','${safeCapAttr}')">` +
+        `<img class="illus-img-clickable" src="${obj.url}" alt="${escapeHtml(slMeta.label)}" loading="eager" />` +
+      `</div>`;
+
+      let inner = '';
+      if (slot === 'opening') {
+        const chapHead = item
+          ? `<div class="illus-opening-head"><small>${escapeHtml(item.episode)} &bull; ${escapeHtml(item.bab)}</small>${escapeHtml(item.title)}</div>`
+          : '';
+        const plaque = captionText
+          ? `<div class="illus-plaque"><span class="illus-plaque-kicker">&#9670; Sorotan Bab Ini &#9670;</span>${escapeHtml(captionText)}</div>`
+          : '';
+        inner = `<div class="illus-frame illus-frame-opening"${pidxAttr}>` +
+          `<span class="illus-corner tl"></span><span class="illus-corner tr"></span><span class="illus-corner bl"></span><span class="illus-corner br"></span>` +
+          `<div class="illus-ribbon">&#10022; OPENING &#10022;</div>` +
+          chapHead + imgBlock + plaque +
+        `</div>`;
+      } else if (slot === 'ending') {
+        const plaque = captionText
+          ? `<div class="illus-plaque"><span class="illus-plaque-kicker">&#9670; Menjelang Bab Berikutnya &#9670;</span>${escapeHtml(captionText)}</div>`
+          : '';
+        inner = `<div class="illus-frame illus-frame-ending"${pidxAttr}>` +
+          `<span class="illus-corner tl"></span><span class="illus-corner tr"></span><span class="illus-corner bl"></span><span class="illus-corner br"></span>` +
+          `<div class="illus-ribbon">&#9789; &#10022; ENDING &#10022; &#9790;</div>` +
+          imgBlock + plaque +
+          `<div class="illus-ending-flourish">— Bersambung &#10087; —</div>` +
+        `</div>`;
+      } else {
+        const capEl = captionText
+          ? `<div class="illus-mid-caption">${escapeHtml(captionText)}</div>`
+          : '';
+        inner = `<div class="illus-frame illus-frame-mid"${pidxAttr}>` +
+          `<div class="illus-ribbon">&#10022; ILUSTRASI ${slMeta.roman} &#10022;</div>` +
+          imgBlock + capEl +
+        `</div>`;
+      }
+
+      if (isSplash) {
+        return `<div class="book-splash-page splash-illus">${inner}</div>`;
+      }
+      return inner;
+    }
+
+    function extractTrailingNumber(str) {
+      const m = String(str || '').match(/(\d+(?:\.\d+)?)(?!.*\d)/);
+      return m ? parseFloat(m[1]) : -1;
+    }
+
     // =========================================================
     // V7.0: RPG HUD, COMIC SFX, AUDIO JURUS, HAPTIC, AMBIENT VIS,
     //       CHARACTER CODEX, FAVORITE QUOTES & BACKUP/RESTORE
@@ -7969,9 +9271,44 @@ ${err.message}`, 'err');
       showToast('Semua kutipan dihapus');
     }
 
-    // 7. CHARACTER CODEX (ENSIKLOPEDIA TOKOH DI MENU 2)
+    // 7. BUKU BINGO PRO (KYUBI 5.5 — DAFTAR NAMA URUT A-Z + PROFIL MODAL + AI)
+    let bingoProfiles = {}; // lowercase key -> { affiliation, rank, role, status, location, jutsu, scenes: [{chap, summary}], updatedAt }
+    let activeBingoCharKey = null;
+
     function saveCharNotes() {
       try { localStorage.setItem(CHAR_NOTES_KEY, JSON.stringify(charNotes)); } catch (e) {}
+    }
+
+    function saveBingoProfiles() {
+      try { localStorage.setItem(BINGO_PROFILES_KEY, JSON.stringify(bingoProfiles)); } catch (e) {}
+    }
+
+    function loadBingoProfiles() {
+      try {
+        const raw = localStorage.getItem(BINGO_PROFILES_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') bingoProfiles = parsed;
+        }
+      } catch (e) {}
+    }
+
+    function purgeSampleLegacyNames() {
+      const legacy = ['sinta', 'rama', 'dito', 'kak sinta', 'suster yeni'];
+      const allContent = episodeList.map(e => String(e.content || '').toLowerCase()).join(' ');
+      let changed = false;
+      legacy.forEach(nm => {
+        if (!allContent.includes(nm)) {
+          if (characterColors[nm]) { delete characterColors[nm]; changed = true; }
+          if (charNotes[nm]) { delete charNotes[nm]; changed = true; }
+          if (bingoProfiles[nm]) { delete bingoProfiles[nm]; changed = true; }
+        }
+      });
+      if (changed) {
+        saveCharacterColors();
+        saveCharNotes();
+        saveBingoProfiles();
+      }
     }
 
     function updateCharCodexNote(key, val) {
@@ -7984,60 +9321,319 @@ ${err.message}`, 'err');
       const pill = document.getElementById('codexCountPill');
       if (!wrap) return;
 
-      const entries = Object.entries(characterColors).filter(([, r]) => r && r.displayName);
-      if (pill) pill.textContent = `${entries.length} tokoh`;
+      const entries = Object.entries(characterColors)
+        .filter(([, r]) => r && r.displayName)
+        .sort((a, b) => a[1].displayName.localeCompare(b[1].displayName, 'id'));
+
+      if (pill) pill.textContent = `${entries.length} nama`;
 
       if (!entries.length) {
-        wrap.innerHTML = '<div style="font-size:0.78rem; color:var(--text-muted); text-align:center; padding:12px;">Belum ada tokoh tercatat. Tambahkan bab cerita atau nama karakter di atas.</div>';
+        wrap.innerHTML = '<div style="grid-column:1/-1; font-size:0.78rem; color:var(--text-muted); text-align:center; padding:14px;">Belum ada tokoh tercatat. Tambahkan bab cerita atau klik ✨ Rapikan &amp; Isi AI.</div>';
         return;
       }
 
       wrap.innerHTML = '';
       entries.forEach(([key, rec]) => {
         const pal = CHAR_PALETTE[(rec.colorIdx || 0) % CHAR_PALETTE.length];
-        const chCount = episodeList.filter(ep => {
-          const nm = rec.displayName.toLowerCase();
-          if (Array.isArray(ep.aiCanonChars) && ep.aiCanonChars.some(c => c.toLowerCase() === nm)) return true;
-          return String(ep.content || '').toLowerCase().includes(nm);
-        }).length;
-
-        const card = document.createElement('div');
-        card.className = 'codex-card';
-        card.style.setProperty('--codex-col', pal.hex);
-
-        const head = document.createElement('div');
-        head.className = 'codex-head';
-        const nmSpan = document.createElement('span');
-        nmSpan.className = 'codex-name';
-        nmSpan.innerHTML = `<span class="char-chip-swatch" style="background:${pal.hex}; box-shadow:0 0 6px ${pal.hex};"></span><span>${escapeHtml(rec.displayName)}</span>`;
-        const grp = document.createElement('div');
-        grp.className = 'btn-group';
-        const cntPill = document.createElement('span');
-        cntPill.className = 'pill';
-        cntPill.textContent = `${chCount} bab`;
-        const colBtn = document.createElement('button');
-        colBtn.type = 'button';
-        colBtn.className = 'btn-mini';
-        colBtn.style.padding = '3px 8px';
-        colBtn.style.fontSize = '0.7rem';
-        colBtn.textContent = 'Ganti Warna';
-        colBtn.onclick = () => cycleCharacterColor(key);
-        grp.appendChild(cntPill);
-        grp.appendChild(colBtn);
-        head.appendChild(nmSpan);
-        head.appendChild(grp);
-
-        const inp = document.createElement('input');
-        inp.type = 'text';
-        inp.className = 'codex-note-input';
-        inp.placeholder = `Catatan Buku Bingo ${rec.displayName} (Desa, Peringkat: Genin/Jonin/Kage, Jutsu Andalan)...`;
-        inp.value = charNotes[key] || '';
-        inp.oninput = () => updateCharCodexNote(key, inp.value);
-
-        card.appendChild(head);
-        card.appendChild(inp);
-        wrap.appendChild(card);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'bingo-name-btn';
+        btn.style.setProperty('--codex-col', pal.hex);
+        btn.onclick = () => openBingoProfileModal(key);
+        btn.innerHTML = `
+          <span class="bingo-name-left">
+            <span class="char-chip-swatch" style="background:${pal.hex}; box-shadow:0 0 6px ${pal.hex};"></span>
+            <span class="bingo-name-text">${escapeHtml(rec.displayName)}</span>
+          </span>
+          <span class="bingo-name-arrow">&#8250;</span>
+        `;
+        wrap.appendChild(btn);
       });
+    }
+
+    function collectOfflineScenesForChar(displayName) {
+      const nmLow = String(displayName || '').toLowerCase();
+      const scenes = [];
+      const sortedEps = [...episodeList].sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+      sortedEps.forEach(ep => {
+        let stateHit = null;
+        if (Array.isArray(ep.aiCharStates)) {
+          stateHit = ep.aiCharStates.find(c => c && c.n && (c.n.toLowerCase() === nmLow || c.n.toLowerCase().includes(nmLow) || nmLow.includes(c.n.toLowerCase())));
+        }
+        const inCanon = Array.isArray(ep.aiCanonChars) && ep.aiCanonChars.some(c => c.toLowerCase() === nmLow);
+        const inText = String(ep.content || '').toLowerCase().includes(nmLow);
+        if (stateHit || inCanon || inText) {
+          let summary = '';
+          if (stateHit) {
+            summary = [stateHit.l ? `Lokasi: ${stateHit.l}` : '', stateHit.s || ''].filter(Boolean).join(' — ');
+          } else if (Array.isArray(ep.aiRecap)) {
+            const relRecap = ep.aiRecap.find(r => String(r || '').toLowerCase().includes(nmLow));
+            if (relRecap) summary = relRecap;
+          }
+          if (!summary) summary = 'Muncul dalam bab ini.';
+          scenes.push({ epId: ep.id, chap: `${ep.episode} · ${ep.bab}`, title: ep.title, summary });
+        }
+      });
+      return scenes;
+    }
+
+    function openBingoProfileModal(key) {
+      const rec = characterColors[key];
+      if (!rec) return;
+      activeBingoCharKey = key;
+      const pal = CHAR_PALETTE[(rec.colorIdx || 0) % CHAR_PALETTE.length];
+      const prof = bingoProfiles[key] || {};
+      const offlineScenes = collectOfflineScenesForChar(rec.displayName);
+
+      // Infer latest status/location from latest episode's aiCharStates if AI Bingo hasn't filled yet
+      let latestState = null;
+      for (let i = episodeList.length - 1; i >= 0; i--) {
+        const ep = episodeList[i];
+        if (Array.isArray(ep.aiCharStates)) {
+          const hit = ep.aiCharStates.find(c => c && c.n && c.n.toLowerCase() === rec.displayName.toLowerCase());
+          if (hit) { latestState = hit; break; }
+        }
+      }
+
+      document.getElementById('bingoModalSwatch').style.background = pal.hex;
+      document.getElementById('bingoModalSwatch').style.boxShadow = `0 0 8px ${pal.hex}`;
+      document.getElementById('bingoModalName').textContent = rec.displayName;
+      document.getElementById('bingoModalSub').textContent = `Muncul di ${offlineScenes.length} bab · Warna Dialog: ${pal.name}`;
+
+      const grid = document.getElementById('bingoModalGrid');
+      const cells = [
+        { k: 'Desa / Afiliasi', v: prof.affiliation || 'Belum dipindai AI' },
+        { k: 'Peringkat / Peran', v: [prof.rank, prof.role].filter(Boolean).join(' · ') || 'Belum dipindai AI' },
+        { k: 'Status Terkini', v: prof.status || (latestState && latestState.s) || 'Aktif dalam cerita' },
+        { k: 'Lokasi Terakhir', v: prof.location || (latestState && latestState.l) || '—' },
+        { k: 'Jutsu / Kemampuan', v: prof.jutsu || '—' },
+        { k: 'Hubungan / Catatan AI', v: prof.relation || '—' }
+      ];
+      grid.innerHTML = cells.map(c => `<div class="bingo-prof-cell"><strong>${escapeHtml(c.k)}</strong><span>${escapeHtml(c.v)}</span></div>`).join('');
+
+      const scenesBox = document.getElementById('bingoModalScenes');
+      const aiScenes = Array.isArray(prof.scenes) && prof.scenes.length ? prof.scenes : null;
+      const listToShow = aiScenes
+        ? aiScenes.map(s => ({ chap: s.chap || 'Bab', summary: s.summary || '', epId: '' }))
+        : offlineScenes;
+
+      document.getElementById('bingoSceneCountPill').textContent = `${listToShow.length} adegan`;
+      if (!listToShow.length) {
+        scenesBox.innerHTML = '<div style="font-size:0.78rem; color:var(--text-muted); text-align:center; padding:10px;">Belum ada jejak adegan tercatat. Klik <strong>✨ Update AI</strong> di kanan atas.</div>';
+      } else {
+        scenesBox.innerHTML = listToShow.map(sc => `
+          <div class="bingo-scene-item">
+            <div class="bingo-scene-head">
+              <span class="bingo-scene-chap">${escapeHtml(sc.chap)}${sc.title ? ` — ${escapeHtml(sc.title)}` : ''}</span>
+              ${sc.epId ? `<button type="button" class="btn-mini gold" style="padding:2px 7px; font-size:0.68rem;" onclick="closeBingoProfileModal();openReader('${sc.epId}', false)">Buka Bab</button>` : ''}
+            </div>
+            <div>${escapeHtml(sc.summary)}</div>
+          </div>
+        `).join('');
+      }
+
+      document.getElementById('bingoModalNoteInput').value = charNotes[key] || '';
+      document.getElementById('bingoModalBackdrop').classList.remove('hidden');
+    }
+
+    function closeBingoProfileModal() {
+      document.getElementById('bingoModalBackdrop').classList.add('hidden');
+      activeBingoCharKey = null;
+    }
+
+    function onBingoModalNoteInput(val) {
+      if (!activeBingoCharKey) return;
+      updateCharCodexNote(activeBingoCharKey, val);
+    }
+
+    function cycleBingoModalColor() {
+      if (!activeBingoCharKey) return;
+      cycleCharacterColor(activeBingoCharKey);
+      openBingoProfileModal(activeBingoCharKey);
+    }
+
+    function deleteBingoModalChar() {
+      if (!activeBingoCharKey) return;
+      const k = activeBingoCharKey;
+      const nm = (characterColors[k] && characterColors[k].displayName) || k;
+      if (!confirm(`Hapus "${nm}" dari Buku Bingo?`)) return;
+      delete bingoProfiles[k];
+      delete charNotes[k];
+      saveBingoProfiles();
+      saveCharNotes();
+      closeBingoProfileModal();
+      removeCharacterColor(k);
+    }
+
+    function buildChaptersDigestForBingo(maxChars = 16000) {
+      const sortedEps = [...episodeList].sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+      if (!sortedEps.length) return '';
+      const perEp = Math.max(400, Math.floor(maxChars / sortedEps.length));
+      return sortedEps.map(ep => {
+        const parts = [`[${ep.episode} · ${ep.bab}: ${ep.title}]`];
+        if (Array.isArray(ep.aiRecap) && ep.aiRecap.length) {
+          parts.push('Recap: ' + ep.aiRecap.join(' | '));
+        }
+        if (Array.isArray(ep.aiCharStates) && ep.aiCharStates.length) {
+          parts.push('Tokoh: ' + ep.aiCharStates.map(c => `${c.n}(${c.l || '-'}): ${c.s || '-'}`).join('; '));
+        }
+        if (parts.length === 1) {
+          const txt = String(ep.content || '').replace(/\s+/g, ' ').trim();
+          parts.push(txt.slice(0, perEp));
+        }
+        return parts.join('\n').slice(0, perEp + 250);
+      }).join('\n---\n');
+    }
+
+    async function aiSyncBingoBook() {
+      if (!(aiConfig.apiKey || '').trim()) {
+        openStudioSettingsModal();
+        showToast('Pasang Gemini API Key dulu di Menu 3 (Musik)', true);
+        return;
+      }
+      if (!episodeList.length) {
+        showToast('Tambahkan minimal 1 bab cerita dulu sebelum mengisi Buku Bingo AI', true);
+        return;
+      }
+      if (isAiScanning) {
+        showToast('Scan AI lain sedang berjalan, tunggu sebentar', true);
+        return;
+      }
+
+      isAiScanning = true;
+      aiScanCancelled = false;
+      const btn = document.getElementById('btnAiSyncBingo');
+      if (btn) { btn.disabled = true; btn.textContent = '⏳ Merapikan...'; }
+      updateAiScanProgress(true, 28, '📖 Merapikan & Mengisi Buku Bingo AI...', `Menganalisis tokoh & jejak adegan dari ${episodeList.length} bab...`, true);
+
+      try {
+        const curNames = Object.values(characterColors).map(r => r && r.displayName).filter(Boolean);
+        const digest = buildChaptersDigestForBingo(18000);
+        const prompt = [
+          'Kamu Editor Buku Bingo Novel Naruto. Tugasmu:',
+          '1. Rapikan daftar tokoh: ambil HANYA nama tokoh asli yang benar-benar ada di cerita novel di bawah (BUANG nama nyasar/bukan tokoh seperti Sinta, Rama, Dito, atau kata benda/lokasi, dan gabungkan duplikat panggilan).',
+          '2. Untuk setiap tokoh (maks 25 tokoh utama/penting), buatkan profil lengkap & jejak adegan kronologis sampai bab terakhir.',
+          'Balas HANYA JSON valid:',
+          '{',
+          '  "keep": ["Naruto", "Sasuke"],',
+          '  "profiles": {',
+          '    "Naruto": {',
+          '      "affiliation": "Konohagakure",',
+          '      "rank": "Genin / Chunin / Jonin / Kage / dll",',
+          '      "role": "Peran singkat dalam cerita",',
+          '      "status": "Kondisi & perkembangan terkini di bab terakhir",',
+          '      "location": "Lokasi terakhir",',
+          '      "jutsu": "Jutsu / kemampuan yang sudah ditunjukkan",',
+          '      "relation": "Hubungan penting dengan tokoh lain",',
+          '      "scenes": [{"chap": "Bab 1", "summary": "Ringkasan 1 kalimat adegan penting tokoh ini di bab tsb"}]',
+          '    }',
+          '  }',
+          '}',
+          '',
+          curNames.length ? `Nama tercatat saat ini (saring & rapikan): ${curNames.join(', ')}` : '',
+          'ISI / RINGKASAN BAB-BAB NOVEL:',
+          digest
+        ].filter(Boolean).join('\n');
+
+        const res = await callGeminiJSON(prompt, null, { temperature: 0.2, maxOutputTokens: 6144, retries: 1, timeoutMs: 55000 });
+        const keepList = Array.isArray(res.keep) ? res.keep.map(x => String(x || '').trim()).filter(Boolean) : [];
+        const profMap = (res && res.profiles && typeof res.profiles === 'object') ? res.profiles : {};
+
+        if (keepList.length) {
+          const keepLowSet = new Set(keepList.map(x => x.toLowerCase()));
+          // Remove noisy / non-existent characters not in keepList
+          Object.keys(characterColors).forEach(k => {
+            if (!keepLowSet.has(k)) delete characterColors[k];
+          });
+          keepList.forEach(nm => {
+            getCharacterColorIdx(nm);
+          });
+        }
+
+        Object.entries(profMap).forEach(([rawNm, p]) => {
+          const nm = String(rawNm || '').trim();
+          if (!nm || !p || typeof p !== 'object') return;
+          getCharacterColorIdx(nm);
+          const k = nm.toLowerCase();
+          bingoProfiles[k] = {
+            affiliation: String(p.affiliation || '').trim(),
+            rank: String(p.rank || '').trim(),
+            role: String(p.role || '').trim(),
+            status: String(p.status || '').trim(),
+            location: String(p.location || '').trim(),
+            jutsu: String(p.jutsu || '').trim(),
+            relation: String(p.relation || '').trim(),
+            scenes: Array.isArray(p.scenes) ? p.scenes.slice(0, 15).map(s => ({
+              chap: String((s && s.chap) || 'Bab').trim(),
+              summary: String((s && s.summary) || '').trim()
+            })).filter(s => s.summary) : [],
+            updatedAt: Date.now()
+          };
+        });
+
+        saveCharacterColors();
+        saveBingoProfiles();
+        renderEditorCharRoster();
+        renderCharacterCodex();
+
+        updateAiScanProgress(true, 100, '✅ Buku Bingo Selesai Dirapikan!', `${Object.keys(characterColors).length} tokoh rapi A–Z lengkap dengan profil & jejak adegan.`, false);
+        setTimeout(() => updateAiScanProgress(false), 2000);
+        showToast('✨ Buku Bingo berhasil dirapikan & diisi AI!');
+      } catch (err) {
+        updateAiScanProgress(false);
+        if (!aiScanCancelled) showToast('Gagal mengisi Buku Bingo AI: ' + err.message, true);
+      } finally {
+        isAiScanning = false;
+        activeAiScanCtrl = null;
+        if (btn) { btn.disabled = false; btn.innerHTML = '&#10024; Rapikan &amp; Isi AI'; }
+      }
+    }
+
+    async function aiUpdateSingleBingoProfile() {
+      if (!activeBingoCharKey) return;
+      const rec = characterColors[activeBingoCharKey];
+      if (!rec) return;
+      if (!(aiConfig.apiKey || '').trim()) {
+        openStudioSettingsModal();
+        showToast('Pasang Gemini API Key dulu di Menu 3 (Musik)', true);
+        return;
+      }
+      const btn = document.getElementById('btnBingoAiOne');
+      if (btn) { btn.disabled = true; btn.textContent = '⏳...'; }
+      try {
+        const digest = buildChaptersDigestForBingo(16000);
+        const prompt = [
+          `Kamu Editor Buku Bingo Novel Naruto. Buatkan profil lengkap & jejak adegan kronologis sampai bab terakhir khusus untuk tokoh "${rec.displayName}".`,
+          'Balas HANYA JSON valid:',
+          '{"affiliation":"...","rank":"...","role":"...","status":"...","location":"...","jutsu":"...","relation":"...","scenes":[{"chap":"Bab 1","summary":"..."}]}',
+          '',
+          digest
+        ].join('\n');
+        const p = await callGeminiJSON(prompt, null, { temperature: 0.2, maxOutputTokens: 2048, retries: 1, timeoutMs: 40000 });
+        if (p && typeof p === 'object') {
+          bingoProfiles[activeBingoCharKey] = {
+            affiliation: String(p.affiliation || '').trim(),
+            rank: String(p.rank || '').trim(),
+            role: String(p.role || '').trim(),
+            status: String(p.status || '').trim(),
+            location: String(p.location || '').trim(),
+            jutsu: String(p.jutsu || '').trim(),
+            relation: String(p.relation || '').trim(),
+            scenes: Array.isArray(p.scenes) ? p.scenes.slice(0, 15).map(s => ({
+              chap: String((s && s.chap) || 'Bab').trim(),
+              summary: String((s && s.summary) || '').trim()
+            })).filter(s => s.summary) : [],
+            updatedAt: Date.now()
+          };
+          saveBingoProfiles();
+          openBingoProfileModal(activeBingoCharKey);
+          showToast(`✨ Profil "${rec.displayName}" diperbarui!`);
+        }
+      } catch (err) {
+        showToast('Gagal update profil AI: ' + err.message, true);
+      } finally {
+        if (btn) { btn.disabled = false; btn.innerHTML = '&#10024; Update AI'; }
+      }
     }
 
     // 8. BACKUP & RESTORE NOVEL (.JSON — 100% AMAN & OFFLINE)
@@ -9072,7 +10668,7 @@ ${err.message}`, 'err');
     }
 
     function analyzeParchmentSepiaDecorations(paras, aiMoodMap = null) {
-      const decos = paras.map(() => ({ locBanner: '', locConsume: false, povBanner: '', eraBanner: null, statusPanel: null, questBanner: null, weatherTrigger: null, frameType: '', jurus: null, hud: null, comicSfx: false }));
+      const decos = paras.map(() => ({ locBanner: '', locConsume: false, povBanner: '', eraBanner: null, statusPanel: null, questBanner: null, weatherTrigger: null, frameType: '', jurus: null, hud: null, comicSfx: false, illus: null }));
       const wantLoc = (prefs.fxLocationMarker !== false);
       const wantFrame = (prefs.fxSpecialFrames !== false);
       const wantJurus = (prefs.fxJurusScroll !== false);
@@ -9089,6 +10685,14 @@ ${err.message}`, 'err');
         const p = cleanParaText(paras[i]);
         if (!p || /^(\*\s*\*\s*\*|---+|\*\*\*)$/.test(p)) {
           justAfterSceneBreak = true;
+          continue;
+        }
+
+        // 0. Illustration Trigger Detection (Opening, Ilustrasi 1-4, Ending)
+        const ilTrig = parseIllusParagraph(p);
+        if (ilTrig) {
+          decos[i].illus = ilTrig;
+          justAfterSceneBreak = false;
           continue;
         }
 
@@ -9606,7 +11210,7 @@ ${err.message}`, 'err');
       if (!stage) return;
       const def = FX_ELEMENT_DEFS[elKey];
       const parsed = parseStrictJurusParagraph(def.sample);
-      stage.innerHTML = buildJurusCardHtml(parsed, 0, 'Sinta', true, '');
+      stage.innerHTML = buildJurusCardHtml(parsed, 0, 'Naruto', true, '');
       const card = stage.querySelector('.fx-jurus-card');
       if (card && triggerBurst) {
         // Call synchronously inside click gesture so Android Chrome plays SFX immediately!
@@ -10232,6 +11836,10 @@ ${err.message}`, 'err');
         return `<p class="scene-break" data-pidx="${pIdx}">&#10022; &#10022; &#10022;</p>`;
       }
 
+      if (deco && deco.illus) {
+        const epObj = episodeList.find(x => x.id === epId) || null;
+        return buildIllusCardHtml(deco.illus, epId, epObj, pIdx, false);
+      }
       if (deco && deco.povBanner) {
         return buildPovBannerHtml(deco.povBanner, pIdx);
       }
@@ -10371,13 +11979,13 @@ ${err.message}`, 'err');
         if (lbl) lbl.textContent = 'Live dari naskah editor-mu';
       } else {
         previewParas = [
-          'Sinta mengetuk pelan amplop merah di atas meja sambil menatap Rama.',
-          '“Jumlah misi di zona pinggiran meningkat dua kali lipat tahun ini.”',
-          '“Hebat banget, Kak Sinta tahu semuanya!” puji Dito kagum.',
-          '“Tenang saja, kita bereskan dalam tiga puluh detik,” sahut Rama santai.'
+          'Sakura mengetuk pelan gulungan misi di atas meja sambil menatap Sasuke.',
+          '“Laporan pergerakan musuh di perbatasan meningkat dua kali lipat minggu ini.”',
+          '“Tenang saja, serahkan padaku, dattebayo!” seru Naruto bersemangat.',
+          '“Jangan gegabah, kita ikuti rencananya dulu,” sahut Sasuke dingin.'
         ];
-        previewSpeakers = detectSpeakersForParagraphs(previewParas);
-        if (lbl) lbl.textContent = 'Contoh pratinjau 3 karakter (tempel cerita untuk lihat aslimu)';
+        previewSpeakers = ['', 'Sakura', 'Naruto', 'Sasuke'];
+        if (lbl) lbl.textContent = 'Contoh pratinjau 3 shinobi (tempel cerita untuk lihat aslimu)';
       }
 
       const altC = { n: 0 };
@@ -10404,7 +12012,9 @@ ${err.message}`, 'err');
       if (menu === 'dialog') {
         syncDlgCustomizerUI();
         renderDlgLivePreview();
-        renderCharacterCodex();
+        loadBingoProfiles();
+      purgeSampleLegacyNames();
+      renderCharacterCodex();
       } else if (menu === 'music') {
         syncMusicMenuUI();
       } else if (menu === 'library') {
@@ -10632,14 +12242,34 @@ ${err.message}`, 'err');
 
       const groups = [];
       const groupMap = new Map();
-      filtered.forEach(item => {
+      filtered.forEach((item, origIdx) => {
         const key = (item.episode || 'Episode 1').trim();
         if (!groupMap.has(key)) {
-          const g = { episode: key, items: [] };
+          const g = { episode: key, items: [], maxTime: 0, epNum: extractTrailingNumber(key), maxIdx: -1 };
           groupMap.set(key, g);
           groups.push(g);
         }
-        groupMap.get(key).items.push(item);
+        const g = groupMap.get(key);
+        g.items.push({ item, origIdx });
+        g.maxTime = Math.max(g.maxTime, item.createdAt || 0);
+        g.maxIdx = Math.max(g.maxIdx, origIdx);
+      });
+
+      // Kyubi 5.0: Urutan Episode & Bab Terbaru di Paling Atas (Descending)
+      groups.sort((a, b) => {
+        if (a.epNum !== b.epNum && a.epNum >= 0 && b.epNum >= 0) return b.epNum - a.epNum;
+        if (b.maxTime !== a.maxTime) return b.maxTime - a.maxTime;
+        return b.maxIdx - a.maxIdx;
+      });
+      groups.forEach(g => {
+        g.items.sort((a, b) => {
+          const na = extractTrailingNumber(a.item.bab);
+          const nb = extractTrailingNumber(b.item.bab);
+          if (na !== nb && na >= 0 && nb >= 0) return nb - na;
+          if ((b.item.createdAt || 0) !== (a.item.createdAt || 0)) return (b.item.createdAt || 0) - (a.item.createdAt || 0);
+          return b.origIdx - a.origIdx;
+        });
+        g.items = g.items.map(x => x.item);
       });
 
       container.innerHTML = '';
@@ -10667,7 +12297,9 @@ ${err.message}`, 'err');
                 <div class="chap-item-sub">${wc.toLocaleString('id-ID')} kata &bull; Estimasi baca ${readMin} menit</div>
               </div>
               <div class="btn-group">
-                <button type="button" class="btn-mini gold-solid" onclick="openReader('${item.id}')">&#128214; Baca</button>
+                <button type="button" class="btn-mini gold" onclick="openReader('${item.id}', true)" title="Mulai baca dari awal (Halaman 1)">&#128214; Baca</button>
+                <button type="button" class="btn-mini gold-solid" onclick="openReader('${item.id}', false)" title="Lanjutkan dari posisi terakhir dibaca">&#9654; Lanjutkan${pct > 0 ? ' (' + pct + '%)' : ''}</button>
+                <button type="button" class="btn-mini gold" onclick="openIllusModal('${item.id}')" title="Kelola 6 Ilustrasi Bab (Opening, 1–4, Ending)">&#128444; Ilustrasi (${getChapterIllusCount(item.id)}/6)</button>
                 ${hasRecap ? `<button type="button" class="btn-mini purple" onclick="toggleEpisodeRecap('${item.id}')">&#128203; Recap</button>` : ''}
                 <button type="button" class="btn-mini emerald" onclick="scanEpisodeById('${item.id}')" title="Analisis Mood Musik &amp; Recap dengan Gemini AI">&#129302; AI</button>
                 <button type="button" class="btn-mini info" onclick="editEpisodeItem('${item.id}')">Edit</button>
@@ -10723,10 +12355,13 @@ ${err.message}`, 'err');
       return w >= 560;
     }
 
-    function openReader(id) {
+    function openReader(id, fromStart = false) {
       const item = episodeList.find(x => x.id === id);
       if (!item) return;
       readingId = id;
+      if (fromStart) {
+        currentPageIdx = 0;
+      }
 
       const overlay = document.getElementById('readerOverlay');
       overlay.classList.remove('hidden', 'zen-hide');
@@ -10738,7 +12373,7 @@ ${err.message}`, 'err');
 
       document.getElementById('rBgmDrawer').classList.add('hidden');
       applyRPrefsUI();
-      renderActiveReadingStage(true);
+      renderActiveReadingStage(!fromStart);
       const hint = document.getElementById('bookTapHint');
       if (hint) {
         hint.classList.remove('faded');
@@ -10764,6 +12399,7 @@ ${err.message}`, 'err');
       stopRAutoScroll();
       stopAllBgmAudio();
       exitLandscapeMode(true);
+      exitImmersiveFullscreen();
       document.getElementById('readerOverlay').classList.add('hidden', 'zen-hide');
       renderLibraryList();
     }
@@ -10793,6 +12429,34 @@ ${err.message}`, 'err');
       }
     }
 
+    function requestImmersiveFullscreen() {
+      try {
+        const el = document.documentElement;
+        if (document.fullscreenElement || document.webkitFullscreenElement) return;
+        if (el.requestFullscreen) {
+          const p = el.requestFullscreen({ navigationUI: 'hide' });
+          if (p && typeof p.catch === 'function') p.catch(() => {});
+        } else if (el.webkitRequestFullscreen) {
+          el.webkitRequestFullscreen();
+        }
+      } catch (e) {}
+    }
+
+    function exitImmersiveFullscreen() {
+      try {
+        if (document.fullscreenElement && document.exitFullscreen) {
+          const p = document.exitFullscreen();
+          if (p && typeof p.catch === 'function') p.catch(() => {});
+        } else if (document.webkitFullscreenElement && document.webkitExitFullscreen) {
+          document.webkitExitFullscreen();
+        }
+      } catch (e) {}
+    }
+
+    document.addEventListener('fullscreenchange', () => {
+      if (isPaginatedMode()) scheduleRepaginate();
+    });
+
     function toggleRZen() {
       const ov = document.getElementById('readerOverlay');
       const isZen = ov.classList.toggle('zen-hide');
@@ -10800,6 +12464,9 @@ ${err.message}`, 'err');
         hideRSettings();
         hideREffects();
         document.getElementById('rBgmDrawer').classList.add('hidden');
+        requestImmersiveFullscreen();
+      } else {
+        exitImmersiveFullscreen();
       }
       if (isPaginatedMode()) scheduleRepaginate();
     }
@@ -11028,13 +12695,28 @@ ${err.message}`, 'err');
       const readMin = wc ? Math.max(1, Math.round(wc / 220)) : 0;
       const paras = getPreparedParagraphs(item.content);
       const art = document.getElementById('readerArticle');
-      const meta = `<div class="reader-meta-line">${escapeHtml(item.episode)} &bull; ${escapeHtml(item.bab)} &bull; ${wc.toLocaleString('id-ID')} kata &bull; ~${readMin} menit baca</div>`;
+      const titleFrameHtml = buildChapterTitleFrameHtml(item, wc, readMin);
       const speakers = detectSpeakersForParagraphs(paras, item.aiSpeakerMap);
       const decos = analyzeParchmentSepiaDecorations(paras, item.aiMoodMap);
       const altCounter = { n: 0 };
-      const bodyHtml = paras.map((p, i) => buildStyledParagraphHtml(p, i, prefs.readMode, altCounter, speakers[i], decos[i], item.id)).join('');
 
-      art.innerHTML = `<h2>${escapeHtml(item.title)}</h2>${meta}${bodyHtml}`;
+      const explicitOpeningIdx = decos.findIndex(d => d && d.illus && d.illus.slot === 'opening');
+      const hasExplicitOpening = explicitOpeningIdx >= 0;
+      const hasExplicitEnding = decos.some(d => d && d.illus && d.illus.slot === 'ending');
+      let openingTopHtml = '';
+      let skipOpeningIdx = -1;
+      if (hasExplicitOpening && explicitOpeningIdx <= 2) {
+        openingTopHtml = buildIllusCardHtml(decos[explicitOpeningIdx].illus, item.id, item, explicitOpeningIdx, false);
+        skipOpeningIdx = explicitOpeningIdx;
+      } else if (!hasExplicitOpening && getChapterIllusObj(item.id, 'opening')) {
+        openingTopHtml = buildIllusCardHtml({ slot: 'opening', caption: '' }, item.id, item, -1, false);
+      }
+      const endingBottomHtml = (!hasExplicitEnding && getChapterIllusObj(item.id, 'ending'))
+        ? buildIllusCardHtml({ slot: 'ending', caption: '' }, item.id, item, -1, false)
+        : '';
+
+      const bodyHtml = paras.map((p, i) => i === skipOpeningIdx ? '' : buildStyledParagraphHtml(p, i, prefs.readMode, altCounter, speakers[i], decos[i], item.id)).join('');
+      art.innerHTML = `${openingTopHtml}${titleFrameHtml}${bodyHtml}${endingBottomHtml}`;
 
       document.getElementById('rBottomCounter').textContent = `Bab ${idx + 1} / ${episodeList.length}`;
       document.getElementById('btnRPrev').innerHTML = '&#8592; Bab Sebelumnya';
@@ -11047,7 +12729,7 @@ ${err.message}`, 'err');
         if (restoreProgress && item.scrollRatio && item.scrollRatio > 0.02 && item.scrollRatio < 0.98) {
           const max = Math.max(0, scroller.scrollHeight - scroller.clientHeight);
           scroller.scrollTop = Math.round(max * item.scrollRatio);
-        } else if (restoreProgress) {
+        } else {
           scroller.scrollTop = 0;
         }
         onReaderScroll();
@@ -11121,15 +12803,30 @@ ${err.message}`, 'err');
 
       const wc = countWords(item.content);
       const readMin = wc ? Math.max(1, Math.round(wc / 220)) : 0;
-      const headerHtml = `<h2>${escapeHtml(item.title)}</h2><div class="reader-meta-line">${escapeHtml(item.episode)} &bull; ${escapeHtml(item.bab)} &bull; ${wc.toLocaleString('id-ID')} kata &bull; ~${readMin} mnt</div>`;
+      const headerHtml = buildChapterTitleFrameHtml(item, wc, readMin);
       const paras = getPreparedParagraphs(item.content);
 
       const pages = [];
-      let curHtml = headerHtml;
-      meas.innerHTML = curHtml;
       const speakers = detectSpeakersForParagraphs(paras, item.aiSpeakerMap);
       const decos = analyzeParchmentSepiaDecorations(paras, item.aiMoodMap);
       const dlgAltCounter = { n: 0 };
+
+      // Beta 2.3 Fix Tata Letak Halaman 1:
+      // Jika ada Opening (eksplisit di baris 1 atau otomatis karena gambar Opening terunggah),
+      // Opening tampil di Halaman 1 penuh, dan Judul Bab menempel rapi di Halaman 2 bersama paragraf pertama!
+      const explicitOpeningIdx = decos.findIndex(d => d && d.illus && d.illus.slot === 'opening');
+      const hasExplicitOpening = explicitOpeningIdx >= 0;
+      const hasExplicitEnding = decos.some(d => d && d.illus && d.illus.slot === 'ending');
+      let skipOpeningIdx = -1;
+      if (hasExplicitOpening && explicitOpeningIdx <= 2) {
+        pages.push(buildIllusCardHtml(decos[explicitOpeningIdx].illus, item.id, item, explicitOpeningIdx, true));
+        skipOpeningIdx = explicitOpeningIdx;
+      } else if (!hasExplicitOpening && getChapterIllusObj(item.id, 'opening')) {
+        pages.push(buildIllusCardHtml({ slot: 'opening', caption: '' }, item.id, item, -1, true));
+      }
+
+      let curHtml = headerHtml;
+      meas.innerHTML = curHtml;
 
       const appendParagraphWithSplit = (rawPara, pIdx) => {
         const isBreak = /^(\*\s*\*\s*\*|---+|\*\*\*)$/.test(rawPara);
@@ -11181,6 +12878,19 @@ ${err.message}`, 'err');
           const inner = formatDialogueInnerHtml(txt, prefs.dlgStyle !== 'none');
           return locPref + `<p${cls} data-pidx="${pIdx}">${badge}${inner}</p>`;
         };
+
+        // Kyubi 5.0: Dedicated Calm Cinematic Splash Page per Illustration in Flip & Slide modes!
+        if (deco && deco.illus) {
+          if (curHtml.trim() && curHtml !== headerHtml) {
+            pages.push(curHtml);
+            curHtml = '';
+          } else if (curHtml === headerHtml) {
+            pages.push(curHtml);
+            curHtml = '';
+          }
+          pages.push(buildIllusCardHtml(deco.illus, item.id, item, pIdx, true));
+          return;
+        }
 
         // V7.3: Dedicated Splash Page per Jurus & Comic SFX in 3D Book Flip mode!
         if (prefs.readMode === 'flip' && prefs.fxFlipSplashPages !== false && (isJurus || isComic)) {
@@ -11240,8 +12950,11 @@ ${err.message}`, 'err');
         if (part) curHtml += mkHtml(part, firstPart);
       };
 
-      paras.forEach((p, i) => appendParagraphWithSplit(p, i));
+      paras.forEach((p, i) => { if (i !== skipOpeningIdx) appendParagraphWithSplit(p, i); });
       if (curHtml.trim()) pages.push(curHtml);
+      if (!hasExplicitEnding && getChapterIllusObj(item.id, 'ending')) {
+        pages.push(buildIllusCardHtml({ slot: 'ending', caption: '' }, item.id, item, -1, true));
+      }
       if (!pages.length) pages.push(headerHtml + '<p style="opacity:0.6;">Halaman kosong.</p>');
 
       bookPages = pages;
@@ -11432,7 +13145,7 @@ ${err.message}`, 'err');
       stage.addEventListener('click', e => {
         if (trySaveClickedParagraphAsQuote(e.target)) { e.stopPropagation(); return; }
         if (!isPaginatedMode()) return;
-        if (e.target && e.target.closest && e.target.closest('.fx-crest-pill, .fx-comic-sfx, .book-splash-replay')) return;
+        if (e.target && e.target.closest && e.target.closest('.fx-crest-pill, .fx-comic-sfx, .book-splash-replay, .illus-img-matte, .illus-missing-box')) return;
         const sel = window.getSelection ? String(window.getSelection()) : '';
         if (sel.trim().length > 0) return;
         const rect = stage.getBoundingClientRect();
@@ -11591,7 +13304,7 @@ ${err.message}`, 'err');
       const emb = document.getElementById('brandLogoEmblem');
       if (emb) emb.innerHTML = (t === 'uchiha') ? BRAND_SVG_UCHIHA : BRAND_SVG_KONOHA;
       const metaTc = document.querySelector('meta[name="theme-color"]');
-      if (metaTc) metaTc.setAttribute('content', t === 'uchiha' ? '#0c0609' : '#07130f');
+      if (metaTc) metaTc.setAttribute('content', t === 'uchiha' ? '#0c0609' : '#f6efe0');
     }
 
     function setAppTheme(themeName) {
