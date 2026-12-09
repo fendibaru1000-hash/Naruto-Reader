@@ -1,13 +1,13 @@
 {
-  "name": "Naruto Novel Reader Pro v2.0.1 — Made by Arshaka",
+  "name": "Naruto Novel Reader Pro Kyubi 5.5.1 — Made by Arshaka",
   "short_name": "Naruto Reader",
-  "description": "Pembaca novel Naruto offline v2.0.1: Tema Konoha & Uchiha, Recap Detail AI Panjang, Bingkai Quest/Status/POV/Era, 8 Cuaca Latar & Balik Buku 3D.",
+  "description": "Naruto Novel Reader Pro Kyubi 5.5.1: Fullscreen Penuh (Immersive), Buku Bingo Pro AI, 6 Ilustrasi Sinematik per Bab, Tema Konoha Terang & Uchiha.",
   "start_url": "./index.html",
   "scope": "./",
-  "display": "standalone",
+  "display": "fullscreen",
   "orientation": "any",
-  "background_color": "#07130f",
-  "theme_color": "#07130f",
+  "background_color": "#f6efe0",
+  "theme_color": "#f6efe0",
   "lang": "id",
   "icons": [
     {
